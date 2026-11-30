@@ -1,0 +1,207 @@
+{
+ "tag": "chrome",
+ "requests": [
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/",
+   "type": "document"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/app.css",
+   "type": "stylesheet"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/app.js",
+   "type": "script"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/manifest.json",
+   "type": "fetch"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/manifest.json",
+   "type": "fetch"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/worker.js",
+   "type": "script"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/pyodide/pyodide.js",
+   "type": "other"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/pyodide/python_stdlib.zip",
+   "type": "fetch"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/pyodide/pyodide.asm.wasm",
+   "type": "fetch"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/pyodide/pyodide-lock.json",
+   "type": "fetch"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/pyodide/pyodide.asm.js",
+   "type": "other"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "type": "fetch"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "type": "fetch"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/pyodide/openblas-0.3.26.zip",
+   "type": "fetch"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/py/kotha-src.zip",
+   "type": "fetch"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/examples/synthetic_credible_result.json",
+   "type": "fetch"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/examples/statins_job.json",
+   "type": "fetch"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/report_frame.html",
+   "type": "document"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/report.css",
+   "type": "stylesheet"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/report_frame.html",
+   "type": "document"
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8000/report.css",
+   "type": "stylesheet"
+  }
+ ],
+ "steps": [
+  {
+   "secs": 4.7,
+   "status": "Ready. Self-check passed (134 values, max |diff| 0.0e+0). Loaded in 4.4 s.",
+   "ua": "156.0.8078.47",
+   "step": "first_load",
+   "t": "12:09:26"
+  },
+  {
+   "analysis_id": "statins-hf-r1",
+   "rows": 7,
+   "step": "example_loaded",
+   "t": "12:09:27"
+  },
+  {
+   "val": "Errors: none\n\nWarnings: none\n\nFlags (6)\n\nF_ESTIMAND_MISMATCH estimates[0]: estimand type 'mITT' differs from target 'ITT'; pooled values do not estimate the same quantity\nF_ESTIMAND_MISMATCH estimates[2]: estimand type 'other' differs from target 'ITT'; pooled values do not estimate the same quantit",
+   "rct": "RCT-only (Bayesian random effects, tau ~ HalfNormal(0.5)) — primary result\n\nMedian ratio 0.974 (95% credible interval 0.619–1.535); P(ratio < 1) = 0.625; k = 2.\n\nInformation fraction against the clinically relevant ratio 0.85: 2.388 (random-effects SE); 2.388 (common-effect SE).",
+   "step": "validated",
+   "t": "12:09:29"
+  },
+  {
+   "secs": 0.55,
+   "run": "Computed in this browser (Pyodide).\n\nRCT-only (Bayesian random effects, tau ~ HalfNormal(0.5)) — primary result\n\nMedian ratio 0.974 (95% credible interval 0.619–1.535); P(ratio < 1) = 0.625; k = 2.\n\nInformation fraction against the clinically relevant ratio 0.85: 2.388 (random-effects SE); 2.388 (common-effect SE).\n\nStatistical prior-data conflict diagnostic (separate from Stage C)\n\nz = 0.940, p = 0.347. Statistical prior-data conflict diagnostic only; it is not a design or causal assessment.\n\nS",
+   "step": "run_done",
+   "t": "12:09:29"
+  },
+  {
+   "button": "Download kotha_job.json",
+   "file": "kotha_job.json",
+   "bytes": 5520,
+   "step": "download",
+   "t": "12:09:29"
+  },
+  {
+   "button": "Download result JSON",
+   "file": "kotha_result.json",
+   "bytes": 15602,
+   "step": "download",
+   "t": "12:09:30"
+  },
+  {
+   "button": "Download HTML report",
+   "file": "kotha_report.html",
+   "bytes": 10033,
+   "step": "download",
+   "t": "12:09:30"
+  },
+  {
+   "item": "windows_cli_LF_result",
+   "file": "結果 statins.json",
+   "text": "Imported result VERIFIED by recomputation and matched to the job in this form. File states it was computed by: python-cli, Python 3.12.10 (not verified).\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MATCH (193 numbers, max |diff| 2.2e-15 <= 1e-10; all other fields identical)\n(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)\nNot verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.\n\nRCT-only ",
+   "tables_rendered": 1,
+   "step": "import",
+   "t": "12:09:32"
+  },
+  {
+   "item": "windows_cli_CRLFengine_result",
+   "file": "結果 statins.json",
+   "text": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)\nNot verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.\n\nVerification errors (2)\n\nE_RECOMPUTE_MISMATCH software.engine_matches_frozen_r1: value: file 'False', recomputed 'True'\nE_RECOMPUTE_MISMATCH software.engine_sha256: value: file \"",
+   "tables_rendered": 0,
+   "step": "import",
+   "t": "12:09:35"
+  },
+  {
+   "item": "F1",
+   "file": "F1_number_edited_rehashed.json",
+   "text": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: MISMATCH (the result was computed from different inputs)\nNot verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.\n\nVerification errors (2)\n\nE_RECOMPUTE_MISMATCH results.rct_only.P_lt_1: value: file 0.999, recomputed 0.6250462161545526\nE_RECOMPUTE_MISMATCH results.rct_only.ratio_median: value: file 0.5, recomputed 0.973027825",
+   "tables_rendered": 0,
+   "step": "import",
+   "t": "12:09:38"
+  },
+  {
+   "item": "F4",
+   "file": "F4_stagec_upgraded_rehashed.json",
+   "text": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: MISMATCH (the result was computed from different inputs)\nNot verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.\n\nVerification errors (1)\n\nE_RECOMPUTE_MISMATCH results.borrowing.label: value: file \"'EXPLORATORY — not supported by recorded design judgement'\", recomputed \"'Conditional borrowing permitted by the recorded desig",
+   "tables_rendered": 0,
+   "step": "import",
+   "t": "12:09:40"
+  },
+  {
+   "ls": 0,
+   "ss": 0,
+   "cookie": "",
+   "idb": [],
+   "caches": [],
+   "sw": 0,
+   "step": "storage",
+   "t": "12:09:40"
+  },
+  {
+   "total": 21,
+   "non_same_origin_or_non_GET": [],
+   "step": "network_summary",
+   "t": "12:09:40"
+  }
+ ],
+ "browser_version": "156.0.8078.47"
+}

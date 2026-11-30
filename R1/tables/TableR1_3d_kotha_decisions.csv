@@ -1,0 +1,9 @@
+set,method,valid,p_borrow,decision_accuracy
+main,KOTHA (mean-based conflict),False,0.6030833333333333,0.39691666666666664
+main,KOTHA (mean-based conflict),True,0.9907499999999999,0.9907499999999999
+main,KOTHA (predictive conflict),False,0.7595555555555555,0.24044444444444446
+main,KOTHA (predictive conflict),True,0.9986666666666667,0.9986666666666667
+underserved,KOTHA (mean-based conflict),False,0.29341666666666666,0.7065833333333332
+underserved,KOTHA (mean-based conflict),True,0.4266666666666667,0.4266666666666667
+underserved,KOTHA (predictive conflict),False,0.38675,0.61325
+underserved,KOTHA (predictive conflict),True,0.502,0.502

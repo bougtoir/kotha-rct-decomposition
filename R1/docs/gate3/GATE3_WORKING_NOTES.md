@@ -1,0 +1,5 @@
+# Gate 3 working notes (internal)
+- Baseline: branch devin/1795301541-kotha-jbs-r1-gate2a, commit 80e67a7dc; PR #854 open, not merged. Baseline hashes: BASELINE_SHA256_GATE3.txt.
+- Prompt: ~/attachments/36dab865-efd5-4ad4-845f-219e86c5bbdd/KOTHA_GATE3_SCIENTIFIC_QC_DEVIN_PROMPT.txt. Peer review PDF text: ~/peer_review.txt.
+- GAP FOUND: Gate 2B response_R1.md answers only R1/R2/AE summary comments; the 10 numbered comments in the peer-review PDF are NOT answered. Must add point-by-point (1 heterogeneity/compliance/propensity; 2 single optimal alpha / K-T disconnect; 3 forward-looking example; 4 OIS/TSA in main; 5 misplaced intro sentence; 6 Fig 1 obs MA feed into T; 7 broken Module T sentence; 8 event-rate ratio definition; 9 Fig 3 y-axis clipped; 10 Fig 6 caption).
+- Stage C plan: observable descriptor = negative-control outcome (NCO) estimate reported by each obs study (Lipsitch 2010), bias transfer rho in {1, 0.5}; equivalence-type rule; no oracle. Protocol must be committed before run.

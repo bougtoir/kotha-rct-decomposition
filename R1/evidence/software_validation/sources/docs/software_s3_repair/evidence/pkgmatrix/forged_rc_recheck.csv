@@ -1,0 +1,9 @@
+python,artifact,forged_verify_rcs
+python3.10,sdist,F0=3 F1=3 F2=3 F3=3 F4=3 *=2 
+python3.10,wheel,F0=3 F1=3 F2=3 F3=3 F4=3 *=2 
+python3.11,sdist,F0=3 F1=3 F2=3 F3=3 F4=3 *=2 
+python3.11,wheel,F0=3 F1=3 F2=3 F3=3 F4=3 *=2 
+python3.12,sdist,F0=3 F1=3 F2=3 F3=3 F4=3 *=2 
+python3.12,wheel,F0=3 F1=3 F2=3 F3=3 F4=3 *=2 
+python3.13,sdist,F0=3 F1=3 F2=3 F3=3 F4=3 *=2 
+python3.13,wheel,F0=3 F1=3 F2=3 F3=3 F4=3 *=2 

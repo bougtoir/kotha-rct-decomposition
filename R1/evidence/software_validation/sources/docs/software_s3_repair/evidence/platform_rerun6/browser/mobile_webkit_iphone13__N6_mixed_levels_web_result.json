@@ -1,0 +1,409 @@
+{
+ "schema": "kotha-result",
+ "schema_version": "1.0",
+ "analysis_id": "s3-n6-mixed",
+ "input_hash": "sha256:38f28319c47e715d51ae24cb5ccd12112e47c248d88db63c77792516bfcd3d84",
+ "job": {
+  "schema": "kotha-job",
+  "schema_version": "1.0",
+  "analysis_id": "s3-n6-mixed",
+  "title": "S3 N6: SE rows mixed with 90% and 99% CI rows",
+  "target_estimand": {
+   "population": "synthetic",
+   "treatment_contrast": "synthetic treatment vs control",
+   "outcome": "synthetic outcome",
+   "follow_up": "synthetic",
+   "effect_measure": "HR",
+   "estimand_type": "ITT"
+  },
+  "clinically_relevant_ratio": 0.85,
+  "estimates": [
+   {
+    "label": "RCT a",
+    "role": "rct",
+    "effect_measure": "HR",
+    "estimate": 0.85,
+    "ci_lower": null,
+    "ci_upper": null,
+    "ci_level": null,
+    "se_log": 0.1,
+    "population": "synthetic",
+    "treatment_contrast": "synthetic treatment vs control",
+    "outcome": "synthetic outcome",
+    "follow_up": "synthetic",
+    "estimand_type": "ITT",
+    "source_doi": "not applicable (synthetic)",
+    "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+    "verification_level": "synthetic"
+   },
+   {
+    "label": "RCT b",
+    "role": "rct",
+    "effect_measure": "HR",
+    "estimate": 0.88,
+    "ci_lower": 0.75,
+    "ci_upper": 1.03,
+    "ci_level": 0.9,
+    "se_log": null,
+    "population": "synthetic",
+    "treatment_contrast": "synthetic treatment vs control",
+    "outcome": "synthetic outcome",
+    "follow_up": "synthetic",
+    "estimand_type": "ITT",
+    "source_doi": "not applicable (synthetic)",
+    "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+    "verification_level": "synthetic"
+   },
+   {
+    "label": "Ext a",
+    "role": "external",
+    "effect_measure": "HR",
+    "estimate": 0.78,
+    "ci_lower": 0.7,
+    "ci_upper": 0.87,
+    "ci_level": 0.99,
+    "se_log": null,
+    "population": "synthetic",
+    "treatment_contrast": "synthetic treatment vs control",
+    "outcome": "synthetic outcome",
+    "follow_up": "synthetic",
+    "estimand_type": "ITT",
+    "source_doi": "not applicable (synthetic)",
+    "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+    "verification_level": "synthetic"
+   },
+   {
+    "label": "Ext b",
+    "role": "external",
+    "effect_measure": "HR",
+    "estimate": 0.8,
+    "ci_lower": null,
+    "ci_upper": null,
+    "ci_level": null,
+    "se_log": 0.07,
+    "population": "synthetic",
+    "treatment_contrast": "synthetic treatment vs control",
+    "outcome": "synthetic outcome",
+    "follow_up": "synthetic",
+    "estimand_type": "ITT",
+    "source_doi": "not applicable (synthetic)",
+    "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+    "verification_level": "synthetic"
+   }
+  ],
+  "stage_c": {
+   "judgement": "uncertain",
+   "reasons": {
+    "confounding": "unclear"
+   },
+   "uncertainty": "high",
+   "assessor": "S3 validator",
+   "date": "2026-11-22"
+  },
+  "client": {
+   "app": "kotha-web",
+   "version": "0.1.0",
+   "source_commit": "2979b06268dfd0feef99032c6ece7228e61c7edf"
+  },
+  "input_hash": "sha256:38f28319c47e715d51ae24cb5ccd12112e47c248d88db63c77792516bfcd3d84"
+ },
+ "created_at": "2026-11-22T09:25:48+00:00",
+ "validation": {
+  "errors": [],
+  "warnings": [],
+  "flags": [
+   {
+    "code": "F_SYNTHETIC",
+    "path": "estimates[0]",
+    "message": "synthetic illustrative value, not real data"
+   },
+   {
+    "code": "F_SYNTHETIC",
+    "path": "estimates[1]",
+    "message": "synthetic illustrative value, not real data"
+   },
+   {
+    "code": "F_SYNTHETIC",
+    "path": "estimates[2]",
+    "message": "synthetic illustrative value, not real data"
+   },
+   {
+    "code": "F_SYNTHETIC",
+    "path": "estimates[3]",
+    "message": "synthetic illustrative value, not real data"
+   }
+  ]
+ },
+ "provenance_complete": true,
+ "settings": {
+  "tau_prior": {
+   "family": "halfnormal",
+   "scale": 0.5
+  },
+  "robust_map_w_vague": [
+   0.2,
+   0.5,
+   0.8
+  ],
+  "fixed_alpha_grid": [
+   0.1,
+   0.2,
+   0.3,
+   0.5,
+   0.7,
+   1
+  ],
+  "tipping_thresholds": [
+   0.975,
+   0.95
+  ],
+  "tipping_alpha_step": 0.01,
+  "credible_level": 0.95
+ },
+ "results": {
+  "primary": "rct_only",
+  "rct_only": {
+   "method": "RCT-only (Bayesian RE)",
+   "family": "reference",
+   "parameter": null,
+   "ratio_median": 0.865208306730925,
+   "ratio_lo": 0.5260151239158997,
+   "ratio_hi": 1.4228145622090111,
+   "post_mean_log": -0.14484568491528071,
+   "post_sd_log": 0.23512936348754213,
+   "P_lt_1": 0.8391720227266468,
+   "P_lt_0.90": 0.6231549836665853,
+   "P_lt_0.85": 0.44328809067875846,
+   "P_lt_0.80": 0.2744632791866065,
+   "borrowing_strength": 0,
+   "k": 2,
+   "dl_tau2": 0,
+   "required_information": 297.1664448420666,
+   "clinically_relevant_ratio": 0.85,
+   "fisher_information_dl": 207.53162965397127,
+   "fisher_information_fe": 207.53162965397127,
+   "info_fraction_dl": 0.698368315992968,
+   "info_fraction_fe": 0.698368315992968,
+   "info_fraction": 0.698368315992968
+  },
+  "external_summary": {
+   "m_E": -0.2376586078111151,
+   "V_E": 0.04415036315693708,
+   "T2_E": 0.08541051319402033,
+   "k_E": 2
+  },
+  "conflict_diagnostics": {
+   "z": 0.21587512702984535,
+   "p": 0.829085085726005,
+   "note": "Statistical prior-data conflict diagnostic only; it is not a design or causal assessment."
+  },
+  "borrowing": {
+   "status": "exploratory",
+   "label": "EXPLORATORY — not supported by recorded design judgement",
+   "stage_c_judgement": "uncertain",
+   "methods": [
+    {
+     "method": "Fixed-alpha power prior (alpha=0.1)",
+     "family": "fixed-alpha sensitivity",
+     "parameter": {
+      "alpha": 0.1
+     },
+     "ratio_median": 0.8617556157180816,
+     "ratio_lo": 0.5646547548333957,
+     "ratio_hi": 1.27322712569992,
+     "post_mean_log": -0.15239297105645078,
+     "post_sd_log": 0.1891029990132545,
+     "P_lt_1": 0.8627334385720116,
+     "P_lt_0.90": 0.6420982368223097,
+     "P_lt_0.85": 0.45389955513741326,
+     "P_lt_0.80": 0.275530597309064,
+     "borrowing_strength": 0.1
+    },
+    {
+     "method": "Fixed-alpha power prior (alpha=0.2)",
+     "family": "fixed-alpha sensitivity",
+     "parameter": {
+      "alpha": 0.2
+     },
+     "ratio_median": 0.8591161429228277,
+     "ratio_lo": 0.5857952258571029,
+     "ratio_hi": 1.2063308908826185,
+     "post_mean_log": -0.1567787775126573,
+     "post_sd_log": 0.1687850861672245,
+     "P_lt_1": 0.8793869448956817,
+     "P_lt_0.90": 0.6571119473787435,
+     "P_lt_0.85": 0.4629234140039536,
+     "P_lt_0.80": 0.27710078516655257,
+     "borrowing_strength": 0.2
+    },
+    {
+     "method": "Fixed-alpha power prior (alpha=0.3)",
+     "family": "fixed-alpha sensitivity",
+     "parameter": {
+      "alpha": 0.3
+     },
+     "ratio_median": 0.8568823425503493,
+     "ratio_lo": 0.6002139487598002,
+     "ratio_hi": 1.1650388724352685,
+     "post_mean_log": -0.16004731368116673,
+     "post_sd_log": 0.15594651260624867,
+     "P_lt_1": 0.892581137639294,
+     "P_lt_0.90": 0.6701596702855306,
+     "P_lt_0.85": 0.471163907164776,
+     "P_lt_0.80": 0.2789051421415697,
+     "borrowing_strength": 0.3
+    },
+    {
+     "method": "Fixed-alpha power prior (alpha=0.5)",
+     "family": "fixed-alpha sensitivity",
+     "parameter": {
+      "alpha": 0.5
+     },
+     "ratio_median": 0.8531453501105423,
+     "ratio_lo": 0.6196505493189283,
+     "ratio_hi": 1.1141052367026802,
+     "post_mean_log": -0.16497579364338782,
+     "post_sd_log": 0.13956633062293644,
+     "P_lt_1": 0.9128671483340416,
+     "P_lt_0.90": 0.6926848802342813,
+     "P_lt_0.85": 0.48617141116771057,
+     "P_lt_0.80": 0.28279046587373463,
+     "borrowing_strength": 0.5
+    },
+    {
+     "method": "Fixed-alpha power prior (alpha=0.7)",
+     "family": "fixed-alpha sensitivity",
+     "parameter": {
+      "alpha": 0.7
+     },
+     "ratio_median": 0.8500326291584613,
+     "ratio_lo": 0.6327341317381179,
+     "ratio_hi": 1.0825449355886083,
+     "post_mean_log": -0.16875657720137974,
+     "post_sd_log": 0.1289748773755591,
+     "P_lt_1": 0.9280580793680602,
+     "P_lt_0.90": 0.7120914784786736,
+     "P_lt_0.85": 0.4998508318233733,
+     "P_lt_0.80": 0.2867966904999874,
+     "borrowing_strength": 0.7
+    },
+    {
+     "method": "Fixed-alpha power prior (alpha=1.0)",
+     "family": "fixed-alpha sensitivity",
+     "parameter": {
+      "alpha": 1
+     },
+     "ratio_median": 0.8461109515939398,
+     "ratio_lo": 0.6464532320324281,
+     "ratio_hi": 1.051552594223492,
+     "post_mean_log": -0.1732648247433675,
+     "post_sd_log": 0.11810795973492239,
+     "P_lt_1": 0.9449666690065284,
+     "P_lt_0.90": 0.7373206331500111,
+     "P_lt_0.85": 0.5186607017534096,
+     "P_lt_0.80": 0.2927990543722118,
+     "borrowing_strength": 1
+    },
+    {
+     "method": "Normalised power prior (alpha~U(0,1))",
+     "family": "adaptive comparator",
+     "parameter": null,
+     "ratio_median": 0.8520550460697001,
+     "ratio_lo": 0.6210361838010436,
+     "ratio_hi": 1.1152642513934463,
+     "post_mean_log": -0.16565159940089752,
+     "post_sd_log": 0.14154624008484937,
+     "P_lt_1": 0.9153648560250088,
+     "P_lt_0.90": 0.6984153215337086,
+     "P_lt_0.85": 0.49086978013462046,
+     "P_lt_0.80": 0.28455768518322083,
+     "borrowing_strength": 0.5833277478895558
+    },
+    {
+     "method": "Robust MAP (w_vague=0.2)",
+     "family": "robust-weight sensitivity",
+     "parameter": {
+      "w_vague": 0.2
+     },
+     "ratio_median": 0.8564358744483769,
+     "ratio_lo": 0.601838342787948,
+     "ratio_hi": 1.161826360354698,
+     "post_mean_log": -0.1604443608905922,
+     "post_sd_log": 0.1564329996613942,
+     "P_lt_1": 0.8945619650198982,
+     "P_lt_0.90": 0.6726395269237665,
+     "P_lt_0.85": 0.47289522287843416,
+     "P_lt_0.80": 0.2794278404786445,
+     "borrowing_strength": 0.9505833116985727
+    },
+    {
+     "method": "Robust MAP (w_vague=0.5)",
+     "family": "robust MAP",
+     "parameter": {
+      "w_vague": 0.5
+     },
+     "ratio_median": 0.8574049634829278,
+     "ratio_lo": 0.5937749707711742,
+     "ratio_hi": 1.1875880226745983,
+     "post_mean_log": -0.15859413376023873,
+     "post_sd_log": 0.16724516026143754,
+     "P_lt_1": 0.8878269426620387,
+     "P_lt_0.90": 0.6665736970795693,
+     "P_lt_0.85": 0.469254393796084,
+     "P_lt_0.80": 0.27881057349511357,
+     "borrowing_strength": 0.8278539150597065
+    },
+    {
+     "method": "Robust MAP (w_vague=0.8)",
+     "family": "robust-weight sensitivity",
+     "parameter": {
+      "w_vague": 0.8
+     },
+     "ratio_median": 0.8597389302223275,
+     "ratio_lo": 0.5737841176187609,
+     "ratio_hi": 1.2544414022314694,
+     "post_mean_log": -0.1543437922572456,
+     "post_sd_log": 0.18969563294576247,
+     "P_lt_1": 0.8723552502511028,
+     "P_lt_0.90": 0.6526392736166723,
+     "P_lt_0.85": 0.4608906817414129,
+     "P_lt_0.80": 0.277392587867572,
+     "borrowing_strength": 0.5459199624039366
+    }
+   ],
+   "tipping_alpha": {
+    "0.975": null,
+    "0.95": null
+   }
+  }
+ },
+ "limitations": [
+  "Research use only. Not validated for individual treatment decisions.",
+  "Aggregate data cannot distinguish bias in external evidence from genuine effect modification.",
+  "No automatic causal transportability: compatibility statistics are not evidence of exchangeability.",
+  "In the R1 simulations, the KOTHA workflow showed no net decision advantage over robust MAP combined with the same observable screen.",
+  "The prespecified Stage C beneficial-borrowing threshold failed in R1 (0.4895 < 0.5).",
+  "The Stage C design-credibility judgement is recorded as entered by the named assessor; the software does not verify it."
+ ],
+ "software": {
+  "kotha_version": "0.1.0",
+  "schema_version": "1.0",
+  "engine_file": "kotha/_engine/kotha_borrow.py",
+  "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+  "engine_matches_frozen_r1": true,
+  "build": {
+   "source_commit": "2979b06268dfd0feef99032c6ece7228e61c7edf",
+   "source_dirty": false,
+   "built_at": "unset"
+  },
+  "runtime": {
+   "access_path": "web-pyodide",
+   "python": "3.12.1",
+   "numpy": "1.26.4",
+   "scipy": "1.12.0",
+   "platform": "emscripten",
+   "pyodide": "0.26.4"
+  }
+ },
+ "result_hash": "sha256:4be8d7fd32ec9f936eaf6449a841e3f1a962930b7e9aa9c0a0e8a0f6616ee6c7"
+}

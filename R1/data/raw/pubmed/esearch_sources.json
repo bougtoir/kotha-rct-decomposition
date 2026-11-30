@@ -1,0 +1,58 @@
+{
+ "mozaffarian2004": {
+  "query": "Mozaffarian D[au] AND statin[ti] AND severe heart failure[ti] AND 2004[dp]",
+  "ids": [
+   "15110204"
+  ]
+ },
+ "horwich2004": {
+  "query": "Horwich TB[au] AND statin[ti] AND 2004[dp]",
+  "ids": [
+   "14975476"
+  ]
+ },
+ "go2006": {
+  "query": "Go AS[au] AND statin therapy[ti] AND heart failure[ti] AND 2006[dp]",
+  "ids": [
+   "17077375"
+  ]
+ },
+ "foody2006": {
+  "query": "Foody JM[au] AND statins[ti] AND 2006[dp]",
+  "ids": [
+   "16490817"
+  ]
+ },
+ "anker2006": {
+  "query": "Anker SD[au] AND statin use and survival[ti]",
+  "ids": [
+   "16846656"
+  ]
+ },
+ "isis4_1995": {
+  "query": "ISIS-4[ti] AND 1995[dp] AND magnesium[tiab] AND Lancet[ta]",
+  "ids": [
+   "7661937"
+  ]
+ },
+ "limit2_1992": {
+  "query": "Woods KL[au] AND magnesium[ti] AND 1992[dp]",
+  "ids": [
+   "1351547",
+   "1737122"
+  ]
+ },
+ "teo1991": {
+  "query": "Teo KK[au] AND magnesium[ti] AND 1991[dp]",
+  "ids": [
+   "1838289"
+  ]
+ },
+ "li2007": {
+  "query": "Li J[au] AND intravenous magnesium for acute myocardial infarction[ti]",
+  "ids": [
+   "32220910",
+   "17443517"
+  ]
+ }
+}

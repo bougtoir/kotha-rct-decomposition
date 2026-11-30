@@ -1,0 +1,16 @@
+KOTHA SOFTWARE GATE S5 — FINAL HANDOFF
+Verdict: READY FOR AUTHOR RELEASE APPROVAL WITH EXPLICIT LIMITATIONS
+Status: NOT PUBLISHED. Not deployed. Not on PyPI/TestPyPI. No public repository, tag, release, Zenodo deposit or DOI. No merge. No JBS change.
+
+Source of truth
+  bougtoir/wip branch devin/1795371100-kotha-software-s5 (stacked on PR #858); code export commit 81265e16a1240678a44e60ec1462e70968699c4b
+  Staged public tree commit e1f6dfc9e29a03c62b294179408547186e03f66f (kotha_staged_repo.bundle, SHA-256 903ce37e60bd6835d94163bd6f0e374d8c74fff39f5dc891066e1b262279889c)
+  Frozen engine 7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef; ledger 291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0 (869 entries)
+  Wheel af533b03413ece70ff74493e676b2e0ee355a88a4413664396c234afbe444c57
+  Sdist 398aad5aaa0219a4724f125a0d17d1ac67f462665e39d01cd137825150eae06a
+
+Blockers: none. Nonblockers with limitations and untested items: see KOTHA_S5_ADVERSARIAL_REVIEW.md.
+AE-1 unresolved (0.4895 < 0.5). No claim that KOTHA outperforms robust MAP. Tested on Linux only.
+
+Next action: author answers KOTHA_S5_AUTHOR_APPROVAL_CARD.md lines A, B, C, D, E, F1, F2, G1, G2, H separately.
+Then execute only the approved steps from KOTHA_S5_PUBLICATION_RUNBOOK.md and re-verify each public object independently.

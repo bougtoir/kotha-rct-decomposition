@@ -1,0 +1,10 @@
+KOTHA S3-W — FINAL HANDOFF
+Verdict: S3-W BLOCKED (machine was Windows Server 2022, not Windows 11; Windows-specific install/build defects 1-4 in the default setup).
+Target: PR https://github.com/bougtoir/wip/pull/857, code commit 2979b06268dfd0feef99032c6ece7228e61c7edf. Windows child session db0796699cfc447aa0dc2fce173cd15b, 11:47-12:12 UTC, inside the 60-min time box.
+Windows Server 2022 results: 55 PASS / 8 FAIL / 5 UNTESTED; Linux re-check of 16 Windows results: 12 match (max 2.2e-15), 4 CRLF-engine results rejected.
+Engine / ledger SHA-256 unchanged in repo: 7b7d07f4...a2e7ef / 291aca4a...edcdf0.
+Open decisions (author):
+ 1. Whether to fix defects 1-3 (.gitattributes eol=lf; CLI stdout errors=backslashreplace; build.py as_posix) as a new commit, followed by a Linux regression rerun and a Windows rerun.
+ 2. Whether a Windows Server 2022 result is acceptable as the Windows evidence, or a real Windows 11 machine/VM must be supplied by the author.
+ 3. Cost (measured by author): weekly quota 5 % -> 7 %, on-demand 304.01 USD unchanged; no additional charge.
+Not resumed automatically.

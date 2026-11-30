@@ -1,0 +1,98 @@
+{
+ "schema": "kotha-job",
+ "schema_version": "1.0",
+ "analysis_id": "s3-n6-mixed",
+ "title": "S3 N6: SE rows mixed with 90% and 99% CI rows",
+ "target_estimand": {
+  "population": "synthetic",
+  "treatment_contrast": "synthetic treatment vs control",
+  "outcome": "synthetic outcome",
+  "follow_up": "synthetic",
+  "effect_measure": "HR",
+  "estimand_type": "ITT"
+ },
+ "clinically_relevant_ratio": 0.85,
+ "estimates": [
+  {
+   "label": "RCT a",
+   "role": "rct",
+   "effect_measure": "HR",
+   "estimate": 0.85,
+   "ci_lower": null,
+   "ci_upper": null,
+   "ci_level": null,
+   "se_log": 0.1,
+   "population": "synthetic",
+   "treatment_contrast": "synthetic treatment vs control",
+   "outcome": "synthetic outcome",
+   "follow_up": "synthetic",
+   "estimand_type": "ITT",
+   "source_doi": "not applicable (synthetic)",
+   "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+   "verification_level": "synthetic"
+  },
+  {
+   "label": "RCT b",
+   "role": "rct",
+   "effect_measure": "HR",
+   "estimate": 0.88,
+   "ci_lower": 0.75,
+   "ci_upper": 1.03,
+   "ci_level": 0.9,
+   "se_log": null,
+   "population": "synthetic",
+   "treatment_contrast": "synthetic treatment vs control",
+   "outcome": "synthetic outcome",
+   "follow_up": "synthetic",
+   "estimand_type": "ITT",
+   "source_doi": "not applicable (synthetic)",
+   "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+   "verification_level": "synthetic"
+  },
+  {
+   "label": "Ext a",
+   "role": "external",
+   "effect_measure": "HR",
+   "estimate": 0.78,
+   "ci_lower": 0.7,
+   "ci_upper": 0.87,
+   "ci_level": 0.99,
+   "se_log": null,
+   "population": "synthetic",
+   "treatment_contrast": "synthetic treatment vs control",
+   "outcome": "synthetic outcome",
+   "follow_up": "synthetic",
+   "estimand_type": "ITT",
+   "source_doi": "not applicable (synthetic)",
+   "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+   "verification_level": "synthetic"
+  },
+  {
+   "label": "Ext b",
+   "role": "external",
+   "effect_measure": "HR",
+   "estimate": 0.8,
+   "ci_lower": null,
+   "ci_upper": null,
+   "ci_level": null,
+   "se_log": 0.07,
+   "population": "synthetic",
+   "treatment_contrast": "synthetic treatment vs control",
+   "outcome": "synthetic outcome",
+   "follow_up": "synthetic",
+   "estimand_type": "ITT",
+   "source_doi": "not applicable (synthetic)",
+   "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+   "verification_level": "synthetic"
+  }
+ ],
+ "stage_c": {
+  "judgement": "uncertain",
+  "reasons": {
+   "confounding": "unclear"
+  },
+  "uncertainty": "high",
+  "assessor": "S3 validator",
+  "date": "2026-11-22"
+ }
+}

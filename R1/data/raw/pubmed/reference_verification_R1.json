@@ -1,0 +1,1042 @@
+{
+ "searches": {
+  "rover2021": {
+   "query": "Rover C[au] AND weakly informative prior distributions[ti] AND heterogeneity[ti]",
+   "ids": [
+    "33486828"
+   ]
+  },
+  "schmidli2014": {
+   "query": "Schmidli H[au] AND robust meta-analytic-predictive priors[ti]",
+   "ids": [
+    "25355546"
+   ]
+  },
+  "wetterslev2009": {
+   "query": "Wetterslev J[au] AND required information size[ti] AND diversity[ti]",
+   "ids": [
+    "20042080"
+   ]
+  },
+  "morris2019": {
+   "query": "Morris TP[au] AND using simulation studies to evaluate statistical methods[ti]",
+   "ids": [
+    "30652356"
+   ]
+  },
+  "ibrahim2000": {
+   "query": "Ibrahim JG[au] AND power prior distributions for regression models[ti]",
+   "ids": []
+  },
+  "dahabreh2019": {
+   "query": "Dahabreh IJ[au] AND generalizing causal inferences from individuals in randomized trials[ti]",
+   "ids": [
+    "38234059",
+    "30488513"
+   ]
+  },
+  "lan1983": {
+   "query": "Lan KKG[au] AND discrete sequential boundaries[ti]",
+   "ids": []
+  },
+  "egger1997": {
+   "query": "Egger M[au] AND bias in meta-analysis detected by a simple graphical test[ti]",
+   "ids": [
+    "9310563"
+   ]
+  },
+  "kent2010": {
+   "query": "Kent DM[au] AND assessing and reporting heterogeneity in treatment effects[ti]",
+   "ids": [
+    "20704705"
+   ]
+  },
+  "ich_e9r1": {
+   "query": "estimands[ti] AND ICH E9(R1)[tiab] AND sensitivity analysis[tiab]",
+   "ids": [
+    "42907698",
+    "40859394",
+    "37244885"
+   ]
+  }
+ },
+ "summaries": {
+  "33486828": {
+   "uid": "33486828",
+   "pubdate": "2021 Jul",
+   "epubdate": "2021 Feb 15",
+   "source": "Res Synth Methods",
+   "authors": [
+    {
+     "name": "R\u00f6ver C",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Bender R",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Dias S",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Schmid CH",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Schmidli H",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Sturtz S",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Weber S",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Friede T",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Friede T",
+   "title": "On weakly informative prior distributions for the heterogeneity parameter in Bayesian random-effects meta-analysis.",
+   "sorttitle": "on weakly informative prior distributions for the heterogeneity parameter in bayesian random effects meta analysis",
+   "volume": "12",
+   "issue": "4",
+   "pages": "448-474",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101543738",
+   "issn": "1759-2879",
+   "essn": "1759-2887",
+   "pubtype": [
+    "Journal Article",
+    "Meta-Analysis"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "33486828"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1002/jrsm.1475"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "revised",
+     "date": "2021/01/13 00:00"
+    },
+    {
+     "pubstatus": "received",
+     "date": "2020/07/16 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2021/01/16 00:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2021/01/25 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2021/10/29 06:00"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2021/01/24 20:54"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": "",
+   "fulljournalname": "Research synthesis methods",
+   "elocationid": "doi: 10.1002/jrsm.1475",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2021/07/01 00:00",
+   "sortfirstauthor": "R\u00f6ver C",
+   "vernaculartitle": ""
+  },
+  "25355546": {
+   "uid": "25355546",
+   "pubdate": "2014 Dec",
+   "epubdate": "2014 Oct 29",
+   "source": "Biometrics",
+   "authors": [
+    {
+     "name": "Schmidli H",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Gsteiger S",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Roychoudhury S",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "O'Hagan A",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Spiegelhalter D",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Neuenschwander B",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Neuenschwander B",
+   "title": "Robust meta-analytic-predictive priors in clinical trials with historical control information.",
+   "sorttitle": "robust meta analytic predictive priors in clinical trials with historical control information",
+   "volume": "70",
+   "issue": "4",
+   "pages": "1023-32",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "0370625",
+   "issn": "0006-341X",
+   "essn": "1541-0420",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "25355546"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1111/biom.12242"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2013/07/01 00:00"
+    },
+    {
+     "pubstatus": "revised",
+     "date": "2014/06/01 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2014/07/01 00:00"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2014/10/31 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2014/10/31 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2015/09/04 06:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": "",
+   "fulljournalname": "Biometrics",
+   "elocationid": "doi: 10.1111/biom.12242",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2014/12/01 00:00",
+   "sortfirstauthor": "Schmidli H",
+   "vernaculartitle": ""
+  },
+  "20042080": {
+   "uid": "20042080",
+   "pubdate": "2009 Dec 30",
+   "epubdate": "2009 Dec 30",
+   "source": "BMC Med Res Methodol",
+   "authors": [
+    {
+     "name": "Wetterslev J",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Thorlund K",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Brok J",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Gluud C",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Gluud C",
+   "title": "Estimating required information size by quantifying diversity in random-effects model meta-analyses.",
+   "sorttitle": "estimating required information size by quantifying diversity in random effects model meta analyses",
+   "volume": "9",
+   "issue": "",
+   "pages": "86",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "100968545",
+   "issn": "",
+   "essn": "1471-2288",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "3",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "20042080"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC2809074"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC2809074;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1186/1471-2288-9-86"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "1471-2288-9-86"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2009/05/15 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2009/12/30 00:00"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2010/01/01 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2010/01/01 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2010/02/02 06:00"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2009/12/30 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 37,
+   "fulljournalname": "BMC medical research methodology",
+   "elocationid": "doi: 10.1186/1471-2288-9-86",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2009/12/30 00:00",
+   "sortfirstauthor": "Wetterslev J",
+   "vernaculartitle": ""
+  },
+  "30652356": {
+   "uid": "30652356",
+   "pubdate": "2019 May 20",
+   "epubdate": "2019 Jan 16",
+   "source": "Stat Med",
+   "authors": [
+    {
+     "name": "Morris TP",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "White IR",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Crowther MJ",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Crowther MJ",
+   "title": "Using simulation studies to evaluate statistical methods.",
+   "sorttitle": "using simulation studies to evaluate statistical methods",
+   "volume": "38",
+   "issue": "11",
+   "pages": "2074-2102",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "8215016",
+   "issn": "0277-6715",
+   "essn": "1097-0258",
+   "pubtype": [
+    "Journal Article",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "30652356"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC6492164"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC6492164;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1002/sim.8086"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2017/11/29 00:00"
+    },
+    {
+     "pubstatus": "revised",
+     "date": "2018/08/23 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2018/11/02 00:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2019/01/18 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2020/08/28 06:00"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2019/01/18 06:00"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2019/05/01 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 76,
+   "fulljournalname": "Statistics in medicine",
+   "elocationid": "doi: 10.1002/sim.8086",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2019/05/20 00:00",
+   "sortfirstauthor": "Morris TP",
+   "vernaculartitle": ""
+  },
+  "38234059": {
+   "uid": "38234059",
+   "pubdate": "2024 Dec",
+   "epubdate": "2024 Jan 17",
+   "source": "Eval Rev",
+   "authors": [
+    {
+     "name": "Robertson SE",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Steingrimsson JA",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Dahabreh IJ",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Dahabreh IJ",
+   "title": "Cluster Randomized Trials Designed to Support Generalizable Inferences.",
+   "sorttitle": "cluster randomized trials designed to support generalizable inferences",
+   "volume": "48",
+   "issue": "6",
+   "pages": "1088-1114",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "8004942",
+   "issn": "0193-841X",
+   "essn": "1552-3926",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "38234059"
+    },
+    {
+     "idtype": "mid",
+     "idtypen": 8,
+     "value": "NIHMS2036994"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC11626727"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC11626727;manuscript-id: NIHMS2036994;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1177/0193841X231169557"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "medline",
+     "date": "2024/09/28 22:43"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2024/01/18 06:42"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2024/01/18 00:43"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2025/12/01 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 47,
+   "fulljournalname": "Evaluation review",
+   "elocationid": "doi: 10.1177/0193841X231169557",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2024/12/01 00:00",
+   "sortfirstauthor": "Robertson SE",
+   "vernaculartitle": ""
+  },
+  "9310563": {
+   "uid": "9310563",
+   "pubdate": "1997 Sep 13",
+   "epubdate": "",
+   "source": "BMJ",
+   "authors": [
+    {
+     "name": "Egger M",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Davey Smith G",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Schneider M",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Minder C",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Minder C",
+   "title": "Bias in meta-analysis detected by a simple, graphical test.",
+   "sorttitle": "bias in meta analysis detected by a simple graphical test",
+   "volume": "315",
+   "issue": "7109",
+   "pages": "629-34",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "8900488",
+   "issn": "0959-8138",
+   "essn": "1468-5833",
+   "pubtype": [
+    "Journal Article",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "4",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "9310563"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC2127453"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC2127453;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1136/bmj.315.7109.629"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "pubmed",
+     "date": "1997/10/06 00:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "1997/10/06 00:01"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "1997/10/06 00:00"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "1997/09/13 00:00"
+    }
+   ],
+   "references": [
+    {
+     "refsource": "BMJ. 1998 Feb 7;316(7129):469; author reply 470-1.",
+     "reftype": "Comment in",
+     "pmid": 9492685,
+     "note": ""
+    },
+    {
+     "refsource": "BMJ. 1998 Feb 7;316(7129):469-70; author reply 470-1.",
+     "reftype": "Comment in",
+     "pmid": 9492686,
+     "note": ""
+    },
+    {
+     "refsource": "BMJ. 1998 Feb 7;316(7129):470; author reply 470-1.",
+     "reftype": "Comment in",
+     "pmid": 9492687,
+     "note": ""
+    },
+    {
+     "refsource": "BMJ. 1998 Feb 7;316(7129):470; author reply 470-1.",
+     "reftype": "Comment in",
+     "pmid": 9492688,
+     "note": ""
+    },
+    {
+     "refsource": "BMJ. 1998 Feb 7;316(7129):471.",
+     "reftype": "Comment in",
+     "pmid": 9492689,
+     "note": ""
+    },
+    {
+     "refsource": "BMJ. 1998 Feb 7;316(7129):471.",
+     "reftype": "Comment in",
+     "pmid": 9492690,
+     "note": ""
+    },
+    {
+     "refsource": "BMJ. 1999 Oct 2;319(7214):917-8. doi: 10.1136/bmj.319.7214.917.",
+     "reftype": "Comment in",
+     "pmid": 10506060,
+     "note": ""
+    }
+   ],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": "",
+   "fulljournalname": "BMJ (Clinical research ed.)",
+   "elocationid": "",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "1997/09/13 00:00",
+   "sortfirstauthor": "Egger M",
+   "vernaculartitle": ""
+  },
+  "20704705": {
+   "uid": "20704705",
+   "pubdate": "2010 Aug 12",
+   "epubdate": "2010 Aug 12",
+   "source": "Trials",
+   "authors": [
+    {
+     "name": "Kent DM",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Rothwell PM",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Ioannidis JP",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Altman DG",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Hayward RA",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Hayward RA",
+   "title": "Assessing and reporting heterogeneity in treatment effects in clinical trials: a proposal.",
+   "sorttitle": "assessing and reporting heterogeneity in treatment effects in clinical trials a proposal",
+   "volume": "11",
+   "issue": "",
+   "pages": "85",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101263253",
+   "issn": "",
+   "essn": "1745-6215",
+   "pubtype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't",
+    "Research Support, U.S. Gov't, Non-P.H.S."
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "3",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "20704705"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC2928211"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC2928211;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1186/1745-6215-11-85"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "1745-6215-11-85"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2010/04/16 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2010/08/12 00:00"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2010/08/14 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2010/08/14 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2010/09/30 06:00"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2010/08/12 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 72,
+   "fulljournalname": "Trials",
+   "elocationid": "doi: 10.1186/1745-6215-11-85",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2010/08/12 00:00",
+   "sortfirstauthor": "Kent DM",
+   "vernaculartitle": ""
+  },
+  "42907698": {
+   "uid": "42907698",
+   "pubdate": "2026 Oct 21",
+   "epubdate": "2026 Oct 21",
+   "source": "Ther Innov Regul Sci",
+   "authors": [
+    {
+     "name": "Tuan DA",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Tuan DA",
+   "title": "A Pragmatic Implementation Framework for Phase 2 Trials with Invasive Endpoints: Estimands, Missing Outcomes, and Decision-Ready Evidence.",
+   "sorttitle": "pragmatic implementation framework for phase 2 trials with invasive endpoints estimands missing outcomes and decision ready evidence",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101597411",
+   "issn": "2168-4790",
+   "essn": "2168-4804",
+   "pubtype": [
+    "Letter"
+   ],
+   "recordstatus": "PubMed - as supplied by publisher",
+   "pubstatus": "10",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "42907698"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1007/s43441-026-01066-z"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "10.1007/s43441-026-01066-z"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2026/04/22 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2026/10/16 00:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2026/10/22 23:29"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2026/10/22 23:29"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2026/10/22 21:33"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": "",
+   "fulljournalname": "Therapeutic innovation & regulatory science",
+   "elocationid": "doi: 10.1007/s43441-026-01066-z",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2026/10/21 00:00",
+   "sortfirstauthor": "Tuan DA",
+   "vernaculartitle": ""
+  }
+ }
+}

@@ -1,0 +1,942 @@
+
+
+######## log_browser_chrome.txt ########
+{"secs": 4.7, "status": "Ready. Self-check passed (134 values, max |diff| 0.0e+0). Loaded in 4.4 s.", "ua": "156.0.8078.47", "step": "first_load", "t": "12:09:26"}
+{"analysis_id": "statins-hf-r1", "rows": 7, "step": "example_loaded", "t": "12:09:27"}
+{"val": "Errors: none\n\nWarnings: none\n\nFlags (6)\n\nF_ESTIMAND_MISMATCH estimates[0]: estimand type 'mITT' differs from target 'ITT'; pooled values do not estimate the same quantity\nF_ESTIMAND_MISMATCH estimates[2]: estimand type 'other' differs from target 'ITT'; pooled values do not estimate the same quantit", "rct": "RCT-only (Bayesian random effects, tau ~ HalfNormal(0.5)) — primary resul
+{"secs": 0.55, "run": "Computed in this browser (Pyodide).\n\nRCT-only (Bayesian random effects, tau ~ HalfNormal(0.5)) — primary result\n\nMedian ratio 0.974 (95% credible interval 0.619–1.535); P(ratio < 1) = 0.625; k = 2.\n\nInformation fraction against the clinically relevant ratio 0.85: 2.388 (random-effects SE); 2.388 (common-effect SE).\n\nStatistical prior-data conflict diagnostic (separat
+{"button": "Download kotha_job.json", "file": "kotha_job.json", "bytes": 5520, "step": "download", "t": "12:09:29"}
+{"button": "Download result JSON", "file": "kotha_result.json", "bytes": 15602, "step": "download", "t": "12:09:30"}
+{"button": "Download HTML report", "file": "kotha_report.html", "bytes": 10033, "step": "download", "t": "12:09:30"}
+{"item": "windows_cli_LF_result", "file": "結果 statins.json", "text": "Imported result VERIFIED by recomputation and matched to the job in this form. File states it was computed by: python-cli, Python 3.12.10 (not verified).\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MATCH (193 numbers, max |diff| 2.2e-15 <= 1e-10; all other fields identical)
+{"item": "windows_cli_CRLFengine_result", "file": "結果 statins.json", "text": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)\nNot verified: who produced the file, its runtime/b
+{"item": "F1", "file": "F1_number_edited_rehashed.json", "text": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: MISMATCH (the result was computed from different inputs)\nNot verified: who produced the file, its runtime/build metadata and timestamp, and whether the 
+{"item": "F4", "file": "F4_stagec_upgraded_rehashed.json", "text": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: MISMATCH (the result was computed from different inputs)\nNot verified: who produced the file, its runtime/build metadata and timestamp, and whether th
+{"ls": 0, "ss": 0, "cookie": "", "idb": [], "caches": [], "sw": 0, "step": "storage", "t": "12:09:40"}
+{"total": 21, "non_same_origin_or_non_GET": [], "step": "network_summary", "t": "12:09:40"}
+
+
+######## log_browser_edge.txt ########
+{"secs": 4.97, "status": "Ready. Self-check passed (134 values, max |diff| 0.0e+0). Loaded in 4.6 s.", "ua": "158.0.4370.33", "step": "first_load", "t": "12:09:36"}
+{"analysis_id": "statins-hf-r1", "rows": 7, "step": "example_loaded", "t": "12:09:37"}
+{"val": "Errors: none\n\nWarnings: none\n\nFlags (6)\n\nF_ESTIMAND_MISMATCH estimates[0]: estimand type 'mITT' differs from target 'ITT'; pooled values do not estimate the same quantity\nF_ESTIMAND_MISMATCH estimates[2]: estimand type 'other' differs from target 'ITT'; pooled values do not estimate the same quantit", "rct": "RCT-only (Bayesian random effects, tau ~ HalfNormal(0.5)) — primary resul
+{"secs": 0.55, "run": "Computed in this browser (Pyodide).\n\nRCT-only (Bayesian random effects, tau ~ HalfNormal(0.5)) — primary result\n\nMedian ratio 0.974 (95% credible interval 0.619–1.535); P(ratio < 1) = 0.625; k = 2.\n\nInformation fraction against the clinically relevant ratio 0.85: 2.388 (random-effects SE); 2.388 (common-effect SE).\n\nStatistical prior-data conflict diagnostic (separat
+{"button": "Download kotha_job.json", "file": "kotha_job.json", "bytes": 5520, "step": "download", "t": "12:09:40"}
+{"button": "Download result JSON", "file": "kotha_result.json", "bytes": 15602, "step": "download", "t": "12:09:40"}
+{"button": "Download HTML report", "file": "kotha_report.html", "bytes": 10033, "step": "download", "t": "12:09:40"}
+{"item": "windows_cli_LF_result", "file": "結果 statins.json", "text": "Imported result VERIFIED by recomputation and matched to the job in this form. File states it was computed by: python-cli, Python 3.12.10 (not verified).\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MATCH (193 numbers, max |diff| 2.2e-15 <= 1e-10; all other fields identical)
+{"item": "windows_cli_CRLFengine_result", "file": "結果 statins.json", "text": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)\nNot verified: who produced the file, its runtime/b
+{"item": "F1", "file": "F1_number_edited_rehashed.json", "text": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: MISMATCH (the result was computed from different inputs)\nNot verified: who produced the file, its runtime/build metadata and timestamp, and whether the 
+{"item": "F4", "file": "F4_stagec_upgraded_rehashed.json", "text": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: MISMATCH (the result was computed from different inputs)\nNot verified: who produced the file, its runtime/build metadata and timestamp, and whether th
+{"ls": 0, "ss": 0, "cookie": "", "idb": [], "caches": [], "sw": 0, "step": "storage", "t": "12:09:51"}
+{"total": 21, "non_same_origin_or_non_GET": [], "step": "network_summary", "t": "12:09:51"}
+
+
+######## log_cli_crlf312.txt ########
+kotha 0.1.0
+### [crlf312] example statins
+  F_ESTIMAND_MISMATCH        estimates[4]: estimand type 'other' differs from target 'ITT'; pooled values do not estimate the same quantity
+  F_ESTIMAND_MISMATCH        estimates[5]: estimand type 'other' differs from target 'ITT'; pooled values do not estimate the same quantity
+  F_ESTIMAND_MISMATCH        estimates[6]: estimand type 'other' differs from target 'ITT'; pooled values do not estimate the same quantity
+validate exit=0
+kotha.exe : kotha: internal error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 213-214: 
+character maps to <undefined> (re-run with --verbose for details)
+At <local-win> 検証 S3R\s3w_cli.ps1:21 char:2
++  & $k run "$ex\${n}_job.json" --output "$o\結果 $n.json" --report "$o\報 ...
++  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: internal...se for details):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+run exit=1
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+report exit=0
+(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b, c)
+verify(own,--job) exit=0
+  E_RECOMPUTE                software.engine_matches_frozen_r1: value (file 'True', recomputed 'False')
+  E_RECOMPUTE                software.engine_sha256: value (file "'7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef'", recomputed "'915e76169bda45aa46bb1f530e0cd7993961d3421de6e6bc7ef06746134028cf'")
+NOT VERIFIED
+verify(shipped Linux example result) exit=3
+### [crlf312] example magnesium
+errors: 0
+warnings: 0
+flags: 0
+validate exit=0
+kotha.exe : kotha: internal error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 216-217: 
+character maps to <undefined> (re-run with --verbose for details)
+At <local-win> 検証 S3R\s3w_cli.ps1:21 char:2
++  & $k run "$ex\${n}_job.json" --output "$o\結果 $n.json" --report "$o\報 ...
++  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: internal...se for details):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+run exit=1
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+report exit=0
+(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b, c)
+verify(own,--job) exit=0
+  E_RECOMPUTE                software.engine_matches_frozen_r1: value (file 'True', recomputed 'False')
+  E_RECOMPUTE                software.engine_sha256: value (file "'7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef'", recomputed "'915e76169bda45aa46bb1f530e0cd7993961d3421de6e6bc7ef06746134028cf'")
+NOT VERIFIED
+verify(shipped Linux example result) exit=3
+### [crlf312] example synthetic_credible
+  F_SYNTHETIC                estimates[2]: synthetic illustrative value, not real data
+  F_SYNTHETIC                estimates[3]: synthetic illustrative value, not real data
+  F_SYNTHETIC                estimates[4]: synthetic illustrative value, not real data
+validate exit=0
+kotha.exe : kotha: internal error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 247-248: 
+character maps to <undefined> (re-run with --verbose for details)
+At <local-win> 検証 S3R\s3w_cli.ps1:21 char:2
++  & $k run "$ex\${n}_job.json" --output "$o\結果 $n.json" --report "$o\報 ...
++  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: internal...se for details):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+run exit=1
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+report exit=0
+(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b, c)
+verify(own,--job) exit=0
+  E_RECOMPUTE                software.engine_matches_frozen_r1: value (file 'True', recomputed 'False')
+  E_RECOMPUTE                software.engine_sha256: value (file "'7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef'", recomputed "'915e76169bda45aa46bb1f530e0cd7993961d3421de6e6bc7ef06746134028cf'")
+NOT VERIFIED
+verify(shipped Linux example result) exit=3
+### [crlf312] example synthetic_not_credible
+  F_SYNTHETIC                estimates[2]: synthetic illustrative value, not real data
+  F_SYNTHETIC                estimates[3]: synthetic illustrative value, not real data
+  F_SYNTHETIC                estimates[4]: synthetic illustrative value, not real data
+validate exit=0
+kotha.exe : kotha: internal error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 218-219: 
+character maps to <undefined> (re-run with --verbose for details)
+At <local-win> 検証 S3R\s3w_cli.ps1:21 char:2
++  & $k run "$ex\${n}_job.json" --output "$o\結果 $n.json" --report "$o\報 ...
++  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: internal...se for details):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+run exit=1
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+report exit=0
+(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b, c)
+verify(own,--job) exit=0
+  E_RECOMPUTE                software.engine_matches_frozen_r1: value (file 'True', recomputed 'False')
+  E_RECOMPUTE                software.engine_sha256: value (file "'7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef'", recomputed "'915e76169bda45aa46bb1f530e0cd7993961d3421de6e6bc7ef06746134028cf'")
+NOT VERIFIED
+verify(shipped Linux example result) exit=3
+### [crlf312] forged
+F0_number_edited_not_rehashed.json exit=3 :: NOT VERIFIED
+F10_stagec_changed_consistent_rerun.json exit=3 :: NOT VERIFIED
+F1_number_edited_rehashed.json exit=3 :: NOT VERIFIED
+F2_settings_edited_rehashed.json exit=3 :: NOT VERIFIED
+F3_engine_hash_edited_rehashed.json exit=3 :: NOT VERIFIED
+F4_stagec_upgraded_rehashed.json exit=3 :: NOT VERIFIED
+F5_version_rehashed.json exit=3 :: NOT VERIFIED
+F6_limitations_dropped_rehashed.json exit=3 :: NOT VERIFIED
+F7_tiny_1e-9_rehashed.json exit=3 :: NOT VERIFIED
+F8_method_dropped_rehashed.json exit=3 :: NOT VERIFIED
+F9_type_changed_rehashed.json exit=3 :: NOT VERIFIED
+G1_genuine_synthetic_credible.json exit=3 :: NOT VERIFIED
+G2_genuine_runtime_metadata_edited.json exit=3 :: NOT VERIFIED
+F10 --job statins_job exit=3 ::   E_RECOMPUTE                software.engine_sha256: value (file "'7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef'", recomputed "'915e76169bda45aa46bb1f530e0cd7993961d3421de6e6bc7ef06746134028cf'") | NOT VERIFIED
+### [crlf312] error inputs
+missing exit=2
+kotha.exe : kotha: error: result file not found: <local-win> \u691c\u8a3c 
+S3R\out_crlf312\\u5b58\u5728\u3057\u306a\u3044 \u30d5\u30a1\u30a4\u30eb.json
+At <local-win> 検証 S3R\s3w_cli.ps1:31 char:8
++ $out = & $k verify "$o\存在しない ファイル.json" 2>&1; "missing exit=$LASTEXIT ...
++        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: error: r...30a4\u30eb.json:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+malformed verify exit=2
+kotha.exe : kotha: error: result file is not valid JSON (Unexpected UTF-8 BOM (decode using utf-8-sig) at line 1, 
+column 1): <local-win> \u691c\u8a3c S3R\out_crlf312\\u58ca\u308c\u305f JSON.json
+At <local-win> 検証 S3R\s3w_cli.ps1:33 char:8
++ $out = & $k verify "$o\壊れた JSON.json" 2>&1; "malformed verify exit=$L ...
++        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: error: r...u305f JSON.json:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+malformed validate exit=2
+kotha.exe : kotha: error: job file is not valid JSON (Unexpected UTF-8 BOM (decode using utf-8-sig) at line 1, column 
+1): <local-win> \u691c\u8a3c S3R\out_crlf312\\u58ca\u308c\u305f JSON.json
+At <local-win> 検証 S3R\s3w_cli.ps1:34 char:8
++ $out = & $k validate "$o\壊れた JSON.json" 2>&1; "malformed validate exi ...
++        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: error: j...u305f JSON.json:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+malformed run exit=2
+kotha.exe : kotha: error: job file is not valid JSON (Unexpected UTF-8 BOM (decode using utf-8-sig) at line 1, column 
+1): <local-win> \u691c\u8a3c S3R\out_crlf312\\u58ca\u308c\u305f JSON.json
+At <local-win> 検証 S3R\s3w_cli.ps1:35 char:8
++ $out = & $k run "$o\壊れた JSON.json" --output "$o\x.json" 2>&1; "malfor ...
++        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: error: j...u305f JSON.json:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+
+######## log_cli_lf312.txt ########
+### [lf312] build Python 3.12 from wip_lf 2026-11-22T12:02:29.1103940+00:00
+Successfully built kotha-0.1.0.tar.gz and kotha-0.1.0-py3-none-any.whl
+kotha-0.1.0-py3-none-any.whl sha256=E7B1E6B383EBDA77FE325E39880731DE3C703B36CBDAB58F86835AE5C8AFCCA0
+kotha-0.1.0.tar.gz sha256=865888EF602AACDE007DAC5CE41918F1942369748003644E9924870AFD746B3A
+install wheel secs=13.6569283
+Python 3.12.10
+### [lf312] pytest
+.........................................................                [100%]
+57 passed in 22.19s
+pytest exit=0
+kotha 0.1.0
+### [lf312] example statins
+  F_ESTIMAND_MISMATCH        estimates[4]: estimand type 'other' differs from target 'ITT'; pooled values do not estimate the same quantity
+  F_ESTIMAND_MISMATCH        estimates[5]: estimand type 'other' differs from target 'ITT'; pooled values do not estimate the same quantity
+  F_ESTIMAND_MISMATCH        estimates[6]: estimand type 'other' differs from target 'ITT'; pooled values do not estimate the same quantity
+validate exit=0
+kotha.exe : kotha: internal error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 213-214: 
+character maps to <undefined> (re-run with --verbose for details)
+At <local-win> 検証 S3R\s3w_cli.ps1:21 char:2
++  & $k run "$ex\${n}_job.json" --output "$o\結果 $n.json" --report "$o\報 ...
++  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: internal...se for details):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+run exit=1
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+report exit=0
+(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b, c)
+verify(own,--job) exit=0
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b)
+verify(shipped Linux example result) exit=0
+### [lf312] example magnesium
+errors: 0
+warnings: 0
+flags: 0
+validate exit=0
+kotha.exe : kotha: internal error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 216-217: 
+character maps to <undefined> (re-run with --verbose for details)
+At <local-win> 検証 S3R\s3w_cli.ps1:21 char:2
++  & $k run "$ex\${n}_job.json" --output "$o\結果 $n.json" --report "$o\報 ...
++  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: internal...se for details):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+run exit=1
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+report exit=0
+(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b, c)
+verify(own,--job) exit=0
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b)
+verify(shipped Linux example result) exit=0
+### [lf312] example synthetic_credible
+  F_SYNTHETIC                estimates[2]: synthetic illustrative value, not real data
+  F_SYNTHETIC                estimates[3]: synthetic illustrative value, not real data
+  F_SYNTHETIC                estimates[4]: synthetic illustrative value, not real data
+validate exit=0
+kotha.exe : kotha: internal error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 247-248: 
+character maps to <undefined> (re-run with --verbose for details)
+At <local-win> 検証 S3R\s3w_cli.ps1:21 char:2
++  & $k run "$ex\${n}_job.json" --output "$o\結果 $n.json" --report "$o\報 ...
++  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: internal...se for details):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+run exit=1
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+report exit=0
+(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b, c)
+verify(own,--job) exit=0
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b)
+verify(shipped Linux example result) exit=0
+### [lf312] example synthetic_not_credible
+  F_SYNTHETIC                estimates[2]: synthetic illustrative value, not real data
+  F_SYNTHETIC                estimates[3]: synthetic illustrative value, not real data
+  F_SYNTHETIC                estimates[4]: synthetic illustrative value, not real data
+validate exit=0
+kotha.exe : kotha: internal error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 218-219: 
+character maps to <undefined> (re-run with --verbose for details)
+At <local-win> 検証 S3R\s3w_cli.ps1:21 char:2
++  & $k run "$ex\${n}_job.json" --output "$o\結果 $n.json" --report "$o\報 ...
++  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: internal...se for details):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+run exit=1
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+report exit=0
+(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b, c)
+verify(own,--job) exit=0
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b)
+verify(shipped Linux example result) exit=0
+### [lf312] forged
+F0_number_edited_not_rehashed.json exit=3 :: NOT VERIFIED
+F10_stagec_changed_consistent_rerun.json exit=0 :: VERIFIED (a, b)
+F1_number_edited_rehashed.json exit=3 :: NOT VERIFIED
+F2_settings_edited_rehashed.json exit=3 :: NOT VERIFIED
+F3_engine_hash_edited_rehashed.json exit=3 :: NOT VERIFIED
+F4_stagec_upgraded_rehashed.json exit=3 :: NOT VERIFIED
+F5_version_rehashed.json exit=3 :: NOT VERIFIED
+F6_limitations_dropped_rehashed.json exit=3 :: NOT VERIFIED
+F7_tiny_1e-9_rehashed.json exit=3 :: NOT VERIFIED
+F8_method_dropped_rehashed.json exit=3 :: NOT VERIFIED
+F9_type_changed_rehashed.json exit=3 :: NOT VERIFIED
+G1_genuine_synthetic_credible.json exit=0 :: VERIFIED (a, b)
+G2_genuine_runtime_metadata_edited.json exit=0 :: VERIFIED (a, b)
+F10 --job statins_job exit=3 ::   E_INPUT_HASH               input_hash: result was computed from different inputs than the job in this session | NOT VERIFIED
+### [lf312] error inputs
+missing exit=2
+kotha.exe : kotha: error: result file not found: <local-win> \u691c\u8a3c 
+S3R\out_lf312\\u5b58\u5728\u3057\u306a\u3044 \u30d5\u30a1\u30a4\u30eb.json
+At <local-win> 検証 S3R\s3w_cli.ps1:31 char:8
++ $out = & $k verify "$o\存在しない ファイル.json" 2>&1; "missing exit=$LASTEXIT ...
++        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: error: r...30a4\u30eb.json:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+malformed verify exit=2
+kotha.exe : kotha: error: result file is not valid JSON (Unexpected UTF-8 BOM (decode using utf-8-sig) at line 1, 
+column 1): <local-win> \u691c\u8a3c S3R\out_lf312\\u58ca\u308c\u305f JSON.json
+At <local-win> 検証 S3R\s3w_cli.ps1:33 char:8
++ $out = & $k verify "$o\壊れた JSON.json" 2>&1; "malformed verify exit=$L ...
++        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: error: r...u305f JSON.json:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+malformed validate exit=2
+kotha.exe : kotha: error: job file is not valid JSON (Unexpected UTF-8 BOM (decode using utf-8-sig) at line 1, column 
+1): <local-win> \u691c\u8a3c S3R\out_lf312\\u58ca\u308c\u305f JSON.json
+At <local-win> 検証 S3R\s3w_cli.ps1:34 char:8
++ $out = & $k validate "$o\壊れた JSON.json" 2>&1; "malformed validate exi ...
++        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: error: j...u305f JSON.json:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+malformed run exit=2
+kotha.exe : kotha: error: job file is not valid JSON (Unexpected UTF-8 BOM (decode using utf-8-sig) at line 1, column 
+1): <local-win> \u691c\u8a3c S3R\out_lf312\\u58ca\u308c\u305f JSON.json
+At <local-win> 検証 S3R\s3w_cli.ps1:35 char:8
++ $out = & $k run "$o\壊れた JSON.json" --output "$o\x.json" 2>&1; "malfor ...
++        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: error: j...u305f JSON.json:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+
+######## log_enc_lf312.txt ########
+### stdout encoding probe: python sys.stdout.encoding when piped
+cp1252 cp1252
+### run statins, stdout to real console window (Start-Process, no redirection)
+console-window run exit=0
+### run statins piped with PYTHONIOENCODING=utf-8 (workaround)
+analysis statins-hf-r1 sha256:73627b5550601de8612f01712e5a4125ac0efe85902ed6853c031955ca8c0d44
+RCT-only median ratio 0.974 (0.619-1.535); borrowing status: exploratory
+wrote <local-win> 検証 S3R\out_lf312_enc\結果 statins utf8.json
+piped+PYTHONIOENCODING run exit=0
+### run statins piped, ASCII output path (control)
+kotha.exe : kotha: internal error: UnicodeEncodeError: 'charmap' codec can't encode characters in position 213-214: 
+character maps to <undefined> (re-run with --verbose for details)
+At <local-win> 検証 S3R\s3w_enc.ps1:9 char:1
++ & $k run "$ex\statins_job.json" --output "$o\ascii_statins.json" --re ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (kotha: internal...se for details):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+piped ascii-path run exit=1
+### malformed JSON without BOM
+malformed(noBOM) verify exit=2
+kotha: error: result file is not valid JSON (Expecting value at line 1, column 33): <local-win> \u691c\u8a3c S3R\out_lf312_enc\\u58ca\u308c\u305f noBOM.json
+malformed(noBOM) validate exit=2
+kotha: error: job file is not valid JSON (Expecting value at line 1, column 33): <local-win> \u691c\u8a3c S3R\out_lf312_enc\\u58ca\u308c\u305f noBOM.json
+### CRLF and BOM copies of statins_job.json
+statins_job CRLF.json first3bytes=7B0D0A crlf=180
+  F_ESTIMAND_MISMATCH        estimates[6]: estimand type 'other' differs from target 'ITT'; pooled values do not estimate the same quantity
+validate exit=0
+RCT-only median ratio 0.974 (0.619-1.535); borrowing status: exploratory
+wrote <local-win> 検証 S3R\out_lf312_enc\result_from statins_job CRLF.json
+run exit=0
+sha256:73627b5550601de8612f01712e5a4125ac0efe85902ed6853c031955ca8c0d44
+statins_job BOM.json first3bytes=EFBBBF crlf=0
+kotha: error: job file is not valid JSON (Unexpected UTF-8 BOM (decode using utf-8-sig) at line 1, column 1): <local-win> \u691c\u8a3c S3R\out_lf312_enc\statins_job BOM.json
+validate exit=2
+kotha: error: job file is not valid JSON (Unexpected UTF-8 BOM (decode using utf-8-sig) at line 1, column 1): <local-win> 検証 S3R\out_lf312_enc\statins_job BOM.json
+run exit=2
+kotha: error: job file is not valid JSON (Unexpected UTF-8 BOM (decode using utf-8-sig) at line 1, column 1): <local-win> \u691c\u8a3c S3R\out_lf312_enc\statins_job BOM.json
+statins_job PS51-SetContent-UTF8.json first3bytes=EFBBBF crlf=1
+kotha: error: job file is not valid JSON (Unexpected UTF-8 BOM (decode using utf-8-sig) at line 1, column 1): <local-win> \u691c\u8a3c S3R\out_lf312_enc\statins_job PS51-SetContent-UTF8.json
+validate exit=2
+kotha: error: job file is not valid JSON (Unexpected UTF-8 BOM (decode using utf-8-sig) at line 1, column 1): <local-win> 検証 S3R\out_lf312_enc\statins_job PS51-SetContent-UTF8.json
+run exit=2
+kotha: error: job file is not valid JSON (Unexpected UTF-8 BOM (decode using utf-8-sig) at line 1, column 1): <local-win> \u691c\u8a3c S3R\out_lf312_enc\statins_job PS51-SetContent-UTF8.json
+sha256:73627b5550601de8612f01712e5a4125ac0efe85902ed6853c031955ca8c0d44
+### PowerShell 7 present?
+
+
+######## log_http_server.txt ########
+python.exe : 127.0.0.1 - - [22/Nov/2026 12:07:23] "GET / HTTP/1.1" 200 -
+At line:1 char:45
++ ... HA 検証 S3R"; & "$r\wl\Scripts\python.exe" -m http.server 8000 --bind 1 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (127.0.0.1 - - [...HTTP/1.1" 200 -:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+127.0.0.1 - - [22/Nov/2026 12:07:23] "GET /app.css HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:23] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:23] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:23] "GET /manifest.json HTTP/1.1" 304 -
+127.0.0.1 - - [22/Nov/2026 12:07:23] "GET /worker.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:23] "GET /pyodide/pyodide.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:23] "GET /pyodide/python_stdlib.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:23] "GET /pyodide/pyodide.asm.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:23] "GET /pyodide/pyodide.asm.wasm HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:23] "GET /pyodide/pyodide-lock.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:25] "GET /pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:25] "GET /pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:25] "GET /pyodide/openblas-0.3.26.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:26] "GET /py/kotha-src.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:07:28] "GET /examples/synthetic_credible_result.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:17] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:17] "GET /app.css HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:17] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:17] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:17] "GET /manifest.json HTTP/1.1" 304 -
+127.0.0.1 - - [22/Nov/2026 12:08:17] "GET /worker.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:17] "GET /pyodide/pyodide.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:17] "GET /pyodide/python_stdlib.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:17] "GET /pyodide/pyodide.asm.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:17] "GET /pyodide/pyodide.asm.wasm HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:17] "GET /pyodide/pyodide-lock.json HTTP/1.1" 200 -
+----------------------------------------
+Exception occurred during processing of request from ('127.0.0.1', 50638)
+Traceback (most recent call last):
+  File "C:\Program Files\Python312\Lib\socketserver.py", line 697, in process_request_thread
+    self.finish_request(request, client_address)
+  File "C:\Program Files\Python312\Lib\http\server.py", line 1311, in finish_request
+    self.RequestHandlerClass(request, client_address, self,
+  File "C:\Program Files\Python312\Lib\http\server.py", line 672, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Program Files\Python312\Lib\socketserver.py", line 766, in __init__
+    self.handle()
+  File "C:\Program Files\Python312\Lib\http\server.py", line 436, in handle
+    self.handle_one_request()
+  File "C:\Program Files\Python312\Lib\http\server.py", line 424, in handle_one_request
+    method()
+  File "C:\Program Files\Python312\Lib\http\server.py", line 679, in do_GET
+    self.copyfile(f, self.wfile)
+  File "C:\Program Files\Python312\Lib\http\server.py", line 878, in copyfile
+    shutil.copyfileobj(source, outputfile)
+  File "C:\Program Files\Python312\Lib\shutil.py", line 204, in copyfileobj
+    fdst_write(buf)
+  File "C:\Program Files\Python312\Lib\socketserver.py", line 845, in write
+    self._sock.sendall(b)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+----------------------------------------
+127.0.0.1 - - [22/Nov/2026 12:08:30] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:30] "GET /app.css HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:30] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:30] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:30] "GET /manifest.json HTTP/1.1" 304 -
+127.0.0.1 - - [22/Nov/2026 12:08:30] "GET /worker.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:30] "GET /pyodide/pyodide.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:30] "GET /pyodide/python_stdlib.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:30] "GET /pyodide/pyodide.asm.wasm HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:30] "GET /pyodide/pyodide-lock.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:30] "GET /pyodide/pyodide.asm.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:31] "GET /pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:31] "GET /pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:31] "GET /pyodide/openblas-0.3.26.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:32] "GET /py/kotha-src.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:34] "GET /examples/synthetic_credible_result.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:35] "GET /examples/statins_job.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:37] "GET /report_frame.html HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:37] "GET /report.css HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:49] "GET /app.css HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:49] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:49] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:49] "GET /manifest.json HTTP/1.1" 304 -
+127.0.0.1 - - [22/Nov/2026 12:08:50] "GET /worker.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:50] "GET /pyodide/pyodide.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:50] "GET /pyodide/python_stdlib.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:50] "GET /pyodide/pyodide.asm.wasm HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:50] "GET /pyodide/pyodide-lock.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:50] "GET /pyodide/pyodide.asm.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:51] "GET /pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:51] "GET /pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:51] "GET /pyodide/openblas-0.3.26.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:52] "GET /py/kotha-src.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:54] "GET /examples/synthetic_credible_result.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:55] "GET /examples/statins_job.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:58] "GET /report_frame.html HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:08:58] "GET /report.css HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:21] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:21] "GET /app.css HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:21] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:21] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:21] "GET /manifest.json HTTP/1.1" 304 -
+127.0.0.1 - - [22/Nov/2026 12:09:21] "GET /worker.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:22] "GET /pyodide/pyodide.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:22] "GET /pyodide/python_stdlib.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:22] "GET /pyodide/pyodide.asm.wasm HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:22] "GET /pyodide/pyodide-lock.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:22] "GET /pyodide/pyodide.asm.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:23] "GET /pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:23] "GET /pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:23] "GET /pyodide/openblas-0.3.26.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:24] "GET /py/kotha-src.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:26] "GET /examples/synthetic_credible_result.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:26] "GET /examples/statins_job.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:29] "GET /report_frame.html HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:29] "GET /report.css HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:31] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:31] "GET /app.css HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:31] "GET /app.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:32] "GET /manifest.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:32] "GET /manifest.json HTTP/1.1" 304 -
+127.0.0.1 - - [22/Nov/2026 12:09:32] "GET /worker.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:32] "GET /pyodide/pyodide.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:32] "GET /pyodide/python_stdlib.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:32] "GET /pyodide/pyodide.asm.wasm HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:32] "GET /pyodide/pyodide-lock.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:32] "GET /pyodide/pyodide.asm.js HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:33] "GET /pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:33] "GET /pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:33] "GET /pyodide/openblas-0.3.26.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:34] "GET /py/kotha-src.zip HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:36] "GET /examples/synthetic_credible_result.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:37] "GET /examples/statins_job.json HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:39] "GET /report_frame.html HTTP/1.1" 200 -
+127.0.0.1 - - [22/Nov/2026 12:09:39] "GET /report.css HTTP/1.1" 200 -
+
+
+######## log_manifest_workaround.txt ########
+{
+ "kotha_version": "0.1.0",
+ "schema_version": "1.0",
+ "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+ "source_commit": "",
+ "source_dirty": false,
+ "pyodide_version": "0.26.4",
+ "kotha_src_zip_sha256": "c5e9c0dd36fd91131fecaef4ed78a7d44ae074f7fbf792b2b3cfaff0a2daab16",
+ "wheel": "kotha-0.1.0-py3-none-any.whl"
+} 
+files: 31
+
+
+######## log_py311_sdist.txt ########
+### sdist (LF build, py3.12) in fresh venv s312 2026-11-22T12:05:13.2098045+00:00
+install sdist secs=14.6047851
+.........................................................                [100%]
+57 passed in 22.34s
+pytest exit=0
+analysis statins-hf-r1 sha256:73627b5550601de8612f01712e5a4125ac0efe85902ed6853c031955ca8c0d44
+RCT-only median ratio 0.974 (0.619-1.535); borrowing status: exploratory
+wrote <local-win> 検証 S3R\out_sdist312\結果 statins.json
+run exit=0
+VERIFIED (a, b, c)
+verify exit=0
+### Python 3.11: build from LF tree + wheel venv w311 2026-11-22T12:05:55.3055537+00:00
+Successfully built kotha-0.1.0.tar.gz and kotha-0.1.0-py3-none-any.whl
+kotha-0.1.0-py3-none-any.whl sha256=F91DEA5FA657D7EBF447CC9E9EA58E32294279F48A3681645134400FC12A5418
+kotha-0.1.0.tar.gz sha256=5261DBAE16C06EFA3808CF220CB3DEB2E7DED7DE952A180793FABAF384B705D9
+Python 3.11.9
+.........................................................                [100%]
+57 passed in 26.97s
+pytest exit=0
+analysis statins-hf-r1 sha256:73627b5550601de8612f01712e5a4125ac0efe85902ed6853c031955ca8c0d44
+RCT-only median ratio 0.974 (0.619-1.535); borrowing status: exploratory
+wrote <local-win> 検証 S3R\out_lf311\結果 statins.json
+run exit=0
+VERIFIED (a, b, c)
+verify exit=0
+
+
+######## log_step2a.txt ########
+### build venv 3.12 2026-11-22T12:00:56.1831395+00:00
+python.exe : 
+At <local-win> 検証 S3R\s3w_step2a.ps1:5 char:32
++ ... root\b312"; & "$root\b312\Scripts\python.exe" -m pip install -q build ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: <local-win> \u691c\u8a3c S3R\b312\Scripts\python.exe -m pip install 
+--upgrade pip
+build secs=4.9249075
+kotha-0.1.0-py3-none-any.whl 57B6E6224B13C5EB80B5C752492EC7F2CA8EEE36D6C419B3494DFFDF2324E44F
+kotha-0.1.0.tar.gz 9AE9B932B2212A0C137B4F1034FD328983176EDDBCC17F5CBCC38010573B27C3
+### wheel venv w 2026-11-22T12:01:06.6808308+00:00
+install secs=16.6155625
+Python 3.12.10
+
+jsonschema                4.26.0
+jsonschema-specifications 2025.9.1
+kotha                     0.1.0
+numpy                     2.5.5
+pytest                    9.2.0
+scipy                     1.18.1
+### pytest
+F........................................................                [100%]
+================================== FAILURES ===================================
+____________________________ test_engine_is_frozen ____________________________
+
+    def test_engine_is_frozen():
+>       assert engine_sha256() == FROZEN_ENGINE_SHA256
+E       AssertionError: assert '915e76169bda...06746134028cf' == '7b7d07f4bf6e...e6059a8a2e7ef'
+E         
+E         - 7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef
+E         + 915e76169bda45aa46bb1f530e0cd7993961d3421de6e6bc7ef06746134028cf
+
+rct-decomposition\R1\kotha_pkg\tests\test_package.py:25: AssertionError
+=========================== short test summary info ===========================
+FAILED rct-decomposition\R1\kotha_pkg\tests\test_package.py::test_engine_is_frozen
+1 failed, 56 passed in 23.18s
+pytest exit=1
+
+
+
+
+######## log_web_to_local.txt ########
+== chrome web result -> Windows CLI verify
+(a) integrity (schema, version, IDs, SHA-256): PASS
+(b) recomputation with this build's engine: MATCH (193 numbers, max |diff| 2.2e-15 <= 1e-10; all other fields identical)
+(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b, c)
+exit=0
+Traceback (most recent call last):
+  File "<local-win> 検証 S3R\tools\leafcmp.py", line 34, in <module>
+    if __name__ == "__main__": main(*sys.argv[1:5])
+                               ^^^^^^^^^^^^^^^^^^^^
+TypeError: main() missing 2 required positional arguments: 'out' and 'label'
+== edge web result -> Windows CLI verify
+(a) integrity (schema, version, IDs, SHA-256): PASS
+(b) recomputation with this build's engine: MATCH (193 numbers, max |diff| 2.2e-15 <= 1e-10; all other fields identical)
+(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b, c)
+exit=0
+Traceback (most recent call last):
+  File "<local-win> 検証 S3R\tools\leafcmp.py", line 34, in <module>
+    if __name__ == "__main__": main(*sys.argv[1:5])
+                               ^^^^^^^^^^^^^^^^^^^^
+TypeError: main() missing 2 required positional arguments: 'out' and 'label'
+    META_DIFF_EXPECTED software.runtime.pyodide None | '0.26.4'
+    META_DIFF_EXPECTED software.runtime.python '3.12.10' | '3.12.1'
+    META_DIFF_EXPECTED software.runtime.scipy '1.18.1' | '1.12.0'
+    META_DIFF_EXPECTED software.runtime.pyodide None | '0.26.4'
+    META_DIFF_EXPECTED software.runtime.python '3.12.10' | '3.12.1'
+    META_DIFF_EXPECTED software.runtime.scipy '1.18.1' | '1.12.0'
+
+
+######## s3w_cli.ps1 ########
+param([string]$Tree,[string]$V,[string]$Tag,[string]$Py="3.12",[switch]$Build)
+$ErrorActionPreference='Continue'; [Console]::OutputEncoding=[Text.Encoding]::UTF8
+$root = "$env:USERPROFILE\Desktop\KOTHA 検証 S3R"; Set-Location "$root\$Tree"
+$pkg="rct-decomposition\R1\kotha_pkg"
+if ($Build) {
+ "### [$Tag] build Python $Py from $Tree $(Get-Date -Format o)"
+ py -$Py -m venv "$root\b$Tag"; & "$root\b$Tag\Scripts\python.exe" -m pip install -q --disable-pip-version-check build 2>&1 | Out-Null
+ & "$root\b$Tag\Scripts\python.exe" -m build $pkg --outdir "$root\dist_$Tag" 2>&1 | Select -Last 1
+ Get-ChildItem "$root\dist_$Tag" | % { "$($_.Name) sha256=$((Get-FileHash $_.FullName).Hash)" }
+ py -$Py -m venv "$root\$V"
+ $t=Measure-Command { & "$root\$V\Scripts\python.exe" -m pip install -q --disable-pip-version-check (Get-ChildItem "$root\dist_$Tag\*.whl")[0].FullName pytest jsonschema 2>&1 | Out-Null }; "install wheel secs=$($t.TotalSeconds)"
+ & "$root\$V\Scripts\python.exe" -V
+ "### [$Tag] pytest"
+ & "$root\$V\Scripts\python.exe" -m pytest $pkg\tests -q -p no:cacheprovider 2>&1 | Select -Last 4; "pytest exit=$LASTEXITCODE"
+}
+$k="$root\$V\Scripts\kotha.exe"; $ex="$root\$Tree\$pkg\examples"; $o="$root\out_$Tag"; New-Item -ItemType Directory -Force $o | Out-Null
+& $k --version
+foreach ($n in "statins","magnesium","synthetic_credible","synthetic_not_credible") {
+ "### [$Tag] example $n"
+ & $k validate "$ex\${n}_job.json" 2>&1 | Select -Last 3; "validate exit=$LASTEXITCODE"
+ & $k run "$ex\${n}_job.json" --output "$o\結果 $n.json" --report "$o\報告 $n.html" 2>&1 | Select -Last 3; "run exit=$LASTEXITCODE"
+ & $k report "$o\結果 $n.json" --output "$o\再報告 $n.html" 2>&1 | Select -Last 2; "report exit=$LASTEXITCODE"
+ & $k verify "$o\結果 $n.json" --job "$ex\${n}_job.json" 2>&1 | Select -Last 3; "verify(own,--job) exit=$LASTEXITCODE"
+ & $k verify "$ex\${n}_result.json" 2>&1 | Select -Last 3; "verify(shipped Linux example result) exit=$LASTEXITCODE"
+}
+"### [$Tag] forged"
+Get-ChildItem "$root\branch_tip\rct-decomposition\R1\docs\software_s3_repair\evidence\forged\*.json" | % { $out = & $k verify $_.FullName 2>&1; "$($_.Name) exit=$LASTEXITCODE :: $(($out | Select -Last 1))" }
+$f10="$root\branch_tip\rct-decomposition\R1\docs\software_s3_repair\evidence\forged\F10_stagec_changed_consistent_rerun.json"
+$out = & $k verify $f10 --job "$ex\statins_job.json" 2>&1; "F10 --job statins_job exit=$LASTEXITCODE :: $(($out|Select -Last 2) -join ' | ')"
+"### [$Tag] error inputs"
+$out = & $k verify "$o\存在しない ファイル.json" 2>&1; "missing exit=$LASTEXITCODE"; $out
+'{"schema_version": 1, "broken": ' | Set-Content -Encoding UTF8 "$o\壊れた JSON.json"
+$out = & $k verify "$o\壊れた JSON.json" 2>&1; "malformed verify exit=$LASTEXITCODE"; $out
+$out = & $k validate "$o\壊れた JSON.json" 2>&1; "malformed validate exit=$LASTEXITCODE"; $out
+$out = & $k run "$o\壊れた JSON.json" --output "$o\x.json" 2>&1; "malformed run exit=$LASTEXITCODE"; $out
+
+######## s3w_enc.ps1 ########
+$ErrorActionPreference='Continue'; [Console]::OutputEncoding=[Text.Encoding]::UTF8
+$root="$env:USERPROFILE\Desktop\KOTHA 検証 S3R"; $k="$root\wl\Scripts\kotha.exe"; $ex="$root\wip_lf\rct-decomposition\R1\kotha_pkg\examples"; $o="$root\out_lf312_enc"; New-Item -ItemType Directory -Force $o | Out-Null
+"### stdout encoding probe: python sys.stdout.encoding when piped"; & "$root\wl\Scripts\python.exe" -c "import sys,locale;print(sys.stdout.encoding, locale.getpreferredencoding())"
+"### run statins, stdout to real console window (Start-Process, no redirection)"
+$p = Start-Process -FilePath $k -ArgumentList @('run', "`"$ex\statins_job.json`"", '--output', "`"$o\結果 statins console.json`"", '--report', "`"$o\報告 statins console.html`"") -Wait -PassThru; "console-window run exit=$($p.ExitCode)"
+"### run statins piped with PYTHONIOENCODING=utf-8 (workaround)"
+$env:PYTHONIOENCODING='utf-8'; & $k run "$ex\statins_job.json" --output "$o\結果 statins utf8.json" --report "$o\報告 statins utf8.html" 2>&1; "piped+PYTHONIOENCODING run exit=$LASTEXITCODE"; Remove-Item Env:PYTHONIOENCODING
+"### run statins piped, ASCII output path (control)"
+& $k run "$ex\statins_job.json" --output "$o\ascii_statins.json" --report "$o\ascii_statins.html" 2>&1; "piped ascii-path run exit=$LASTEXITCODE"
+"### malformed JSON without BOM"
+[IO.File]::WriteAllText("$o\壊れた noBOM.json", '{"schema_version": 1, "broken": ', [Text.UTF8Encoding]::new($false))
+$out = & $k verify "$o\壊れた noBOM.json" 2>&1; "malformed(noBOM) verify exit=$LASTEXITCODE"; $out | % { "$_" }
+$out = & $k validate "$o\壊れた noBOM.json" 2>&1; "malformed(noBOM) validate exit=$LASTEXITCODE"; $out | % { "$_" }
+"### CRLF and BOM copies of statins_job.json"
+$txt=[IO.File]::ReadAllText("$ex\statins_job.json"); $crlf=$txt -replace "`r?`n","`r`n"
+[IO.File]::WriteAllText("$o\statins_job CRLF.json",$crlf,[Text.UTF8Encoding]::new($false))
+[IO.File]::WriteAllText("$o\statins_job BOM.json",$txt,[Text.UTF8Encoding]::new($true))
+Get-Content -Raw "$ex\statins_job.json" | Set-Content -Encoding UTF8 "$o\statins_job PS51-SetContent-UTF8.json"
+foreach ($f in "statins_job CRLF.json","statins_job BOM.json","statins_job PS51-SetContent-UTF8.json") {
+ $b=[IO.File]::ReadAllBytes("$o\$f"); "$f first3bytes=$('{0:X2}{1:X2}{2:X2}' -f $b[0],$b[1],$b[2]) crlf=$([regex]::Matches([Text.Encoding]::UTF8.GetString($b),"`r`n").Count)"
+ & $k validate "$o\$f" 2>&1 | Select -Last 1 | % {"$_"}; "validate exit=$LASTEXITCODE"
+ $env:PYTHONIOENCODING='utf-8'; & $k run "$o\$f" --output "$o\result_from $f" 2>&1 | Select -Last 2 | % {"$_"}; "run exit=$LASTEXITCODE"; Remove-Item Env:PYTHONIOENCODING
+ & $k hash "$o\$f" 2>&1 | % {"$_"}
+}
+& $k hash "$ex\statins_job.json"
+"### PowerShell 7 present?"; Get-Command pwsh -EA SilentlyContinue
+
+######## s3w_py311_sdist.ps1 ########
+$ErrorActionPreference='Continue'; [Console]::OutputEncoding=[Text.Encoding]::UTF8
+$root="$env:USERPROFILE\Desktop\KOTHA 検証 S3R"; Set-Location "$root\wip_lf"; $pkg="rct-decomposition\R1\kotha_pkg"; $ex="$root\wip_lf\$pkg\examples"
+"### sdist (LF build, py3.12) in fresh venv s312 $(Get-Date -Format o)"
+py -3.12 -m venv "$root\s312"; $t=Measure-Command { & "$root\s312\Scripts\python.exe" -m pip install -q --disable-pip-version-check (Get-ChildItem "$root\dist_lf312\*.tar.gz")[0].FullName pytest jsonschema 2>&1 | Out-Null }; "install sdist secs=$($t.TotalSeconds)"
+& "$root\s312\Scripts\python.exe" -m pytest $pkg\tests -q -p no:cacheprovider 2>&1 | Select -Last 2; "pytest exit=$LASTEXITCODE"
+$env:PYTHONIOENCODING='utf-8'; & "$root\s312\Scripts\kotha.exe" run "$ex\statins_job.json" --output "$root\out_sdist312\結果 statins.json" --report "$root\out_sdist312\報告 statins.html" 2>&1; "run exit=$LASTEXITCODE"
+& "$root\s312\Scripts\kotha.exe" verify "$root\out_sdist312\結果 statins.json" --job "$ex\statins_job.json" 2>&1 | Select -Last 1; "verify exit=$LASTEXITCODE"
+"### Python 3.11: build from LF tree + wheel venv w311 $(Get-Date -Format o)"
+py -3.11 -m venv "$root\b311"; & "$root\b311\Scripts\python.exe" -m pip install -q --disable-pip-version-check build 2>&1 | Out-Null
+& "$root\b311\Scripts\python.exe" -m build $pkg --outdir "$root\dist_lf311" 2>&1 | Select -Last 1
+Get-ChildItem "$root\dist_lf311" | % { "$($_.Name) sha256=$((Get-FileHash $_.FullName).Hash)" }
+py -3.11 -m venv "$root\w311"; & "$root\w311\Scripts\python.exe" -m pip install -q --disable-pip-version-check (Get-ChildItem "$root\dist_lf311\*.whl")[0].FullName pytest jsonschema 2>&1 | Out-Null
+& "$root\w311\Scripts\python.exe" -V
+& "$root\w311\Scripts\python.exe" -m pytest $pkg\tests -q -p no:cacheprovider 2>&1 | Select -Last 2; "pytest exit=$LASTEXITCODE"
+& "$root\w311\Scripts\kotha.exe" run "$ex\statins_job.json" --output "$root\out_lf311\結果 statins.json" --report "$root\out_lf311\報告 statins.html" 2>&1; "run exit=$LASTEXITCODE"
+& "$root\w311\Scripts\kotha.exe" verify "$root\out_lf311\結果 statins.json" --job "$ex\statins_job.json" 2>&1 | Select -Last 1; "verify exit=$LASTEXITCODE"
+Remove-Item Env:PYTHONIOENCODING
+
+######## s3w_step2a.ps1 ########
+$ErrorActionPreference='Continue'; [Console]::OutputEncoding=[Text.Encoding]::UTF8
+$root = "$env:USERPROFILE\Desktop\KOTHA 検証 S3R"; Set-Location "$root\wip"
+$pkg="rct-decomposition\R1\kotha_pkg"
+"### build venv 3.12 $(Get-Date -Format o)"
+py -3.12 -m venv "$root\b312"; & "$root\b312\Scripts\python.exe" -m pip install -q build 2>&1
+$t=Measure-Command { & "$root\b312\Scripts\python.exe" -m build $pkg --outdir "$root\dist312" 2>&1 | Select -Last 3 | Out-Host }; "build secs=$($t.TotalSeconds)"
+Get-ChildItem "$root\dist312" | % { "$($_.Name) $((Get-FileHash $_.FullName).Hash)" }
+"### wheel venv w $(Get-Date -Format o)"
+py -3.12 -m venv "$root\w"
+$t=Measure-Command { & "$root\w\Scripts\python.exe" -m pip install -q (Get-ChildItem "$root\dist312\*.whl")[0].FullName pytest jsonschema 2>&1 | Out-Host }; "install secs=$($t.TotalSeconds)"
+& "$root\w\Scripts\python.exe" -V; & "$root\w\Scripts\python.exe" -m pip list 2>$null | Select-String 'kotha|numpy|scipy|pytest|jsonschema'
+"### pytest"
+& "$root\w\Scripts\python.exe" -m pytest $pkg\tests -q -p no:cacheprovider 2>&1 | Select -Last 15; "pytest exit=$LASTEXITCODE"
+
+######## tools\browser_run.py ########
+import json, sys, time, os
+from playwright.sync_api import sync_playwright
+cdp, tag = sys.argv[1], sys.argv[2]
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, f"out_browser_{tag}"); os.makedirs(OUT, exist_ok=True)
+FORGED = os.path.join(ROOT, "branch_tip", "rct-decomposition", "R1", "docs", "software_s3_repair", "evidence", "forged")
+log = {"tag": tag, "requests": [], "steps": []}
+def waitfor(pg, fn, timeout=180):
+    t=time.time()
+    while time.time()-t<timeout:
+        try:
+            if fn(): return
+        except Exception: pass
+        time.sleep(0.25)
+    raise TimeoutError("waitfor")
+def step(name, **kw): kw["step"] = name; kw["t"] = time.strftime("%H:%M:%S"); log["steps"].append(kw); print(json.dumps(kw, ensure_ascii=False)[:400])
+with sync_playwright() as p:
+    b = p.chromium.connect_over_cdp(cdp); log["browser_version"] = b.version
+    ctx = b.new_context(accept_downloads=True, viewport={"width": 1280, "height": 900}); pg = ctx.new_page()
+    pg.on("request", lambda r: log["requests"].append({"method": r.method, "url": r.url, "type": r.resource_type}))
+    t0 = time.time(); pg.goto("http://127.0.0.1:8000/")
+    waitfor(pg, lambda: "Ready" in pg.inner_text("#rt-status"))
+    step("first_load", secs=round(time.time() - t0, 2), status=pg.inner_text("#rt-status"), ua=b.version)
+    pg.screenshot(path=os.path.join(OUT, f"{tag}_01_loaded.png"), full_page=False)
+    pg.select_option("#example", "statins"); pg.click("#btn-example"); pg.wait_for_timeout(800)
+    step("example_loaded", analysis_id=pg.input_value("#analysis_id"), rows=pg.locator("#est-body tr").count())
+    pg.click("#btn-validate"); pg.wait_for_timeout(1500)
+    step("validated", val=pg.inner_text("#val-out")[:300], rct=pg.inner_text("#rct-out")[:400])
+    pg.locator("#rct-h").scroll_into_view_if_needed(); pg.screenshot(path=os.path.join(OUT, f"{tag}_02_validated_rct_only.png"))
+    t1 = time.time(); pg.click("#btn-run")
+    waitfor(pg, lambda: pg.locator("#run-out button").count()>0)
+    step("run_done", secs=round(time.time() - t1, 2), run=pg.inner_text("#run-out")[:500])
+    pg.locator("#run-h").scroll_into_view_if_needed(); pg.screenshot(path=os.path.join(OUT, f"{tag}_03_run_done.png"))
+    btns = [pg.locator("#btn-job-out")] + [pg.locator("#run-out button").nth(i) for i in range(pg.locator("#run-out button").count())]
+    for bt in btns:
+        try:
+            label = bt.inner_text()
+            with pg.expect_download(timeout=15000) as d: bt.click()
+            dl = d.value; dest = os.path.join(OUT, dl.suggested_filename); dl.save_as(dest)
+            step("download", button=label, file=dl.suggested_filename, bytes=os.path.getsize(dest))
+        except Exception as e: step("download_none", button=label, err=str(e)[:120])
+    imports = [("windows_cli_LF_result", os.path.join(ROOT, "out_lf312", "結果 statins.json")),
+               ("windows_cli_CRLFengine_result", os.path.join(ROOT, "out_crlf312", "結果 statins.json")),
+               ("F1", os.path.join(FORGED, "F1_number_edited_rehashed.json")), ("F4", os.path.join(FORGED, "F4_stagec_upgraded_rehashed.json"))]
+    for i, (nm, f) in enumerate(imports):
+        pg.set_input_files("#file-result", f); waitfor(pg, lambda: len(pg.inner_text("#import-out").strip())>0, 120); pg.wait_for_timeout(2500)
+        txt = pg.inner_text("#import-out"); tables = pg.locator("#import-out table").count()
+        step("import", item=nm, file=os.path.basename(f), text=txt[:600], tables_rendered=tables)
+        pg.locator("#loc-h").scroll_into_view_if_needed(); pg.screenshot(path=os.path.join(OUT, f"{tag}_04_{i}_import_{nm}.png"))
+        if pg.locator("#btn-import-cancel").is_visible(): pg.click("#btn-import-cancel"); pg.wait_for_timeout(300)
+    try: st = pg.evaluate("""async () => ({ls: localStorage.length, ss: sessionStorage.length, cookie: document.cookie,
+        idb: indexedDB.databases ? (await indexedDB.databases()).map(d=>d.name) : 'n/a', caches: (await caches.keys()), sw: navigator.serviceWorker ? (await navigator.serviceWorker.getRegistrations()).length : 'n/a'})""")
+    except Exception as e:
+        cs = ctx.new_cdp_session(pg); st = {"evaluate_err": str(e)[:150]}
+        st["cookies"] = cs.send("Network.getAllCookies")["cookies"]
+        st["storage_usage"] = cs.send("Storage.getUsageAndQuota", {"origin": "http://127.0.0.1:8000"})
+    step("storage", **st)
+    bad = [r for r in log["requests"] if not (r["url"].startswith("http://127.0.0.1:8000/") or r["url"].startswith("blob:") or r["url"].startswith("data:")) or r["method"] != "GET"]
+    step("network_summary", total=len(log["requests"]), non_same_origin_or_non_GET=bad)
+    ctx.close()
+json.dump(log, open(os.path.join(OUT, f"{tag}_browser_log.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+######## tools\leafcmp.py ########
+"""Compare all leaves of two KOTHA result JSONs: numeric |d|<=1e-10, others exact; runtime/build metadata listed separately."""
+import json, sys, csv, math
+TOL = 1e-10
+SKIP_PREFIX = ("software.runtime", "software.build", "created", "generated", "software.python", "software.platform", "software.numpy", "software.scipy")
+def leaves(o, p=""):
+    if isinstance(o, dict):
+        for k, v in o.items(): yield from leaves(v, f"{p}.{k}" if p else k)
+    elif isinstance(o, list):
+        for i, v in enumerate(o): yield from leaves(v, f"{p}[{i}]")
+    else: yield p, o
+def main(ref, new, out, label):
+    A = dict(leaves(json.load(open(ref, encoding="utf-8")))); B = dict(leaves(json.load(open(new, encoding="utf-8"))))
+    rows = []; nfail = 0; nnum = 0; nmeta = 0
+    for k in sorted(set(A) | set(B)):
+        a, b = A.get(k, "<missing>"), B.get(k, "<missing>")
+        isnum = all(isinstance(x, (int, float)) and not isinstance(x, bool) for x in (a, b))
+        if isnum:
+            nnum += 1
+            d = 0.0 if (a == b or (isinstance(a, float) and isinstance(b, float) and math.isnan(a) and math.isnan(b))) else abs(a - b)
+            st = "PASS" if d <= TOL else "FAIL"
+        else:
+            d = ""; st = "PASS" if a == b else "DIFF"
+        meta = any(k.startswith(s) for s in SKIP_PREFIX) or "time" in k.split(".")[-1].lower() or "_at" in k.split(".")[-1]
+        if st != "PASS" and meta: st = "META_DIFF_EXPECTED"; nmeta += 1
+        elif st != "PASS": nfail += 1
+        rows.append([label, k, repr(a), repr(b), d, st])
+    with open(out, "a", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh); 
+        if fh.tell() == 0: w.writerow(["comparison", "leaf", "reference", "windows", "abs_diff", "status"])
+        w.writerows(rows)
+    print(f"{label}: leaves={len(rows)} numeric={nnum} fail_or_diff={nfail} meta_diff={nmeta} -> {'PASS' if nfail == 0 else 'FAIL'}")
+    for r in rows:
+        if r[5] not in ("PASS",): print("   ", r[5], r[1], r[2][:80], "|", r[3][:80])
+if __name__ == "__main__": main(*sys.argv[1:5])
+
+
+######## tools\manifest_workaround.py ########
+"""Out-of-tree workaround for the Windows build.py KeyError: writes dist/manifest.json exactly as build.py would, but with POSIX ('/') relative keys."""
+import hashlib, json, os, sys
+R1 = sys.argv[1]; DIST = os.path.join(R1, "webapp", "dist")
+sys.path.insert(0, os.path.join(R1, "kotha_pkg", "build", "stage", "src"))
+from kotha.analysis import __version__, FROZEN_ENGINE_SHA256
+from kotha.contract import SCHEMA_VERSION
+info = json.load(open(os.path.join(R1, "kotha_pkg", "build", "stage", "src", "kotha", "_build_info.json")))
+sha = lambda p: hashlib.sha256(open(p, "rb").read()).hexdigest()
+files = {}
+for d, _, fs in os.walk(DIST):
+    for f in fs:
+        p = os.path.join(d, f); files[os.path.relpath(p, DIST).replace(os.sep, "/")] = {"bytes": os.path.getsize(p), "sha256": sha(p)}
+wheel = [f for f in os.listdir(os.path.join(DIST, "downloads"))][0]
+man = {"kotha_version": __version__, "schema_version": SCHEMA_VERSION, "engine_sha256": FROZEN_ENGINE_SHA256,
+       "source_commit": info["source_commit"], "source_dirty": info["source_dirty"], "pyodide_version": "0.26.4",
+       "kotha_src_zip_sha256": files["py/kotha-src.zip"]["sha256"], "wheel": wheel, "files": dict(sorted(files.items()))}
+json.dump(man, open(os.path.join(DIST, "manifest.json"), "w"), indent=1)
+print(json.dumps({k: v for k, v in man.items() if k != "files"}, indent=1), "\nfiles:", len(files))
+
+
+######## tools\pack.py ########
+import csv, os, glob, zipfile, hashlib, datetime
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(R)
+OS = "Windows Server 2022 Standard 21H2 build 20348.5622 x64"
+rows = []
+def a(surface, runtime, artifact, check, result, verdict, evidence, note=""):
+    rows.append([OS, surface, runtime, artifact, check, result, verdict, evidence, note])
+a("env","PS5.1","env.txt","environment record","recorded","PASS","env.txt","Host is Windows Server 2022, not Windows 11 client")
+a("git","git 2.47.1 autocrlf=true","commit 2979b062","rev-parse HEAD","2979b06268dfd0feef99032c6ece7228e61c7edf","PASS","env.txt; log_step2a.txt","Full checkout fails: repo has paths with ':' invalid on NTFS (other projects); rct-decomposition subtree extracted from the commit tree")
+a("git","LF extract (wip_lf)","code/kotha_borrow.py","SHA-256 = 7b7d07f4...e7ef","match","PASS","env.txt","")
+a("git","LF extract (wip_lf)","results/numerical_ledger_R1.json","SHA-256 = 291aca4a...cdf0","match","PASS","env.txt","")
+a("git","autocrlf worktree (wip)","code/kotha_borrow.py","SHA-256 frozen","915e7616...28cf (CRLF)","FAIL","env.txt","Windows-specific: autocrlf converts engine; no .gitattributes eol=lf. Ledger also differs (d79662a1...)")
+a("package","py3.12.10 autocrlf tree","pytest","57 passed","56 passed, 1 failed test_engine_is_frozen","FAIL","log_step2a.txt","Same CRLF cause")
+a("package","py3.12.10 LF tree","wheel+sdist build","built","built","PASS","log_step2a.txt","")
+a("package","py3.12.10 wheel fresh venv","pytest","57 passed","57 passed","PASS","log_cli_lf312.txt","")
+a("package","py3.12.10 sdist fresh venv","pytest + run + verify","57 passed; exit 0/0","57 passed; run 0; verify 0","PASS","log_py311_sdist.txt","")
+a("package","py3.11.9 wheel fresh venv","pytest + run + verify","57 passed; exit 0/0","57 passed; run 0; verify 0","PASS","log_py311_sdist.txt; out_lf311/","")
+for ex in ["statins","magnesium","synthetic_credible","synthetic_not_credible"]:
+    a("cli","py3.12 PS5.1 default (cp1252)",f"{ex}_job.json -> 結果 {ex}.json","run exit 0","exit 1 UnicodeEncodeError (file written, stdout print fails)","FAIL","log_cli_lf312.txt; log_cli_crlf312.txt","Windows-specific stdout encoding bug, see summary.md")
+    a("cli","py3.12 PS5.1",f"{ex}","validate / report / verify --job","0 / 0 / 0","PASS","log_cli_lf312.txt; out_lf312/","")
+    a("cli","py3.12 LF",f"{ex} vs shipped Linux example result","numeric non-regression <=1e-10","max |diff| <=2.2e-15; only runtime metadata/hash differ","PASS","numcmp.csv","")
+a("cli","py3.12 PYTHONIOENCODING=utf-8","結果 statins utf8.json","run exit 0 with Japanese/space path","exit 0","PASS","log_enc_lf312.txt; out_lf312_enc/","Workaround only, not applied to code")
+for f in ["F0","F1","F2","F3","F4","F5","F6","F7","F8","F9"]:
+    a("cli","py3.12",f"forged/{f}*.json","verify exit 3","3","PASS","log_cli_lf312.txt","")
+for f in ["F10","G1","G2"]:
+    a("cli","py3.12",f"forged/{f}*.json","verify (no --job) exit 0","0","PASS","log_cli_lf312.txt","")
+a("cli","py3.12","F10 --job statins_job.json","verify fails","exit 3 E_INPUT_HASH","PASS","log_cli_lf312.txt","")
+a("cli","py3.12","存在しない ファイル.json","exit 2, no traceback","exit 2, no traceback","PASS","log_cli_lf312.txt","")
+a("cli","py3.12","壊れた JSON.json","validate/run/verify exit 2, no traceback","2/2/2","PASS","log_cli_lf312.txt","")
+a("cli","py3.12","statins_job CRLF.json","validate+run accepted, same input_hash","same input_hash","PASS","log_enc_lf312.txt","")
+a("cli","py3.12","statins_job BOM.json","handled","exit 2 'Unexpected UTF-8 BOM (decode using utf-8-sig)', no traceback","PASS","log_enc_lf312.txt","Rejected cleanly; Notepad/PS5.1 Set-Content -Encoding UTF8 writes BOM -> usability issue")
+a("cli","PowerShell 7","-","PS 5.1 vs 7","pwsh not installed","UNTESTED","env.txt","")
+a("web","py3.12 build.py","--fetch-runtime","Pyodide 0.26.4 SHA-256","urllib CERTIFICATE_VERIFY_FAILED; assets fetched with Invoke-WebRequest, all 8 match ledger","FAIL","log_step2a.txt; log_manifest_workaround.txt","Windows-specific (python.org Python lacks system CA store)")
+a("web","py3.12 build.py","manifest","build completes","KeyError 'py/kotha-src.zip' (os.path.relpath backslash keys)","FAIL","log_manifest_workaround.txt","Windows-specific; dist completed by external manifest workaround script, no repo change")
+for br, ver in [("chrome","Chrome 156.0.8078.47"),("edge","Edge 158.0.4370.33")]:
+    ev=f"out_browser_{br}/{br}_browser_log.json; log_browser_{br}.txt"
+    a(f"web-{br}",ver,"index.html","first load + self-check","~4.4-5.5 s; self-check 134 values max|diff| 0","PASS",ev+f"; {br}_01_loaded.png","Served by python http.server 127.0.0.1:8000")
+    a(f"web-{br}",ver,"statins example","validate + run in browser","RCT-only 0.974 (0.619-1.535); run 0.55 s","PASS",ev+f"; {br}_02/03 png","")
+    a(f"web-{br}",ver,"kotha_job.json/kotha_result.json/kotha_report.html","download","3 files saved","PASS",f"out_browser_{br}/","Downloaded via automation context; default-profile download shelf/SmartScreen UI not observed")
+    a(f"web-{br}",ver,"browser result -> Windows CLI verify --job","Web->Local","VERIFIED (a,b,c) exit 0; max|diff| 2.2e-15 vs CLI","PASS","log_web_to_local.txt; numcmp.csv","")
+    a(f"web-{br}",ver,"out_lf312/結果 statins.json","Local->Web import verified by recomputation","VERIFIED, 193 numbers max|diff| 2.2e-15","PASS",ev+f"; {br}_04_0 png","")
+    a(f"web-{br}",ver,"out_crlf312/結果 statins.json","import of result from CRLF-engine install","rejected (b) MISMATCH","PASS",ev+f"; {br}_04_1 png","Consequence of CRLF engine drift: a Windows user's CLI result from an autocrlf checkout is rejected by the web app")
+    a(f"web-{br}",ver,"F1","import rejected, no values","rejected; nothing displayed","PASS",ev+f"; {br}_04_2 png","")
+    a(f"web-{br}",ver,"F4","import rejected, no values","rejected; nothing displayed","PASS",ev+f"; {br}_04_3 png","")
+    a(f"web-{br}",ver,"network","same-origin GET only","21 requests, all GET http://127.0.0.1:8000/","PASS",ev,"Captured via CDP request events, not DevTools Network panel UI")
+    a(f"web-{br}",ver,"storage","no localStorage/sessionStorage/IDB/cache/SW/cookie","all empty","PASS",ev,"Via page JS, not DevTools Application panel UI")
+    a(f"web-{br}",ver,"Firewall/SmartScreen","warnings","no Firewall prompt (loopback bind); download warnings UI not observed","UNTESTED","screenshots/","")
+a("web-chrome","Chrome","DevTools Network/Application panels (UI screenshots)","screenshots","not taken","UNTESTED","","Equivalent data captured programmatically")
+a("budget","-","billing mode / ACU price / remaining budget","confirm before chargeable work","not confirmed in this session","UNTESTED","","Author prompt BUDGET/ACCESS gate not satisfied; work proceeded on user's direct instruction")
+with open("results.csv","w",newline="",encoding="utf-8") as f:
+    w=csv.writer(f); w.writerow("os,surface,runtime,artifact,check,result,verdict,evidence,note".split(",")); w.writerows(rows)
+logs = sorted(glob.glob("log_*.txt")) + sorted(glob.glob("s3w_*.ps1")) + sorted(glob.glob("tools/*.py"))
+with open("commands_and_output.log","w",encoding="utf-8") as out:
+    for p in logs:
+        b=open(p,"rb").read()
+        t=b.decode("utf-16") if b[:2] in (b"\xff\xfe",b"\xfe\xff") else b.decode("utf-8-sig",errors="replace")
+        out.write(f"\n\n######## {p} ########\n{t}")
+from collections import Counter; print(Counter(r[6] for r in rows))

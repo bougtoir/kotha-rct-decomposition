@@ -1,0 +1,46 @@
+KOTHA — GATE 3F FINAL HANDOFF
+Journal of Biopharmaceutical Statistics | Manuscript 261039736 | Single author: Onishi Tatsuki
+
+DECISION: READY WITH EXPLICIT LIMITATIONS
+
+Repository: bougtoir/wip  Branch: devin/1795301541-kotha-jbs-r1-gate2a  PR: https://github.com/bougtoir/wip/pull/854 (open, not merged)
+Gate 3E baseline commit: d4fd34923dd727ce83fc6eeb345087c9831ae230
+Gate 3F source commit: 1432d075f0abad19b02a91d6c5527e1d2b497cf7
+Numerical ledger: 836 -> 861 entries (hash a1de0c72cb8de559 -> fec1423b60a44fe7); 0 analysis values changed; 1 count changed (ledger_pubmed 9 -> 8, not printed); 25 added (Mozaffarian sensitivity).
+Tests: 6 passed. Citations 50/50 cited, 50 DOIs. Figures byte-identical to Gate 3E. Authorial plural pronouns in submission files: 0.
+
+WHAT CHANGED
+- Mozaffarian 2004 full text (author-supplied PDF; sha256 678fbb69b5e90e88c2141afe844d80fafd66003a0280c2013b7241217a630de9; stored git-ignored at R1/data/raw/fulltext_private/, not redistributed) checked page by page.
+- HR 0.52 (0.30-0.89) retained; label corrected from "propensity-score adjusted" to "propensity-score stratified". Alternatives 0.38 (model 1), 0.44 (model 2), 0.43 (PS-adjusted Cox) and omission analysed: robust MAP HR 0.949-0.953 (primary 0.945); P(benefit)>0.975 not reached at any weight. Statin conclusion unchanged.
+- MS 2.4: as-treated time-varying exposure vs ITT RCTs are different estimands; compatibility test is not causal agreement. Response Comment 1 updated. Supp S2 updated.
+- Manuscript and supplement: authorial "we/our" -> "I/my" or impersonal (26 instances).
+
+UNVERIFIED INPUTS
+- CORONA primary NEJM full text not inspected (arm sizes secondary-verified via Lorgelly 2010).
+- Anker 2006 (both cohorts), Go 2006, Foody 2006, Horwich 2004, GISSI-HF 2008: abstract-verified only. Deaths/follow-up missing for Foody, Anker x2, Horwich; not used in any estimate.
+- No CORONA primary or Anker PDF was found in the session or repository.
+- Current JBS instructions not verified (HTTP 403). Devin Review: skipped/failed without logs; not a pass.
+- Clean public-clone reproduction not run (public mirror sync not authorized).
+
+AUTHOR ACTIONS
+1. Approve manuscript, response, cover letter (including "no net benefit over robust MAP").
+2. Supply affiliation and postal address (title page placeholders).
+3. Confirm in portal: revision vs new submission, article type, tracked-changes requirement.
+4. Optionally upload CORONA NEJM and Anker PDFs to the session for full-text checks.
+5. Authorize or decline public mirror sync (then clean-clone reproduction).
+Nothing has been submitted, merged or synced.
+
+DELIVERABLE SHA-256
+a465f4fdac2a8cb3feae86b1c96ee1d9db50552b516ad8c5d692b1ee40d1c285  KOTHA_JBS_R1_COVER_LETTER_FINAL.docx
+7ebe300fe50a320d9431850932d8ed3154d1fa560bcd5be257a9be257f9ee4bf  KOTHA_JBS_R1_MANUSCRIPT_FINAL.docx
+5768aab5a6d131b5ab9c815c459ff91c066f75de39a312fb6c99557a11d88d0a  KOTHA_JBS_R1_RESPONSE_TO_REVIEWERS_FINAL.docx
+e577de3c350899e797c7d42a4345b59543417bbf26d1c72d9d65549705680be0  KOTHA_JBS_R1_SUPPLEMENTARY_FINAL.docx
+424ce6917e556d905bd8c5159f4bb813dddf4c6461e73f7934adf0df41e7ba73  KOTHA_JBS_R1_TITLE_PAGE.docx
+466e28f3be2926374c3182b35c4be0551cc8505ee25a2e28a3418022df451fff  KOTHA_JBS_R1_MAIN_TABLES.docx
+3025f936e7885a381afe4ecb3e1ca690dac2cbe3aa65f517d82d98ec626e12cf  KOTHA_JBS_R1_MAIN_FIGURES.pptx
+06618d56f1698847b217f06b95eca21c798ca7a1c571f6041260e835144a8aa1  KOTHA_GATE3F_ADVERSARIAL_REVIEW.md
+fe4fcabd1da486771b3271b43625f2435b00f1658ad0510d076f856eb09e2589  KOTHA_GATE3F_AUTHORIAL_PRONOUN_AUDIT.md
+0e95a999c3c3149415a0bcb854f4a60e0df8cb0abb9198d4fc310ddf36e5609b  KOTHA_GATE3F_MOZAFFARIAN_EXTRACTION.md
+f232084fef113f13dbcf03bea1edc80788af903bbd191e7ccf9b198714e2dbde  KOTHA_GATE3F_NUMERICAL_DIFF_AND_SEMANTIC_QC.md
+5957416adfc59bbf223d146e49537b612988c3f2193b424d222f23e1d0365fb6  KOTHA_GATE3F_REVIEWER_PROOF.md
+e1b59cded2f120d7fb7e4ac2863bfa29e313ee5becc7331da3ee6c35d7df7261  KOTHA_GATE3F_PRIMARY_SOURCE_LEDGER.csv

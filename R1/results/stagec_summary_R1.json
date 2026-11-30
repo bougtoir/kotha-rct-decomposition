@@ -1,0 +1,72 @@
+{
+ "Fixed PP a=0.3": {
+  "max_t1e": 0.918,
+  "min_coverage": 0.081,
+  "max_abs_bias": 0.3206971628618301,
+  "valid_uninf_mean_rmse": 0.07233553687135486,
+  "valid_uninf_mean_rmse_ratio_vs_rmap": 0.49608101535917154,
+  "valid_uninf_mean_rmse_rct": 0.2804024948077737,
+  "harmful_borrow_freq": 1.0,
+  "beneficial_borrow_freq": 1.0,
+  "beneficial_borrow_freq_rho1": 1.0
+ },
+ "Robust MAP w=0.5": {
+  "max_t1e": 0.033,
+  "min_coverage": 0.464,
+  "max_abs_bias": 0.3013785036303159,
+  "valid_uninf_mean_rmse": 0.1556816817444862,
+  "valid_uninf_mean_rmse_ratio_vs_rmap": 1.0,
+  "valid_uninf_mean_rmse_rct": 0.2804024948077737,
+  "harmful_borrow_freq": 1.0,
+  "beneficial_borrow_freq": 1.0,
+  "beneficial_borrow_freq_rho1": 1.0
+ },
+ "KOTHA without Stage C": {
+  "max_t1e": 0.033,
+  "min_coverage": 0.032,
+  "max_abs_bias": 0.3288861985450685,
+  "valid_uninf_mean_rmse": 0.177227734956778,
+  "valid_uninf_mean_rmse_ratio_vs_rmap": 1.1138315366112113,
+  "valid_uninf_mean_rmse_rct": 0.2804024948077737,
+  "harmful_borrow_freq": 0.5642857142857143,
+  "beneficial_borrow_freq": 0.76375,
+  "beneficial_borrow_freq_rho1": 0.764125
+ },
+ "KOTHA with Stage C": {
+  "max_t1e": 0.001,
+  "min_coverage": 0.028,
+  "max_abs_bias": 0.3338822796882318,
+  "valid_uninf_mean_rmse": 0.22111518299828967,
+  "valid_uninf_mean_rmse_ratio_vs_rmap": 1.4358275072803257,
+  "valid_uninf_mean_rmse_rct": 0.2804024948077737,
+  "harmful_borrow_freq": 0.038714285714285715,
+  "beneficial_borrow_freq": 0.48825,
+  "beneficial_borrow_freq_rho1": 0.48950000000000005
+ },
+ "KOTHA with Stage C (NCO only)": {
+  "max_t1e": 0.01,
+  "min_coverage": 0.028,
+  "max_abs_bias": 0.3338822796882318,
+  "valid_uninf_mean_rmse": 0.22111518299828967,
+  "valid_uninf_mean_rmse_ratio_vs_rmap": 1.4358275072803257,
+  "valid_uninf_mean_rmse_rct": 0.2804024948077737,
+  "harmful_borrow_freq": 0.15394642857142857,
+  "beneficial_borrow_freq": 0.48825,
+  "beneficial_borrow_freq_rho1": 0.48950000000000005
+ },
+ "Robust MAP + Stage C": {
+  "max_t1e": 0.001,
+  "min_coverage": 0.028,
+  "max_abs_bias": 0.33329644313693607,
+  "valid_uninf_mean_rmse": 0.21105636108180148,
+  "valid_uninf_mean_rmse_ratio_vs_rmap": 1.3823992007717236,
+  "valid_uninf_mean_rmse_rct": 0.2804024948077737,
+  "harmful_borrow_freq": 0.057107142857142856,
+  "beneficial_borrow_freq": 0.6283125,
+  "beneficial_borrow_freq_rho1": 0.630875
+ },
+ "n_scenarios": 72,
+ "n_reps": 1000,
+ "max_rejection_mcse": 0.01581088232832058,
+ "max_rmse_mcse": 0.007000673907599338
+}

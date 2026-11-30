@@ -1,0 +1,13 @@
+legacy_study,li2007_match,legacy_counts,li2007_counts,identical
+Morton 1984,Morton 1984,1/40 vs 2/36,1/40 vs 2/36,True
+Rasmussen 1986,Rasmussen 1986,1/56 vs 9/79,4/56 vs 14/74,False
+Smith 1986,Smith 1986,2/200 vs 7/200,2/92 vs 7/93,False
+Abraham 1987,Abraham 1987,1/48 vs 1/46,1/48 vs 1/46,True
+Ceremuzynski 1989,Ceremuzynski 1989,1/25 vs 3/23,1/25 vs 3/23,True
+Shechter 1990,Shechter 1990,1/50 vs 9/53,1/50 vs 9/53,True
+Singh 1990,Singh 1990,6/39 vs 11/37,6/81 vs 11/81,False
+Feldstedt 1991,Feldstedt 1991,4/100 vs 7/100,10/150 vs 8/148,False
+Schechter 1991,Shechter 1991,1/59 vs 2/57,2/21 vs 4/25,False
+LIMIT-2 1992,Woods 1992,90/1159 vs 118/1157,90/1150 vs 118/1150,False
+Shechter 1995,Shechter 1995,4/107 vs 17/108,4/96 vs 17/98,False
+ISIS-4 1995,ISIS-4 1995,2216/29011 vs 2103/29039,2216/29011 vs 2103/29039,True

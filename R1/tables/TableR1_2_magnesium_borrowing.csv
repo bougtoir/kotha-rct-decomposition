@@ -1,0 +1,23 @@
+rct_model,method,family,ratio (95% CrI),P_lt_1,P_lt_0.85,borrowing_strength
+random-effects HN(0.5),RCT-only (Bayesian RE),reference,1.04 (0.65-1.63),0.3210239488533661,0.0931868158663188,0.0
+random-effects HN(0.5),Fixed-alpha power prior (alpha=0.1),fixed-alpha sensitivity,1.01 (0.56-1.29),0.4407248107183446,0.1665313410895446,0.1
+random-effects HN(0.5),Fixed-alpha power prior (alpha=0.2),fixed-alpha sensitivity,0.98 (0.49-1.19),0.562877255670186,0.2688141772130723,0.2
+random-effects HN(0.5),Fixed-alpha power prior (alpha=0.3),fixed-alpha sensitivity,0.92 (0.46-1.14),0.6834507740804647,0.3975232903654118,0.3
+random-effects HN(0.5),Fixed-alpha power prior (alpha=0.5),fixed-alpha sensitivity,0.74 (0.43-1.08),0.8722708732422247,0.6693326136777615,0.5
+random-effects HN(0.5),Fixed-alpha power prior (alpha=0.7),fixed-alpha sensitivity,0.65 (0.42-1.02),0.9615776928923612,0.8549984144162135,0.7
+random-effects HN(0.5),Fixed-alpha power prior (alpha=1.0),fixed-alpha sensitivity,0.60 (0.42-0.88),0.9952255870816245,0.9643151889341712,1.0
+random-effects HN(0.5),"Normalised power prior (alpha~U(0,1))",adaptive comparator,0.91 (0.45-1.21),0.6547509307729394,0.4249693466642036,0.3296981245439623
+random-effects HN(0.5),Robust MAP (w_vague=0.2),robust-weight sensitivity,0.99 (0.50-1.25),0.5365425831141133,0.2525400474027282,0.8296057450448533
+random-effects HN(0.5),Robust MAP (w_vague=0.5),primary,1.01 (0.52-1.37),0.4667122153994562,0.2001988234471571,0.5489777704808092
+random-effects HN(0.5),Robust MAP (w_vague=0.8),robust-weight sensitivity,1.03 (0.57-1.49),0.3881609667871591,0.1413208792208518,0.2333031074513795
+common-effect,RCT-only (Bayesian RE),reference,1.05 (0.99-1.11),0.0469222746451385,1.3967223260537688e-13,0.0
+common-effect,Fixed-alpha power prior (alpha=0.1),fixed-alpha sensitivity,1.05 (0.99-1.11),0.0538746706417103,2.163425861758485e-13,0.1
+common-effect,Fixed-alpha power prior (alpha=0.2),fixed-alpha sensitivity,1.05 (0.99-1.11),0.0615959354056304,3.33466924930116e-13,0.2
+common-effect,Fixed-alpha power prior (alpha=0.3),fixed-alpha sensitivity,1.04 (0.99-1.10),0.0701295008043575,5.115798275397886e-13,0.3
+common-effect,Fixed-alpha power prior (alpha=0.5),fixed-alpha sensitivity,1.04 (0.98-1.10),0.0897936323967818,1.187284845794712e-12,0.5
+common-effect,Fixed-alpha power prior (alpha=0.7),fixed-alpha sensitivity,1.04 (0.98-1.09),0.1131429961045539,2.7052393353678498e-12,0.7
+common-effect,Fixed-alpha power prior (alpha=1.0),fixed-alpha sensitivity,1.03 (0.97-1.09),0.1554565371821585,8.994897297085827e-12,1.0
+common-effect,"Normalised power prior (alpha~U(0,1))",adaptive comparator,1.05 (0.99-1.11),0.0608276706204034,3.963623801756722e-13,0.1796022644211808
+common-effect,Robust MAP (w_vague=0.2),robust-weight sensitivity,1.05 (0.99-1.11),0.0594817298791194,3.0925693844007783e-13,0.7915029434372906
+common-effect,Robust MAP (w_vague=0.5),primary,1.05 (0.99-1.11),0.0548345963086595,2.457634201211672e-13,0.4869315553336109
+common-effect,Robust MAP (w_vague=0.8),robust-weight sensitivity,1.05 (0.99-1.11),0.0503309662361871,1.842305818300939e-13,0.1917653325683232

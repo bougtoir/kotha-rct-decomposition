@@ -1,0 +1,957 @@
+test (3.10)	Set up job	﻿2026-11-23T08:02:08.9134062Z Current runner version: '2.338.2'
+test (3.10)	Set up job	2026-11-23T08:02:08.9162895Z ##[group]Runner Image Provisioner
+test (3.10)	Set up job	2026-11-23T08:02:08.9164260Z Hosted Compute Agent
+test (3.10)	Set up job	2026-11-23T08:02:08.9165096Z Version: 20261111.635
+test (3.10)	Set up job	2026-11-23T08:02:08.9165937Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+test (3.10)	Set up job	2026-11-23T08:02:08.9167046Z Build Date: 2026-11-11T01:49:01Z
+test (3.10)	Set up job	2026-11-23T08:02:08.9168205Z Worker ID: {40e59aea-4759-4782-9743-ac0640c30b4a}
+test (3.10)	Set up job	2026-11-23T08:02:08.9169148Z Region: eastus2
+test (3.10)	Set up job	2026-11-23T08:02:08.9169921Z Cloud: Azure
+test (3.10)	Set up job	2026-11-23T08:02:08.9170656Z ##[endgroup]
+test (3.10)	Set up job	2026-11-23T08:02:08.9172459Z ##[group]Operating System
+test (3.10)	Set up job	2026-11-23T08:02:08.9173328Z Ubuntu
+test (3.10)	Set up job	2026-11-23T08:02:08.9174005Z 26.04.1
+test (3.10)	Set up job	2026-11-23T08:02:08.9174643Z LTS
+test (3.10)	Set up job	2026-11-23T08:02:08.9175389Z ##[endgroup]
+test (3.10)	Set up job	2026-11-23T08:02:08.9176207Z ##[group]Runner Image
+test (3.10)	Set up job	2026-11-23T08:02:08.9176971Z Image: ubuntu-26.04
+test (3.10)	Set up job	2026-11-23T08:02:08.9177872Z Version: 20261116.202.1
+test (3.10)	Set up job	2026-11-23T08:02:08.9179247Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261116.202/images/ubuntu/Ubuntu2604-Readme.md
+test (3.10)	Set up job	2026-11-23T08:02:08.9181009Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261116.202
+test (3.10)	Set up job	2026-11-23T08:02:08.9181917Z ##[endgroup]
+test (3.10)	Set up job	2026-11-23T08:02:08.9183426Z ##[group]GITHUB_TOKEN Permissions
+test (3.10)	Set up job	2026-11-23T08:02:08.9185758Z Contents: read
+test (3.10)	Set up job	2026-11-23T08:02:08.9186348Z Metadata: read
+test (3.10)	Set up job	2026-11-23T08:02:08.9186883Z ##[endgroup]
+test (3.10)	Set up job	2026-11-23T08:02:08.9189216Z Secret source: Actions
+test (3.10)	Set up job	2026-11-23T08:02:08.9190132Z Cache mode: write
+test (3.10)	Set up job	2026-11-23T08:02:08.9191022Z Prepare workflow directory
+test (3.10)	Set up job	2026-11-23T08:02:08.9641301Z Prepare all required actions
+test (3.10)	Set up job	2026-11-23T08:02:08.9714130Z Getting action download info
+test (3.10)	Set up job	2026-11-23T08:02:09.1612444Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+test (3.10)	Set up job	2026-11-23T08:02:09.2525846Z Download action repository 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+test (3.10)	Set up job	2026-11-23T08:02:09.4135703Z Complete job name: test (3.10)
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-23T08:02:09.5071914Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5072981Z with:
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5073469Z   repository: bougtoir/kotha
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5077167Z   token: ***
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5077925Z   ssh-strict: true
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5078485Z   ssh-user: git
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5079011Z   persist-credentials: true
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5079577Z   clean: true
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5080130Z   sparse-checkout-cone-mode: true
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5080840Z   fetch-depth: 1
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5081464Z   fetch-tags: false
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5081988Z   show-progress: true
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5082496Z   lfs: false
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5082993Z   submodules: false
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5083522Z   set-safe-directory: true
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5084076Z   allow-unsafe-pr-checkout: false
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5084897Z ##[endgroup]
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8339160Z Syncing repository: bougtoir/kotha
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8341504Z ##[group]Getting Git version info
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8342371Z Working directory is '/home/runner/work/kotha/kotha'
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8343794Z [command]/usr/bin/git version
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8344511Z git version 2.56.1
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8355979Z ##[endgroup]
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8368060Z Temporarily overriding HOME='/home/runner/work/_temp/72e89bde-446b-47d9-883c-a49721684a3a' before making global git config changes
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8369872Z Adding repository directory to the temporary git global config as a safe directory
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8372946Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kotha/kotha
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8434814Z Deleting the contents of '/home/runner/work/kotha/kotha'
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8437519Z ##[group]Initializing the repository
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8441832Z [command]/usr/bin/git init /home/runner/work/kotha/kotha
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8546524Z hint: Using 'master' as the name for the initial branch. This default branch name
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8548341Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8550134Z hint: to use in all of your new repositories, which will suppress this warning,
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8551036Z hint: call:
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8551862Z hint:
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8552561Z hint: 	git config --global init.defaultBranch <name>
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8553355Z hint:
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8554253Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8555779Z hint: 'development'. The just-created branch can be renamed via this command:
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8557061Z hint:
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8557922Z hint: 	git branch -m <name>
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8558627Z hint:
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8559392Z hint: Disable this message with "git config set advice.defaultBranchName false"
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8560990Z Initialized empty Git repository in /home/runner/work/kotha/kotha/.git/
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8567126Z [command]/usr/bin/git remote add origin https://github.com/bougtoir/kotha
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8620614Z ##[endgroup]
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8621829Z ##[group]Disabling automatic garbage collection
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8623165Z [command]/usr/bin/git config --local gc.auto 0
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8654772Z ##[endgroup]
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8655799Z ##[group]Setting up auth
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8660847Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8688505Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.9082890Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.9115244Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.9359142Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.9391971Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.9632017Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.9681574Z ##[endgroup]
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.9682682Z ##[group]Fetching the repository
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.9698649Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b1659165b6ba2ecb1dae0fe41c5ddca069724188:refs/remotes/origin/main
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1730301Z From https://github.com/bougtoir/kotha
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1731880Z  * [new ref]         b1659165b6ba2ecb1dae0fe41c5ddca069724188 -> origin/main
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1734951Z ##[endgroup]
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1736284Z ##[group]Determining the checkout info
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1737913Z ##[endgroup]
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1740962Z [command]/usr/bin/git sparse-checkout disable
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1796879Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1827990Z ##[group]Checking out the ref
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1831886Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1939698Z Switched to a new branch 'main'
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1945150Z branch 'main' set up to track 'origin/main'.
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1949161Z ##[endgroup]
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1989947Z [command]/usr/bin/git log -1 --format=%H
+test (3.10)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2010536Z b1659165b6ba2ecb1dae0fe41c5ddca069724188
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	﻿2026-11-23T08:02:10.2352856Z ##[group]Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2353901Z with:
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2354444Z   python-version: 3.10
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2355024Z   check-latest: false
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2359228Z   token: ***
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2359817Z   update-environment: true
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2360482Z   allow-prereleases: false
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2361286Z   freethreaded: false
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2361866Z ##[endgroup]
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.3738098Z ##[group]Installed versions
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.3871517Z Version 3.10 was not found in the local cache
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.4033871Z (node:2384) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.4035487Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.8549016Z Version 3.10 is available for downloading
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.8552902Z Download from "https://github.com/actions/python-versions/releases/download/3.10.22-36876129702/python-3.10.22-linux-26.04-x64.tar.gz"
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.2173581Z Extract downloaded archive
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.2309668Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/ca434740-50a3-4023-9f78-0c47db69e0ef -f /home/runner/work/_temp/40ad8c3a-0b8a-4ab8-bd64-281c9bcb1b36
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:12.1779481Z Execute installation script
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:12.1890454Z Check if Python hostedtoolcache folder exist...
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:12.1891766Z Create Python 3.10.22 folder
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:12.1913372Z Copy Python binaries to hostedtoolcache folder
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:12.4178505Z Create additional symlinks (Required for the UsePythonVersion Azure Pipelines task and the setup-python GitHub Action)
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:12.4272798Z Upgrading pip...
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:14.2278209Z Collecting pip
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:14.2783163Z Downloading pip-26.3-py3-none-any.whl (2.0 MB)
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:14.3437071Z ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 31.2 MB/s eta 0:00:00
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:14.3438325Z 
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:14.3957080Z Installing collected packages: pip
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:14.3959463Z Attempting uninstall: pip
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:14.3968978Z Found existing installation: pip 23.0.1
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:14.5114718Z Uninstalling pip-23.0.1:
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:14.5170469Z Successfully uninstalled pip-23.0.1
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:15.2833094Z Successfully installed pip-26.3
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:15.3504487Z Create complete file
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:15.3560947Z Successfully set up CPython (3.10.22)
+test (3.10)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:15.3561912Z ##[endgroup]
+test (3.10)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	﻿2026-11-23T08:02:15.3724395Z ##[group]Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c
+test (3.10)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:15.3725448Z [36;1mecho "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c[0m
+test (3.10)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:15.3753587Z shell: /usr/bin/bash -e {0}
+test (3.10)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:15.3754063Z env:
+test (3.10)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:15.3754473Z   pythonLocation: /opt/hostedtoolcache/Python/3.10.22/x64
+test (3.10)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:15.3755037Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib/pkgconfig
+test (3.10)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:15.3755573Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (3.10)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:15.3756047Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (3.10)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:15.3756551Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (3.10)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:15.3757108Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib
+test (3.10)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:15.3757574Z ##[endgroup]
+test (3.10)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:15.3854921Z kotha_pkg/src/kotha/_engine/kotha_borrow.py: OK
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	﻿2026-11-23T08:02:15.3901880Z ##[group]Run python -m pip install "./kotha_pkg[test]"
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3902398Z [36;1mpython -m pip install "./kotha_pkg[test]"[0m
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3924533Z shell: /usr/bin/bash -e {0}
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3924898Z env:
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3925370Z   pythonLocation: /opt/hostedtoolcache/Python/3.10.22/x64
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3925871Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib/pkgconfig
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3926461Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3926925Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3927384Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3928108Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3928772Z ##[endgroup]
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.7806165Z Processing ./kotha_pkg
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.7824965Z   Installing build dependencies: started
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:16.5382382Z   Installing build dependencies: finished with status 'done'
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:16.5388335Z   Getting requirements to build wheel: started
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:16.9508475Z   Getting requirements to build wheel: finished with status 'done'
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:16.9518228Z   Preparing metadata (pyproject.toml): started
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.1186053Z   Preparing metadata (pyproject.toml): finished with status 'done'
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.3694047Z Collecting numpy>=1.24 (from kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.4016844Z   Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.5370624Z Collecting scipy>=1.10 (from kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.5443017Z   Downloading scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (61 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.5845496Z Collecting pytest>=7 (from kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.5919028Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.6207090Z Collecting jsonschema>=4 (from kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.6278871Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.6469652Z Collecting attrs>=22.2.0 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.6539880Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.6698986Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.6767722Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.7002941Z Collecting referencing>=0.28.4 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.7099985Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.9804405Z Collecting rpds-py>=0.25.0 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:17.9878983Z   Downloading rpds_py-0.30.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.0075433Z Collecting exceptiongroup>=1 (from pytest>=7->kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.0148310Z   Downloading exceptiongroup-1.3.2-py3-none-any.whl.metadata (7.1 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.0334672Z Collecting iniconfig>=2 (from pytest>=7->kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.0405237Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.0511459Z Collecting packaging>=24 (from pytest>=7->kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.0525728Z   Using cached packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.0659321Z Collecting pluggy<2,>=1.6 (from pytest>=7->kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.0730085Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.0935917Z Collecting pygments>=2.15 (from pytest>=7->kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.1008383Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.1308072Z Collecting tomli>=2 (from pytest>=7->kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.1379369Z   Downloading tomli-2.5.0-py3-none-any.whl.metadata (10 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.1598215Z Collecting typing-extensions>=4.6.0 (from exceptiongroup>=1->pytest>=7->kotha==0.2.0rc1)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.1669856Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.1976307Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.2074523Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.2166227Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.2258114Z Downloading numpy-2.2.6-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.8 MB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.3868112Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.8/16.8 MB 109.7 MB/s  0:00:00
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.3947467Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.4053508Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.4146388Z Downloading exceptiongroup-1.3.2-py3-none-any.whl (16 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.4238598Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.4273845Z Using cached packaging-26.3-py3-none-any.whl (129 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.4352097Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.4423783Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 217.5 MB/s  0:00:00
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.4493579Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.4587086Z Downloading rpds_py-0.30.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (390 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.4697300Z Downloading scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (37.7 MB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.7831323Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 37.7/37.7 MB 120.8 MB/s  0:00:00
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.7904385Z Downloading tomli-2.5.0-py3-none-any.whl (14 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.8001102Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.8960958Z Building wheels for collected packages: kotha
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:18.8970121Z   Building wheel for kotha (pyproject.toml): started
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:19.0884275Z   Building wheel for kotha (pyproject.toml): finished with status 'done'
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:19.0890806Z   Created wheel for kotha: filename=kotha-0.2.0rc1-py3-none-any.whl size=31901 sha256=338ea3ee82ea4004fe4a8cd56fc761523a5bc270359f90009ddae134c2301d7e
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:19.0892369Z   Stored in directory: /tmp/pip-ephem-wheel-cache-byba5xc1/wheels/b7/24/9a/85d52f10acc70a9da0b0cbadc859fdc1fa6ba33d7ba2c78789
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:19.0908750Z Successfully built kotha
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:19.1430264Z Installing collected packages: typing-extensions, tomli, rpds-py, pygments, pluggy, packaging, numpy, iniconfig, attrs, scipy, referencing, exceptiongroup, pytest, kotha, jsonschema-specifications, jsonschema
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:25.3478339Z 
+test (3.10)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:25.3501327Z Successfully installed attrs-26.1.0 exceptiongroup-1.3.2 iniconfig-2.3.1 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 kotha-0.2.0rc1 numpy-2.2.6 packaging-26.3 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 referencing-0.37.0 rpds-py-0.30.0 scipy-1.15.3 tomli-2.5.0 typing-extensions-4.16.0
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	﻿2026-11-23T08:02:25.4494677Z ##[group]Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:25.4495482Z [36;1mpython -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py[0m
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:25.4519332Z shell: /usr/bin/bash -e {0}
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:25.4519679Z env:
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:25.4520119Z   pythonLocation: /opt/hostedtoolcache/Python/3.10.22/x64
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:25.4520633Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib/pkgconfig
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:25.4521126Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:25.4521623Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:25.4522087Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.10.22/x64
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:25.4522590Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.10.22/x64/lib
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:25.4522989Z ##[endgroup]
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:47.0945613Z ......................................................................   [100%]
+test (3.10)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:47.0947511Z 70 passed in 21.38s
+test (3.10)	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	﻿2026-11-23T08:02:47.1893907Z Post job cleanup.
+test (3.10)	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:47.3117348Z (node:2629) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (3.10)	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:47.3118536Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-23T08:02:47.3284636Z Post job cleanup.
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4102663Z [command]/usr/bin/git version
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4139414Z git version 2.56.1
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4170594Z Temporarily overriding HOME='/home/runner/work/_temp/ce97dc2d-c2d9-4fdb-9fac-9f55aaefd11c' before making global git config changes
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4171838Z Adding repository directory to the temporary git global config as a safe directory
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4176169Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kotha/kotha
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4211003Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4241337Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4478838Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4497923Z http.https://github.com/.extraheader
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4506367Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4540548Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4763983Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (3.10)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:47.4792564Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (3.10)	Complete job	﻿2026-11-23T08:02:47.5183614Z Cleaning up orphan processes
+test (3.10)	Complete job	2026-11-23T08:02:47.5553710Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+test (3.12)	Set up job	﻿2026-11-23T08:02:09.1939000Z Current runner version: '2.338.2'
+test (3.12)	Set up job	2026-11-23T08:02:09.1963821Z ##[group]Runner Image Provisioner
+test (3.12)	Set up job	2026-11-23T08:02:09.1964749Z Hosted Compute Agent
+test (3.12)	Set up job	2026-11-23T08:02:09.1965331Z Version: 20261111.635
+test (3.12)	Set up job	2026-11-23T08:02:09.1965950Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+test (3.12)	Set up job	2026-11-23T08:02:09.1966688Z Build Date: 2026-11-11T01:49:01Z
+test (3.12)	Set up job	2026-11-23T08:02:09.1967783Z Worker ID: {0016a30d-1cae-4c1f-baf5-afd8e88b092d}
+test (3.12)	Set up job	2026-11-23T08:02:09.1968501Z Region: southcentralus
+test (3.12)	Set up job	2026-11-23T08:02:09.1969061Z Cloud: Azure
+test (3.12)	Set up job	2026-11-23T08:02:09.1969574Z ##[endgroup]
+test (3.12)	Set up job	2026-11-23T08:02:09.1971128Z ##[group]Operating System
+test (3.12)	Set up job	2026-11-23T08:02:09.1971761Z Ubuntu
+test (3.12)	Set up job	2026-11-23T08:02:09.1972246Z 26.04.1
+test (3.12)	Set up job	2026-11-23T08:02:09.1972782Z LTS
+test (3.12)	Set up job	2026-11-23T08:02:09.1973311Z ##[endgroup]
+test (3.12)	Set up job	2026-11-23T08:02:09.1973853Z ##[group]Runner Image
+test (3.12)	Set up job	2026-11-23T08:02:09.1974513Z Image: ubuntu-26.04
+test (3.12)	Set up job	2026-11-23T08:02:09.1975054Z Version: 20261116.202.1
+test (3.12)	Set up job	2026-11-23T08:02:09.1976094Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261116.202/images/ubuntu/Ubuntu2604-Readme.md
+test (3.12)	Set up job	2026-11-23T08:02:09.1978046Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261116.202
+test (3.12)	Set up job	2026-11-23T08:02:09.1978974Z ##[endgroup]
+test (3.12)	Set up job	2026-11-23T08:02:09.1980332Z ##[group]GITHUB_TOKEN Permissions
+test (3.12)	Set up job	2026-11-23T08:02:09.1982516Z Contents: read
+test (3.12)	Set up job	2026-11-23T08:02:09.1983128Z Metadata: read
+test (3.12)	Set up job	2026-11-23T08:02:09.1983699Z ##[endgroup]
+test (3.12)	Set up job	2026-11-23T08:02:09.1985623Z Secret source: Actions
+test (3.12)	Set up job	2026-11-23T08:02:09.1986488Z Cache mode: write
+test (3.12)	Set up job	2026-11-23T08:02:09.1987435Z Prepare workflow directory
+test (3.12)	Set up job	2026-11-23T08:02:09.2308290Z Prepare all required actions
+test (3.12)	Set up job	2026-11-23T08:02:09.2356965Z Getting action download info
+test (3.12)	Set up job	2026-11-23T08:02:09.4684654Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+test (3.12)	Set up job	2026-11-23T08:02:09.5569005Z Download action repository 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+test (3.12)	Set up job	2026-11-23T08:02:09.6997544Z Complete job name: test (3.12)
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-23T08:02:09.7740964Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7742033Z with:
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7742552Z   repository: bougtoir/kotha
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7746162Z   token: ***
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7746725Z   ssh-strict: true
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7747611Z   ssh-user: git
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7748169Z   persist-credentials: true
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7748726Z   clean: true
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7749260Z   sparse-checkout-cone-mode: true
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7749876Z   fetch-depth: 1
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7750371Z   fetch-tags: false
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7750906Z   show-progress: true
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7751424Z   lfs: false
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7751897Z   submodules: false
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7752438Z   set-safe-directory: true
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7752996Z   allow-unsafe-pr-checkout: false
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7753763Z ##[endgroup]
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.0799595Z Syncing repository: bougtoir/kotha
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.0802831Z ##[group]Getting Git version info
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.0804155Z Working directory is '/home/runner/work/kotha/kotha'
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.0806123Z [command]/usr/bin/git version
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.0807277Z git version 2.56.1
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.0816174Z ##[endgroup]
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.0832549Z Temporarily overriding HOME='/home/runner/work/_temp/0e0d1e3a-e335-4a89-8e60-67bae5d26979' before making global git config changes
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.0835087Z Adding repository directory to the temporary git global config as a safe directory
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.0837376Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kotha/kotha
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.0903477Z Deleting the contents of '/home/runner/work/kotha/kotha'
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.0906567Z ##[group]Initializing the repository
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.0911689Z [command]/usr/bin/git init /home/runner/work/kotha/kotha
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1001110Z hint: Using 'master' as the name for the initial branch. This default branch name
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1002438Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1004179Z hint: to use in all of your new repositories, which will suppress this warning,
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1005101Z hint: call:
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1005737Z hint:
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1006655Z hint: 	git config --global init.defaultBranch <name>
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1007802Z hint:
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1008597Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1009909Z hint: 'development'. The just-created branch can be renamed via this command:
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1010846Z hint:
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1011400Z hint: 	git branch -m <name>
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1012054Z hint:
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1013193Z hint: Disable this message with "git config set advice.defaultBranchName false"
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1014769Z Initialized empty Git repository in /home/runner/work/kotha/kotha/.git/
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1023551Z [command]/usr/bin/git remote add origin https://github.com/bougtoir/kotha
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1072093Z ##[endgroup]
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1073488Z ##[group]Disabling automatic garbage collection
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1074722Z [command]/usr/bin/git config --local gc.auto 0
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1104519Z ##[endgroup]
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1105563Z ##[group]Setting up auth
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1109868Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1135641Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1524858Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1553135Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1775049Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.1801792Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2010577Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2047227Z ##[endgroup]
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2058584Z ##[group]Fetching the repository
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2060970Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b1659165b6ba2ecb1dae0fe41c5ddca069724188:refs/remotes/origin/main
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6564495Z From https://github.com/bougtoir/kotha
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6566966Z  * [new ref]         b1659165b6ba2ecb1dae0fe41c5ddca069724188 -> origin/main
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6571893Z ##[endgroup]
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6573985Z ##[group]Determining the checkout info
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6576269Z ##[endgroup]
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6578146Z [command]/usr/bin/git sparse-checkout disable
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6636468Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6667824Z ##[group]Checking out the ref
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6670344Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6791909Z Switched to a new branch 'main'
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6798894Z branch 'main' set up to track 'origin/main'.
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6803194Z ##[endgroup]
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6839808Z [command]/usr/bin/git log -1 --format=%H
+test (3.12)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.6859848Z b1659165b6ba2ecb1dae0fe41c5ddca069724188
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	﻿2026-11-23T08:02:10.7254458Z ##[group]Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.7256191Z with:
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.7257250Z   python-version: 3.12
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.7258356Z   check-latest: false
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.7267700Z   token: ***
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.7268712Z   update-environment: true
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.7269780Z   allow-prereleases: false
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.7270993Z   freethreaded: false
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.7271949Z ##[endgroup]
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.8618352Z ##[group]Installed versions
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.8775215Z (node:2385) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.8778827Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.8781043Z Successfully set up CPython (3.12.16)
+test (3.12)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.8783500Z ##[endgroup]
+test (3.12)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	﻿2026-11-23T08:02:10.8936711Z ##[group]Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c
+test (3.12)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.8941527Z [36;1mecho "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c[0m
+test (3.12)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.9020027Z shell: /usr/bin/bash -e {0}
+test (3.12)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.9021290Z env:
+test (3.12)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.9022523Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test (3.12)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.9024618Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test (3.12)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.9026525Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (3.12)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.9028574Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (3.12)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.9030317Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (3.12)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.9031986Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test (3.12)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.9033364Z ##[endgroup]
+test (3.12)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.9153157Z kotha_pkg/src/kotha/_engine/kotha_borrow.py: OK
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	﻿2026-11-23T08:02:10.9240732Z ##[group]Run python -m pip install "./kotha_pkg[test]"
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.9242346Z [36;1mpython -m pip install "./kotha_pkg[test]"[0m
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.9264631Z shell: /usr/bin/bash -e {0}
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.9265691Z env:
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.9266951Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.9268820Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.9270660Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.9272251Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.9273801Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.9275419Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.9276767Z ##[endgroup]
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:11.7060406Z Processing ./kotha_pkg
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:11.7075250Z   Installing build dependencies: started
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:12.5483254Z   Installing build dependencies: finished with status 'done'
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:12.5489949Z   Getting requirements to build wheel: started
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.1970540Z   Getting requirements to build wheel: finished with status 'done'
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.1980840Z   Preparing metadata (pyproject.toml): started
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.3689704Z   Preparing metadata (pyproject.toml): finished with status 'done'
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.6065045Z Collecting numpy>=1.24 (from kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.6702635Z   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.7750594Z Collecting scipy>=1.10 (from kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.7882092Z   Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.8429010Z Collecting pytest>=7 (from kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.8563561Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.8834710Z Collecting jsonschema>=4 (from kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.8964111Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.9194849Z Collecting attrs>=22.2.0 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.9325247Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.9522541Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.9653887Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.9954619Z Collecting referencing>=0.28.4 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.0083048Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.2158703Z Collecting rpds-py>=0.25.0 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.2288469Z   Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.2503741Z Collecting iniconfig>=2 (from pytest>=7->kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.2631645Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.2719242Z Collecting packaging>=24 (from pytest>=7->kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.2730049Z   Using cached packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.2900268Z Collecting pluggy<2,>=1.6 (from pytest>=7->kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.3028991Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.3278324Z Collecting pygments>=2.15 (from pytest>=7->kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.3403991Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.3680803Z Collecting typing-extensions>=4.4.0 (from referencing>=0.28.4->jsonschema>=4->kotha==0.2.0rc1)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.3814289Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.4019593Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.4239321Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.4399327Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.4555536Z Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.6171999Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 104.2 MB/s  0:00:00
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.6302922Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.6489131Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.6639913Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.6670476Z Using cached packaging-26.3-py3-none-any.whl (129 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.6798881Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.6865185Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 219.7 MB/s  0:00:00
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.6991617Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.7142991Z Downloading rpds_py-2026.9.1-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (371 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.7304764Z Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.0211387Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 121.7 MB/s  0:00:00
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.0340132Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.1278347Z Building wheels for collected packages: kotha
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.1284779Z   Building wheel for kotha (pyproject.toml): started
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3267495Z   Building wheel for kotha (pyproject.toml): finished with status 'done'
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3272550Z   Created wheel for kotha: filename=kotha-0.2.0rc1-py3-none-any.whl size=31901 sha256=d50ea5fc54439d3afffda45da61bcb5ff8f043017775152be46a40ee08d7b87d
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3274564Z   Stored in directory: /tmp/pip-ephem-wheel-cache-h0w20bvo/wheels/c2/13/14/e268933268ddb0b11f757151dddb8d72eaa37c40679429b925
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3292047Z Successfully built kotha
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3765154Z Installing collected packages: typing-extensions, rpds-py, pygments, pluggy, packaging, numpy, iniconfig, attrs, scipy, referencing, pytest, kotha, jsonschema-specifications, jsonschema
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:21.9897129Z 
+test (3.12)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:21.9914174Z Successfully installed attrs-26.1.0 iniconfig-2.3.1 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 kotha-0.2.0rc1 numpy-2.5.5 packaging-26.3 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 referencing-0.37.0 rpds-py-2026.9.1 scipy-1.18.1 typing-extensions-4.16.0
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	﻿2026-11-23T08:02:22.0792845Z ##[group]Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.0793724Z [36;1mpython -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py[0m
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.0818028Z shell: /usr/bin/bash -e {0}
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.0818438Z env:
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.0818839Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.0819442Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.0819968Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.0820432Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.0820948Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.0821424Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.0821956Z ##[endgroup]
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:50.3327457Z ......................................................................   [100%]
+test (3.12)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:50.3329132Z 70 passed in 27.78s
+test (3.12)	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	﻿2026-11-23T08:02:50.4297036Z Post job cleanup.
+test (3.12)	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:50.5457448Z (node:2584) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (3.12)	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:50.5458337Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-23T08:02:50.5622146Z Post job cleanup.
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.6437429Z [command]/usr/bin/git version
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.6504526Z git version 2.56.1
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.6536258Z Temporarily overriding HOME='/home/runner/work/_temp/2b631ad3-10e4-4026-af27-c7fb5e64339b' before making global git config changes
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.6537747Z Adding repository directory to the temporary git global config as a safe directory
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.6541773Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kotha/kotha
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.6576637Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.6608551Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.6843144Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.6863987Z http.https://github.com/.extraheader
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.6872397Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.6904368Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.7122816Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (3.12)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:50.7149766Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (3.12)	Complete job	﻿2026-11-23T08:02:50.7511339Z Cleaning up orphan processes
+test (3.12)	Complete job	2026-11-23T08:02:50.7833884Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+test (3.11)	Set up job	﻿2026-11-23T08:02:09.7433723Z Current runner version: '2.338.2'
+test (3.11)	Set up job	2026-11-23T08:02:09.7460312Z ##[group]Runner Image Provisioner
+test (3.11)	Set up job	2026-11-23T08:02:09.7461330Z Hosted Compute Agent
+test (3.11)	Set up job	2026-11-23T08:02:09.7462030Z Version: 20261111.635
+test (3.11)	Set up job	2026-11-23T08:02:09.7462935Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+test (3.11)	Set up job	2026-11-23T08:02:09.7463745Z Build Date: 2026-11-11T01:49:01Z
+test (3.11)	Set up job	2026-11-23T08:02:09.7464504Z Worker ID: {2bd6fd56-2bd9-4aa3-9f6f-6aad7ddb14e4}
+test (3.11)	Set up job	2026-11-23T08:02:09.7465370Z Region: westus
+test (3.11)	Set up job	2026-11-23T08:02:09.7466004Z Cloud: Azure
+test (3.11)	Set up job	2026-11-23T08:02:09.7466610Z ##[endgroup]
+test (3.11)	Set up job	2026-11-23T08:02:09.7468114Z ##[group]Operating System
+test (3.11)	Set up job	2026-11-23T08:02:09.7468833Z Ubuntu
+test (3.11)	Set up job	2026-11-23T08:02:09.7469484Z 26.04.1
+test (3.11)	Set up job	2026-11-23T08:02:09.7470121Z LTS
+test (3.11)	Set up job	2026-11-23T08:02:09.7470706Z ##[endgroup]
+test (3.11)	Set up job	2026-11-23T08:02:09.7471315Z ##[group]Runner Image
+test (3.11)	Set up job	2026-11-23T08:02:09.7471967Z Image: ubuntu-26.04
+test (3.11)	Set up job	2026-11-23T08:02:09.7472794Z Version: 20261116.202.1
+test (3.11)	Set up job	2026-11-23T08:02:09.7474090Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261116.202/images/ubuntu/Ubuntu2604-Readme.md
+test (3.11)	Set up job	2026-11-23T08:02:09.7476036Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261116.202
+test (3.11)	Set up job	2026-11-23T08:02:09.7477084Z ##[endgroup]
+test (3.11)	Set up job	2026-11-23T08:02:09.7478681Z ##[group]GITHUB_TOKEN Permissions
+test (3.11)	Set up job	2026-11-23T08:02:09.7480858Z Contents: read
+test (3.11)	Set up job	2026-11-23T08:02:09.7481733Z Metadata: read
+test (3.11)	Set up job	2026-11-23T08:02:09.7482531Z ##[endgroup]
+test (3.11)	Set up job	2026-11-23T08:02:09.7485395Z Secret source: Actions
+test (3.11)	Set up job	2026-11-23T08:02:09.7486584Z Cache mode: write
+test (3.11)	Set up job	2026-11-23T08:02:09.7487282Z Prepare workflow directory
+test (3.11)	Set up job	2026-11-23T08:02:09.7851349Z Prepare all required actions
+test (3.11)	Set up job	2026-11-23T08:02:09.7924924Z Getting action download info
+test (3.11)	Set up job	2026-11-23T08:02:10.1185185Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+test (3.11)	Set up job	2026-11-23T08:02:10.2183433Z Download action repository 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+test (3.11)	Set up job	2026-11-23T08:02:10.3858191Z Complete job name: test (3.11)
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-23T08:02:10.4741407Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4742697Z with:
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4743164Z   repository: bougtoir/kotha
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4747710Z   token: ***
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4748154Z   ssh-strict: true
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4748603Z   ssh-user: git
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4749057Z   persist-credentials: true
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4749560Z   clean: true
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4750015Z   sparse-checkout-cone-mode: true
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4750557Z   fetch-depth: 1
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4750999Z   fetch-tags: false
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4751465Z   show-progress: true
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4751928Z   lfs: false
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4752465Z   submodules: false
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4752933Z   set-safe-directory: true
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4753456Z   allow-unsafe-pr-checkout: false
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.4754241Z ##[endgroup]
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.7847884Z Syncing repository: bougtoir/kotha
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.7849930Z ##[group]Getting Git version info
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.7850869Z Working directory is '/home/runner/work/kotha/kotha'
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.7853206Z [command]/usr/bin/git version
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.7853966Z git version 2.56.1
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.7880869Z ##[endgroup]
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.7888282Z Temporarily overriding HOME='/home/runner/work/_temp/bf6108ec-53bf-417a-98e4-8ce750961940' before making global git config changes
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.7890769Z Adding repository directory to the temporary git global config as a safe directory
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.7894095Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kotha/kotha
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.7963997Z Deleting the contents of '/home/runner/work/kotha/kotha'
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.7968379Z ##[group]Initializing the repository
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.7973640Z [command]/usr/bin/git init /home/runner/work/kotha/kotha
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8095729Z hint: Using 'master' as the name for the initial branch. This default branch name
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8098608Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8101005Z hint: to use in all of your new repositories, which will suppress this warning,
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8103111Z hint: call:
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8104679Z hint:
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8106160Z hint: 	git config --global init.defaultBranch <name>
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8107774Z hint:
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8109417Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8111538Z hint: 'development'. The just-created branch can be renamed via this command:
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8113386Z hint:
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8114787Z hint: 	git branch -m <name>
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8115794Z hint:
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8116590Z hint: Disable this message with "git config set advice.defaultBranchName false"
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8117782Z Initialized empty Git repository in /home/runner/work/kotha/kotha/.git/
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8126590Z [command]/usr/bin/git remote add origin https://github.com/bougtoir/kotha
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8184043Z ##[endgroup]
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8185097Z ##[group]Disabling automatic garbage collection
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8189700Z [command]/usr/bin/git config --local gc.auto 0
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8227544Z ##[endgroup]
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8228802Z ##[group]Setting up auth
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8237145Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8274812Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8744454Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.8779140Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.9054040Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.9091313Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.9372588Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.9411454Z ##[endgroup]
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.9413019Z ##[group]Fetching the repository
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.9423419Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b1659165b6ba2ecb1dae0fe41c5ddca069724188:refs/remotes/origin/main
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3005370Z From https://github.com/bougtoir/kotha
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3008032Z  * [new ref]         b1659165b6ba2ecb1dae0fe41c5ddca069724188 -> origin/main
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3014469Z ##[endgroup]
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3016870Z ##[group]Determining the checkout info
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3019336Z ##[endgroup]
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3022395Z [command]/usr/bin/git sparse-checkout disable
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3079191Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3111263Z ##[group]Checking out the ref
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3115884Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3242917Z Switched to a new branch 'main'
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3248580Z branch 'main' set up to track 'origin/main'.
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3254539Z ##[endgroup]
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3302079Z [command]/usr/bin/git log -1 --format=%H
+test (3.11)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:11.3326218Z b1659165b6ba2ecb1dae0fe41c5ddca069724188
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	﻿2026-11-23T08:02:11.3670527Z ##[group]Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.3671609Z with:
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.3672587Z   python-version: 3.11
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.3673389Z   check-latest: false
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.3677906Z   token: ***
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.3678408Z   update-environment: true
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.3678970Z   allow-prereleases: false
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.3679784Z   freethreaded: false
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.3680293Z ##[endgroup]
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.5091389Z ##[group]Installed versions
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.5201060Z (node:2415) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.5205073Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.5207938Z Successfully set up CPython (3.11.18)
+test (3.11)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:11.5211035Z ##[endgroup]
+test (3.11)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	﻿2026-11-23T08:02:11.5373466Z ##[group]Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c
+test (3.11)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:11.5375777Z [36;1mecho "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c[0m
+test (3.11)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:11.5427451Z shell: /usr/bin/bash -e {0}
+test (3.11)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:11.5428139Z env:
+test (3.11)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:11.5428796Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+test (3.11)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:11.5429889Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+test (3.11)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:11.5430937Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (3.11)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:11.5431890Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (3.11)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:11.5433193Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (3.11)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:11.5508825Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+test (3.11)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:11.5509855Z ##[endgroup]
+test (3.11)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:11.5627955Z kotha_pkg/src/kotha/_engine/kotha_borrow.py: OK
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	﻿2026-11-23T08:02:11.5694989Z ##[group]Run python -m pip install "./kotha_pkg[test]"
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:11.5695882Z [36;1mpython -m pip install "./kotha_pkg[test]"[0m
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:11.5727397Z shell: /usr/bin/bash -e {0}
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:11.5727983Z env:
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:11.5728587Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:11.5729566Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:11.5730559Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:11.5731429Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:11.5732447Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:11.5733344Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:11.5734106Z ##[endgroup]
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:12.3821190Z Processing ./kotha_pkg
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:12.3837687Z   Installing build dependencies: started
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.3114685Z   Installing build dependencies: finished with status 'done'
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.3119770Z   Getting requirements to build wheel: started
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.7779997Z   Getting requirements to build wheel: finished with status 'done'
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.7789451Z   Preparing metadata (pyproject.toml): started
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.9490900Z   Preparing metadata (pyproject.toml): finished with status 'done'
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.1678490Z Collecting numpy>=1.24 (from kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.2356863Z   Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.3621354Z Collecting scipy>=1.10 (from kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.3815263Z   Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.4383794Z Collecting pytest>=7 (from kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.4578797Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.4785290Z Collecting jsonschema>=4 (from kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.4980865Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.5141825Z Collecting attrs>=22.2.0 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.5332760Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.5465571Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.5652067Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.5836031Z Collecting referencing>=0.28.4 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.6025415Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.8523448Z Collecting rpds-py>=0.25.0 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.8727404Z   Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.8883382Z Collecting iniconfig>=2 (from pytest>=7->kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.9071836Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.9166817Z Collecting packaging>=24 (from pytest>=7->kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.9180803Z   Using cached packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.9282818Z Collecting pluggy<2,>=1.6 (from pytest>=7->kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.9468887Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.9634449Z Collecting pygments>=2.15 (from pytest>=7->kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.9822557Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.0004197Z Collecting typing-extensions>=4.4.0 (from referencing>=0.28.4->jsonschema>=4->kotha==0.2.0rc1)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.0190543Z   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.0450864Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.0736738Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.0966037Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.1178503Z Downloading numpy-2.4.6-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.9 MB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.2495339Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.9/16.9 MB 149.8 MB/s  0:00:00
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.2687422Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.2913814Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3130115Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3164473Z Using cached packaging-26.3-py3-none-any.whl (129 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3363337Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3434216Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 215.4 MB/s  0:00:00
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3622591Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3840908Z Downloading rpds_py-2026.9.1-cp311-cp311-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (375 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.4060796Z Downloading scipy-1.17.1-cp311-cp311-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.5163481Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 327.0 MB/s  0:00:00
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.5358423Z Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.6251704Z Building wheels for collected packages: kotha
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.6259963Z   Building wheel for kotha (pyproject.toml): started
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.8227500Z   Building wheel for kotha (pyproject.toml): finished with status 'done'
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.8233782Z   Created wheel for kotha: filename=kotha-0.2.0rc1-py3-none-any.whl size=31901 sha256=d50ea5fc54439d3afffda45da61bcb5ff8f043017775152be46a40ee08d7b87d
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.8236482Z   Stored in directory: /tmp/pip-ephem-wheel-cache-spawvzjg/wheels/30/c3/c9/4703f0265ebb69132b27af74641804dcd3241929180cac951f
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.8252439Z Successfully built kotha
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.8748260Z Installing collected packages: typing-extensions, rpds-py, pygments, pluggy, packaging, numpy, iniconfig, attrs, scipy, referencing, pytest, kotha, jsonschema-specifications, jsonschema
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:22.4048368Z 
+test (3.11)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:22.4062774Z Successfully installed attrs-26.1.0 iniconfig-2.3.1 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 kotha-0.2.0rc1 numpy-2.4.6 packaging-26.3 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 referencing-0.37.0 rpds-py-2026.9.1 scipy-1.17.1 typing-extensions-4.16.0
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	﻿2026-11-23T08:02:22.4921820Z ##[group]Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.4923171Z [36;1mpython -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py[0m
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.4957402Z shell: /usr/bin/bash -e {0}
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.4957702Z env:
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.4958013Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.4958550Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.4959093Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.4959562Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.4960044Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.4960518Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:22.4960930Z ##[endgroup]
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:55.3278117Z ......................................................................   [100%]
+test (3.11)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:55.3278953Z 70 passed in 32.57s
+test (3.11)	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	﻿2026-11-23T08:02:55.4221756Z Post job cleanup.
+test (3.11)	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:55.5444890Z (node:2603) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (3.11)	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:55.5445951Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-23T08:02:55.5628055Z Post job cleanup.
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.6472106Z [command]/usr/bin/git version
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.6512433Z git version 2.56.1
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.6549959Z Temporarily overriding HOME='/home/runner/work/_temp/41a38f06-7879-4d65-a899-3f7a490df2a5' before making global git config changes
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.6551319Z Adding repository directory to the temporary git global config as a safe directory
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.6555643Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kotha/kotha
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.6594401Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.6628495Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.6917828Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.6942379Z http.https://github.com/.extraheader
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.6953365Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.6988397Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.7271498Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (3.11)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:55.7308158Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (3.11)	Complete job	﻿2026-11-23T08:02:55.7752705Z Cleaning up orphan processes
+test (3.11)	Complete job	2026-11-23T08:02:55.8173777Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+test (3.13)	Set up job	﻿2026-11-23T08:02:09.0026427Z Current runner version: '2.338.2'
+test (3.13)	Set up job	2026-11-23T08:02:09.0043738Z ##[group]Runner Image Provisioner
+test (3.13)	Set up job	2026-11-23T08:02:09.0044379Z Hosted Compute Agent
+test (3.13)	Set up job	2026-11-23T08:02:09.0044818Z Version: 20261111.635
+test (3.13)	Set up job	2026-11-23T08:02:09.0045314Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+test (3.13)	Set up job	2026-11-23T08:02:09.0045790Z Build Date: 2026-11-11T01:49:01Z
+test (3.13)	Set up job	2026-11-23T08:02:09.0046271Z Worker ID: {99e49102-95cd-4695-b552-a087ed55b624}
+test (3.13)	Set up job	2026-11-23T08:02:09.0046745Z Region: centralus
+test (3.13)	Set up job	2026-11-23T08:02:09.0047133Z Cloud: Azure
+test (3.13)	Set up job	2026-11-23T08:02:09.0047765Z ##[endgroup]
+test (3.13)	Set up job	2026-11-23T08:02:09.0048806Z ##[group]Operating System
+test (3.13)	Set up job	2026-11-23T08:02:09.0049291Z Ubuntu
+test (3.13)	Set up job	2026-11-23T08:02:09.0049645Z 26.04.1
+test (3.13)	Set up job	2026-11-23T08:02:09.0049970Z LTS
+test (3.13)	Set up job	2026-11-23T08:02:09.0050386Z ##[endgroup]
+test (3.13)	Set up job	2026-11-23T08:02:09.0050765Z ##[group]Runner Image
+test (3.13)	Set up job	2026-11-23T08:02:09.0051168Z Image: ubuntu-26.04
+test (3.13)	Set up job	2026-11-23T08:02:09.0051541Z Version: 20261116.202.1
+test (3.13)	Set up job	2026-11-23T08:02:09.0052253Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261116.202/images/ubuntu/Ubuntu2604-Readme.md
+test (3.13)	Set up job	2026-11-23T08:02:09.0053489Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261116.202
+test (3.13)	Set up job	2026-11-23T08:02:09.0054158Z ##[endgroup]
+test (3.13)	Set up job	2026-11-23T08:02:09.0054877Z ##[group]GITHUB_TOKEN Permissions
+test (3.13)	Set up job	2026-11-23T08:02:09.0057942Z Contents: read
+test (3.13)	Set up job	2026-11-23T08:02:09.0058528Z Metadata: read
+test (3.13)	Set up job	2026-11-23T08:02:09.0059080Z ##[endgroup]
+test (3.13)	Set up job	2026-11-23T08:02:09.0060952Z Secret source: Actions
+test (3.13)	Set up job	2026-11-23T08:02:09.0061876Z Cache mode: write
+test (3.13)	Set up job	2026-11-23T08:02:09.0062570Z Prepare workflow directory
+test (3.13)	Set up job	2026-11-23T08:02:09.0374964Z Prepare all required actions
+test (3.13)	Set up job	2026-11-23T08:02:09.0427774Z Getting action download info
+test (3.13)	Set up job	2026-11-23T08:02:09.2751743Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+test (3.13)	Set up job	2026-11-23T08:02:09.3453578Z Download action repository 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+test (3.13)	Set up job	2026-11-23T08:02:09.4878277Z Complete job name: test (3.13)
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-23T08:02:09.5464898Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5465659Z with:
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5466090Z   repository: bougtoir/kotha
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5469100Z   token: ***
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5469498Z   ssh-strict: true
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5469867Z   ssh-user: git
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5470227Z   persist-credentials: true
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5470646Z   clean: true
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5471008Z   sparse-checkout-cone-mode: true
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5471433Z   fetch-depth: 1
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5471795Z   fetch-tags: false
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5472149Z   show-progress: true
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5472514Z   lfs: false
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5472848Z   submodules: false
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5473210Z   set-safe-directory: true
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5473641Z   allow-unsafe-pr-checkout: false
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.5474178Z ##[endgroup]
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7812277Z Syncing repository: bougtoir/kotha
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7813622Z ##[group]Getting Git version info
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7814214Z Working directory is '/home/runner/work/kotha/kotha'
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7815015Z [command]/usr/bin/git version
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7826007Z git version 2.56.1
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7837954Z ##[endgroup]
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7847782Z Temporarily overriding HOME='/home/runner/work/_temp/b8cb8f74-43e9-448b-a919-acd7fb463505' before making global git config changes
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7849082Z Adding repository directory to the temporary git global config as a safe directory
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7850971Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kotha/kotha
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7905070Z Deleting the contents of '/home/runner/work/kotha/kotha'
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7908197Z ##[group]Initializing the repository
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.7911283Z [command]/usr/bin/git init /home/runner/work/kotha/kotha
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8007307Z hint: Using 'master' as the name for the initial branch. This default branch name
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8008414Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8009459Z hint: to use in all of your new repositories, which will suppress this warning,
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8010040Z hint: call:
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8010400Z hint:
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8010811Z hint: 	git config --global init.defaultBranch <name>
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8011270Z hint:
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8011729Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8012390Z hint: 'development'. The just-created branch can be renamed via this command:
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8012978Z hint:
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8013318Z hint: 	git branch -m <name>
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8013688Z hint:
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8014165Z hint: Disable this message with "git config set advice.defaultBranchName false"
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8018634Z Initialized empty Git repository in /home/runner/work/kotha/kotha/.git/
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8025581Z [command]/usr/bin/git remote add origin https://github.com/bougtoir/kotha
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8104903Z ##[endgroup]
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8105820Z ##[group]Disabling automatic garbage collection
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8107217Z [command]/usr/bin/git config --local gc.auto 0
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8134463Z ##[endgroup]
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8135249Z ##[group]Setting up auth
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8139305Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8160735Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8483674Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8503695Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8670963Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8693083Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8861817Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8896971Z ##[endgroup]
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8897996Z ##[group]Fetching the repository
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:09.8905914Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b1659165b6ba2ecb1dae0fe41c5ddca069724188:refs/remotes/origin/main
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2311486Z From https://github.com/bougtoir/kotha
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2312474Z  * [new ref]         b1659165b6ba2ecb1dae0fe41c5ddca069724188 -> origin/main
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2314031Z ##[endgroup]
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2314690Z ##[group]Determining the checkout info
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2315743Z ##[endgroup]
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2316273Z [command]/usr/bin/git sparse-checkout disable
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2357435Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2382488Z ##[group]Checking out the ref
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2384490Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2469423Z Switched to a new branch 'main'
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2472983Z branch 'main' set up to track 'origin/main'.
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2504839Z ##[endgroup]
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2506784Z [command]/usr/bin/git log -1 --format=%H
+test (3.13)	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:10.2522504Z b1659165b6ba2ecb1dae0fe41c5ddca069724188
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	﻿2026-11-23T08:02:10.2770177Z ##[group]Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2770856Z with:
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2771234Z   python-version: 3.13
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2771678Z   check-latest: false
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2774839Z   token: ***
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2775259Z   update-environment: true
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2775739Z   allow-prereleases: false
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2776268Z   freethreaded: false
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.2776688Z ##[endgroup]
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.3734803Z ##[group]Installed versions
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.3818272Z (node:2177) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.3819612Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.3820557Z Successfully set up CPython (3.13.18)
+test (3.13)	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:10.3821563Z ##[endgroup]
+test (3.13)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	﻿2026-11-23T08:02:10.3939387Z ##[group]Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c
+test (3.13)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.3941015Z [36;1mecho "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c[0m
+test (3.13)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.4054408Z shell: /usr/bin/bash -e {0}
+test (3.13)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.4054986Z env:
+test (3.13)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.4055473Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+test (3.13)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.4056209Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+test (3.13)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.4056947Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (3.13)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.4057780Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (3.13)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.4058754Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (3.13)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.4059448Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+test (3.13)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.4060016Z ##[endgroup]
+test (3.13)	Run echo "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py" | sha256sum -c	2026-11-23T08:02:10.4136797Z kotha_pkg/src/kotha/_engine/kotha_borrow.py: OK
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	﻿2026-11-23T08:02:10.4179532Z ##[group]Run python -m pip install "./kotha_pkg[test]"
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.4180208Z [36;1mpython -m pip install "./kotha_pkg[test]"[0m
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.4194162Z shell: /usr/bin/bash -e {0}
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.4194633Z env:
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.4195080Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.4195785Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.4196558Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.4197267Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.4198131Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.4198778Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:10.4199358Z ##[endgroup]
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.0791380Z Processing ./kotha_pkg
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.0802462Z   Installing build dependencies: started
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.8982506Z   Installing build dependencies: finished with status 'done'
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:13.8986926Z   Getting requirements to build wheel: started
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.2827566Z   Getting requirements to build wheel: finished with status 'done'
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.2834325Z   Preparing metadata (pyproject.toml): started
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.4085481Z   Preparing metadata (pyproject.toml): finished with status 'done'
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.6033579Z Collecting numpy>=1.24 (from kotha==0.2.0rc1)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.6491288Z   Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.7238187Z Collecting scipy>=1.10 (from kotha==0.2.0rc1)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.7364743Z   Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.7845963Z Collecting pytest>=7 (from kotha==0.2.0rc1)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.7973154Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.8237606Z Collecting jsonschema>=4 (from kotha==0.2.0rc1)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.8362895Z   Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.8727581Z Collecting attrs>=22.2.0 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.8853252Z   Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.9064453Z Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.9190190Z   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.9488050Z Collecting referencing>=0.28.4 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:14.9613445Z   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.1044938Z Collecting rpds-py>=0.25.0 (from jsonschema>=4->kotha==0.2.0rc1)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.1168455Z   Downloading rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.1 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.1452383Z Collecting iniconfig>=2 (from pytest>=7->kotha==0.2.0rc1)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.1579297Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.1640427Z Collecting packaging>=24 (from pytest>=7->kotha==0.2.0rc1)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.1648380Z   Using cached packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.1839726Z Collecting pluggy<2,>=1.6 (from pytest>=7->kotha==0.2.0rc1)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.1969885Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.2204549Z Collecting pygments>=2.15 (from pytest>=7->kotha==0.2.0rc1)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.2330948Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.2542123Z Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.2732186Z Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.2890922Z Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.3035226Z Downloading numpy-2.5.5-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.4787989Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 95.7 MB/s  0:00:00
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.4913440Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.5069386Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.5218032Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.5243825Z Using cached packaging-26.3-py3-none-any.whl (129 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.5370767Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.5424218Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 262.1 MB/s  0:00:00
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.5550289Z Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.5696106Z Downloading rpds_py-2026.9.1-cp313-cp313-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (370 kB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.5846131Z Downloading scipy-1.18.1-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.8168866Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 151.9 MB/s  0:00:00
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.8810545Z Building wheels for collected packages: kotha
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:15.8815711Z   Building wheel for kotha (pyproject.toml): started
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:16.0304013Z   Building wheel for kotha (pyproject.toml): finished with status 'done'
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:16.0306903Z   Created wheel for kotha: filename=kotha-0.2.0rc1-py3-none-any.whl size=31901 sha256=adb8288d90ebb31255ee71d3db33ca4380ddfc0d926687567d80bdf5087bd27e
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:16.0308046Z   Stored in directory: /tmp/pip-ephem-wheel-cache-i8csnk_7/wheels/68/27/16/3298102ce0670d517968e1845c2a74db0f527f945ff4687fdf
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:16.0322436Z Successfully built kotha
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:16.0642888Z Installing collected packages: rpds-py, pygments, pluggy, packaging, numpy, iniconfig, attrs, scipy, referencing, pytest, kotha, jsonschema-specifications, jsonschema
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:21.2408341Z 
+test (3.13)	Run python -m pip install "./kotha_pkg[test]"	2026-11-23T08:02:21.2422919Z Successfully installed attrs-26.1.0 iniconfig-2.3.1 jsonschema-4.26.0 jsonschema-specifications-2025.9.1 kotha-0.2.0rc1 numpy-2.5.5 packaging-26.3 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 referencing-0.37.0 rpds-py-2026.9.1 scipy-1.18.1
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	﻿2026-11-23T08:02:21.3267448Z ##[group]Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:21.3268264Z [36;1mpython -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py[0m
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:21.3288449Z shell: /usr/bin/bash -e {0}
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:21.3288741Z env:
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:21.3288990Z   pythonLocation: /opt/hostedtoolcache/Python/3.13.18/x64
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:21.3289403Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib/pkgconfig
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:21.3289748Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:21.3290066Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:21.3290398Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.13.18/x64
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:21.3290715Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.13.18/x64/lib
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:21.3291009Z ##[endgroup]
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:42.0748328Z ......................................................................   [100%]
+test (3.13)	Run python -m pytest -q kotha_pkg/tests webapp/tests/test_build.py webapp/tests/test_notices.py	2026-11-23T08:02:42.0749387Z 70 passed in 20.35s
+test (3.13)	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	﻿2026-11-23T08:02:42.1671078Z Post job cleanup.
+test (3.13)	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:42.2561219Z (node:2380) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+test (3.13)	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:02:42.2561876Z (Use `node --trace-deprecation ...` to show where the warning was created)
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-23T08:02:42.2977422Z Post job cleanup.
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.3593875Z [command]/usr/bin/git version
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.3621057Z git version 2.56.1
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.3646523Z Temporarily overriding HOME='/home/runner/work/_temp/02ad049d-d08b-43dc-9629-56d451102967' before making global git config changes
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.3647631Z Adding repository directory to the temporary git global config as a safe directory
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.3650764Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kotha/kotha
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.3689866Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.3714459Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.3906649Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.3922761Z http.https://github.com/.extraheader
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.3929957Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.4097219Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.4265376Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+test (3.13)	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:02:42.4285724Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+test (3.13)	Complete job	﻿2026-11-23T08:02:42.4561682Z Cleaning up orphan processes
+test (3.13)	Complete job	2026-11-23T08:02:42.4836603Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

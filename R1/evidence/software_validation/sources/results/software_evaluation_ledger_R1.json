@@ -1,0 +1,275 @@
+{
+ "swb_w1_lines": {
+  "value": 19,
+  "text": "19",
+  "unit": "lines of analysis code (non-blank, non-comment)",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "existing R packages, native functions only"
+ },
+ "swb_w1_fields": {
+  "value": 70,
+  "text": "70",
+  "unit": "user-entered fields",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "existing R packages, native functions only"
+ },
+ "swb_w1_outputs": {
+  "value": 3,
+  "text": "3",
+  "unit": "of the prespecified outputs",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "existing R packages, native functions only"
+ },
+ "swb_w2_lines": {
+  "value": 58,
+  "text": "58",
+  "unit": "lines of analysis code (non-blank, non-comment)",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "validator-written R script, all outputs"
+ },
+ "swb_w2_fields": {
+  "value": 85,
+  "text": "85",
+  "unit": "user-entered fields",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "validator-written R script, all outputs"
+ },
+ "swb_w2_outputs": {
+  "value": 15,
+  "text": "15",
+  "unit": "of the prespecified outputs",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "validator-written R script, all outputs"
+ },
+ "swb_w4_lines": {
+  "value": 0,
+  "text": "0",
+  "unit": "lines of analysis code (non-blank, non-comment)",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "KOTHA command line"
+ },
+ "swb_w4_fields": {
+  "value": 123,
+  "text": "123",
+  "unit": "user-entered fields",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "KOTHA command line"
+ },
+ "swb_w4_outputs": {
+  "value": 15,
+  "text": "15",
+  "unit": "of the prespecified outputs",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "KOTHA command line"
+ },
+ "swb_w3_lines": {
+  "value": 0,
+  "text": "0",
+  "unit": "lines of analysis code (non-blank, non-comment)",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "KOTHA in the browser"
+ },
+ "swb_w3_fields": {
+  "value": 123,
+  "text": "123",
+  "unit": "user-entered fields",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "KOTHA in the browser"
+ },
+ "swb_w3_outputs": {
+  "value": 15,
+  "text": "15",
+  "unit": "of the prespecified outputs",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "KOTHA in the browser"
+ },
+ "swb_w5_lines": {
+  "value": 0,
+  "text": "0",
+  "unit": "lines of analysis code (non-blank, non-comment)",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "browser, local run and re-import"
+ },
+ "swb_w5_fields": {
+  "value": 123,
+  "text": "123",
+  "unit": "user-entered fields",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "browser, local run and re-import"
+ },
+ "swb_w5_outputs": {
+  "value": 15,
+  "text": "15",
+  "unit": "of the prespecified outputs",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "browser, local run and re-import"
+ },
+ "swb_w1_setup": {
+  "value": 3,
+  "text": "3",
+  "unit": "initial setup steps",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "existing R packages, native functions only"
+ },
+ "swb_w2_setup": {
+  "value": 4,
+  "text": "4",
+  "unit": "initial setup steps",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "validator-written R script, all outputs"
+ },
+ "swb_w3_setup": {
+  "value": 1,
+  "text": "1",
+  "unit": "initial setup steps",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "KOTHA in the browser"
+ },
+ "swb_w4_setup": {
+  "value": 2,
+  "text": "2",
+  "unit": "initial setup steps",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "KOTHA command line"
+ },
+ "swb_w5_setup": {
+  "value": 3,
+  "text": "3",
+  "unit": "initial setup steps",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "browser, local run and re-import"
+ },
+ "swb_n_outputs": {
+  "value": 15,
+  "text": "15",
+  "unit": "prespecified outputs O1-O15",
+  "source": "docs/software_s3_repair/KOTHA_S3R_BURDEN_BENCHMARK.csv (SHA-256 bff48803797cc671)",
+  "note": "protocol output set (O1-O15); W2-W5 produce all of them"
+ },
+ "swn_total": {
+  "value": 4477,
+  "text": "4,477",
+  "unit": "comparisons",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "all prespecified comparisons, Linux, S5 staged tree"
+ },
+ "swn_fail": {
+  "value": 13,
+  "text": "13",
+  "unit": "comparisons outside tolerance",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "retained, not masked"
+ },
+ "swn_cases": {
+  "value": 11,
+  "text": "11",
+  "unit": "cases",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "two clinical examples, two synthetic cases, seven edge cases"
+ },
+ "swn_h401_n": {
+  "value": 1331,
+  "text": "1,331",
+  "unit": "comparisons",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "pkg_vs_REF-H401"
+ },
+ "swn_h401_fail": {
+  "value": 0,
+  "text": "0",
+  "unit": "comparisons outside tolerance",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "pkg_vs_REF-H401"
+ },
+ "swn_hquad_n": {
+  "value": 1331,
+  "text": "1,331",
+  "unit": "comparisons",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "pkg_vs_REF-Hquad"
+ },
+ "swn_hquad_fail": {
+  "value": 2,
+  "text": "2",
+  "unit": "comparisons outside tolerance",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "pkg_vs_REF-Hquad"
+ },
+ "swn_metafor_n": {
+  "value": 33,
+  "text": "33",
+  "unit": "comparisons",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "pkg_vs_REF-metafor"
+ },
+ "swn_metafor_fail": {
+  "value": 0,
+  "text": "0",
+  "unit": "comparisons outside tolerance",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "pkg_vs_REF-metafor"
+ },
+ "swn_bm_n": {
+  "value": 132,
+  "text": "132",
+  "unit": "comparisons",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "pkg_vs_REF-BM"
+ },
+ "swn_bm_fail": {
+  "value": 2,
+  "text": "2",
+  "unit": "comparisons outside tolerance",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "pkg_vs_REF-BM"
+ },
+ "swn_rb_n": {
+  "value": 264,
+  "text": "264",
+  "unit": "comparisons",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "engine_tau0_vs_REF-RB"
+ },
+ "swn_rb_fail": {
+  "value": 9,
+  "text": "9",
+  "unit": "comparisons outside tolerance",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "engine_tau0_vs_REF-RB"
+ },
+ "swn_web_n": {
+  "value": 1386,
+  "text": "1,386",
+  "unit": "comparisons",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "web"
+ },
+ "swn_web_fail": {
+  "value": 0,
+  "text": "0",
+  "unit": "comparisons outside tolerance",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "web"
+ },
+ "swn_web_profiles": {
+  "value": 6,
+  "text": "6",
+  "unit": "browser profiles",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "Chrome, Edge, Firefox, WebKit and two emulated mobile profiles, all on Linux"
+ },
+ "swn_hquad_fail_cases": {
+  "value": "N5_extreme",
+  "text": "N5_extreme",
+  "unit": "case",
+  "source": "docs/software_s5/evidence/numerical_s5.csv (SHA-256 27f5561648383183)",
+  "note": "cases of the adaptive-quadrature FAIL rows"
+ },
+ "sw_release_version": {
+  "value": "0.2.0rc1",
+  "text": "0.2.0rc1",
+  "unit": "version",
+  "source": "data/raw/datacite/onishi2026kotha.json (SHA-256 0d37228429a7acf5)",
+  "note": "archived release"
+ }
+}

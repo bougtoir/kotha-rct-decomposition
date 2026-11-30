@@ -1,0 +1,1376 @@
+{
+ "searches": {
+  "ibrahim2015": {
+   "query": "Ibrahim JG[au] AND \"power prior\" AND theory AND applications[ti]",
+   "count": "1",
+   "ids": [
+    "26346180"
+   ]
+  },
+  "duan2006": {
+   "query": "Duan Y[au] AND power priors[ti] AND water quality",
+   "count": "0",
+   "ids": []
+  },
+  "neuen2009": {
+   "query": "Neuenschwander B[au] AND power prior[ti] AND 2009[dp]",
+   "count": "1",
+   "ids": [
+    "19735071"
+   ]
+  },
+  "hobbs2011": {
+   "query": "Hobbs BP[au] AND commensurate[ti] AND 2011[dp]",
+   "count": "1",
+   "ids": [
+    "21361892"
+   ]
+  },
+  "egger1995": {
+   "query": "Egger M[au] AND misleading meta-analysis[ti]",
+   "count": "4",
+   "ids": [
+    "10557005",
+    "7549720",
+    "7594446"
+   ]
+  },
+  "kent2020": {
+   "query": "Kent DM[au] AND PATH statement[ti]",
+   "count": "4",
+   "ids": [
+    "38766150",
+    "32479147",
+    "31711134"
+   ]
+  },
+  "viele2014": {
+   "query": "Viele K[au] AND historical control data[ti]",
+   "count": "1",
+   "ids": [
+    "23913901"
+   ]
+  },
+  "sherry2024": {
+   "query": "Sherry AD[au] AND evidence-based prior[ti]",
+   "count": "1",
+   "ids": [
+    "39348660"
+   ]
+  },
+  "dahabreh2020": {
+   "query": "Dahabreh IJ[au] AND extending inferences[ti]",
+   "count": "6",
+   "ids": [
+    "42237885",
+    "42081803",
+    "36847107"
+   ]
+  },
+  "mccaw2019": {
+   "query": "McCaw ZR[au] AND restricted mean survival time[ti] AND 2019[dp]",
+   "count": "1",
+   "ids": [
+    "31634007"
+   ]
+  },
+  "boyd2012": {
+   "query": "Boyd AP[au] AND non-proportional hazards[ti]",
+   "count": "1",
+   "ids": [
+    "22763957"
+   ]
+  },
+  "pogue1997": {
+   "query": "Pogue J[au] AND cumulating evidence[ti]",
+   "count": "1",
+   "ids": [
+    "9408720"
+   ]
+  }
+ },
+ "summaries": {
+  "26346180": {
+   "uid": "26346180",
+   "pubdate": "2015 Dec 10",
+   "epubdate": "2015 Sep 7",
+   "source": "Stat Med",
+   "authors": [
+    {
+     "name": "Ibrahim JG",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Chen MH",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Gwon Y",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Chen F",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Chen F",
+   "title": "The power prior: theory and applications.",
+   "sorttitle": "power prior theory and applications",
+   "volume": "34",
+   "issue": "28",
+   "pages": "3724-49",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "8215016",
+   "issn": "0277-6715",
+   "essn": "1097-0258",
+   "pubtype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "26346180"
+    },
+    {
+     "idtype": "mid",
+     "idtypen": 8,
+     "value": "NIHMS720166"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC4626399"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC4626399;manuscript-id: NIHMS720166;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1002/sim.6728"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2014/12/19 00:00"
+    },
+    {
+     "pubstatus": "revised",
+     "date": "2015/06/27 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2015/08/13 00:00"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2015/09/09 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2015/09/09 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2016/08/16 06:00"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2016/12/10 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 67,
+   "fulljournalname": "Statistics in medicine",
+   "elocationid": "doi: 10.1002/sim.6728",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2015/12/10 00:00",
+   "sortfirstauthor": "Ibrahim JG",
+   "vernaculartitle": ""
+  },
+  "19735071": {
+   "uid": "19735071",
+   "pubdate": "2009 Dec 10",
+   "epubdate": "",
+   "source": "Stat Med",
+   "authors": [
+    {
+     "name": "Neuenschwander B",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Branson M",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Spiegelhalter DJ",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Spiegelhalter DJ",
+   "title": "A note on the power prior.",
+   "sorttitle": "note on the power prior",
+   "volume": "28",
+   "issue": "28",
+   "pages": "3562-6",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "8215016",
+   "issn": "0277-6715",
+   "essn": "1097-0258",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "4",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "19735071"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1002/sim.3722"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "entrez",
+     "date": "2009/09/08 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2009/09/08 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2010/01/22 06:00"
+    }
+   ],
+   "references": [
+    {
+     "refsource": "Stat Med. 2010 Mar 15;29(6):708-9; author reply 709-10. doi: 10.1002/sim.3824.",
+     "reftype": "Comment in",
+     "pmid": 20186920,
+     "note": ""
+    }
+   ],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": "",
+   "fulljournalname": "Statistics in medicine",
+   "elocationid": "doi: 10.1002/sim.3722",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2009/12/10 00:00",
+   "sortfirstauthor": "Neuenschwander B",
+   "vernaculartitle": ""
+  },
+  "21361892": {
+   "uid": "21361892",
+   "pubdate": "2011 Sep",
+   "epubdate": "2011 Mar 1",
+   "source": "Biometrics",
+   "authors": [
+    {
+     "name": "Hobbs BP",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Carlin BP",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Mandrekar SJ",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Sargent DJ",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Sargent DJ",
+   "title": "Hierarchical commensurate and power prior models for adaptive incorporation of historical information in clinical trials.",
+   "sorttitle": "hierarchical commensurate and power prior models for adaptive incorporation of historical information in clinical trials",
+   "volume": "67",
+   "issue": "3",
+   "pages": "1047-56",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "0370625",
+   "issn": "0006-341X",
+   "essn": "1541-0420",
+   "pubtype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "21361892"
+    },
+    {
+     "idtype": "mid",
+     "idtypen": 8,
+     "value": "NIHMS272506"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC3134568"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC3134568;manuscript-id: NIHMS272506;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1111/j.1541-0420.2011.01564.x"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "entrez",
+     "date": "2011/03/03 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2011/03/03 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2012/03/01 06:00"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2012/09/01 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 18,
+   "fulljournalname": "Biometrics",
+   "elocationid": "doi: 10.1111/j.1541-0420.2011.01564.x",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2011/09/01 00:00",
+   "sortfirstauthor": "Hobbs BP",
+   "vernaculartitle": ""
+  },
+  "10557005": {
+   "uid": "10557005",
+   "pubdate": "1999 Nov",
+   "epubdate": "",
+   "source": "Eur J Clin Nutr",
+   "authors": [
+    {
+     "name": "Ness A",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Egger M",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Powles J",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Powles J",
+   "title": "Fruit and vegetables and ischaemic heart disease: systematic review or misleading meta-analysis?",
+   "sorttitle": "fruit and vegetables and ischaemic heart disease systematic review or misleading meta analysis",
+   "volume": "53",
+   "issue": "11",
+   "pages": "900-4",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "8804070",
+   "issn": "0954-3007",
+   "essn": "",
+   "pubtype": [
+    "Letter"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "4",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "10557005"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1038/sj.ejcn.1600856"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "pubmed",
+     "date": "1999/11/11 00:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "1999/11/11 00:01"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "1999/11/11 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": "",
+   "fulljournalname": "European journal of clinical nutrition",
+   "elocationid": "",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "1999/11/01 00:00",
+   "sortfirstauthor": "Ness A",
+   "vernaculartitle": ""
+  },
+  "38766150": {
+   "uid": "38766150",
+   "pubdate": "2025 Feb 21",
+   "epubdate": "2025 Feb 21",
+   "source": "medRxiv",
+   "authors": [
+    {
+     "name": "Selby JV",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Maas CCHM",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Fireman BH",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Kent DM",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Kent DM",
+   "title": "Potential clinical impact of predictive modeling of heterogeneous treatment effects: scoping review of the impact of the PATH Statement.",
+   "sorttitle": "potential clinical impact of predictive modeling of heterogeneous treatment effects scoping review of the impact of the path statement",
+   "volume": "",
+   "issue": "",
+   "pages": "",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101767986",
+   "issn": "",
+   "essn": "",
+   "pubtype": [
+    "Journal Article",
+    "Preprint"
+   ],
+   "recordstatus": "PubMed",
+   "pubstatus": "3",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "38766150"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC11100853"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC11100853;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1101/2024.05.06.24306774"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "2024.05.06.24306774"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "pubmed",
+     "date": "2024/05/20 06:42"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2024/05/20 06:43"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2024/05/20 04:19"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2025/02/27 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 121,
+   "fulljournalname": "medRxiv : the preprint server for health sciences",
+   "elocationid": "pii: 2024.05.06.24306774. doi: 10.1101/2024.05.06.24306774",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2025/02/21 00:00",
+   "sortfirstauthor": "Selby JV",
+   "vernaculartitle": ""
+  },
+  "23913901": {
+   "uid": "23913901",
+   "pubdate": "2014 Jan-Feb",
+   "epubdate": "2013 Aug 5",
+   "source": "Pharm Stat",
+   "authors": [
+    {
+     "name": "Viele K",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Berry S",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Neuenschwander B",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Amzal B",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Chen F",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Enas N",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Hobbs B",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Ibrahim JG",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Kinnersley N",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Lindborg S",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Micallef S",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Roychoudhury S",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Thompson L",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Thompson L",
+   "title": "Use of historical control data for assessing treatment effects in clinical trials.",
+   "sorttitle": "use of historical control data for assessing treatment effects in clinical trials",
+   "volume": "13",
+   "issue": "1",
+   "pages": "41-54",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101201192",
+   "issn": "1539-1604",
+   "essn": "1539-1612",
+   "pubtype": [
+    "Journal Article",
+    "Review"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "23913901"
+    },
+    {
+     "idtype": "mid",
+     "idtypen": 8,
+     "value": "NIHMS557702"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC3951812"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC3951812;manuscript-id: NIHMS557702;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1002/pst.1589"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2013/05/17 00:00"
+    },
+    {
+     "pubstatus": "revised",
+     "date": "2013/07/18 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2013/07/22 00:00"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2013/08/06 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2013/08/06 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2014/10/30 06:00"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2014/03/13 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 25,
+   "fulljournalname": "Pharmaceutical statistics",
+   "elocationid": "doi: 10.1002/pst.1589",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2014/01/01 00:00",
+   "sortfirstauthor": "Viele K",
+   "vernaculartitle": ""
+  },
+  "39348660": {
+   "uid": "39348660",
+   "pubdate": "2024 Oct",
+   "epubdate": "2024 Oct 2",
+   "source": "JCO Precis Oncol",
+   "authors": [
+    {
+     "name": "Sherry AD",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Msaouel P",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Kupferman GS",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Lin TA",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Abi Jaoude J",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Kouzy R",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "McCaw ZR",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Ludmir EB",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "van Zwet E",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "van Zwet E",
+   "title": "Evidenced-Based Prior for Estimating the Treatment Effect of Phase III Randomized Trials in Oncology.",
+   "sorttitle": "evidenced based prior for estimating the treatment effect of phase iii randomized trials in oncology",
+   "volume": "8",
+   "issue": "",
+   "pages": "e2400363",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "101705370",
+   "issn": "",
+   "essn": "2473-4284",
+   "pubtype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural",
+    "Research Support, Non-U.S. Gov't"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "39348660"
+    },
+    {
+     "idtype": "mid",
+     "idtypen": 8,
+     "value": "NIHMS2022269"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC11444522"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC11444522;manuscript-id: NIHMS2022269;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1200/PO.24.00363"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "medline",
+     "date": "2024/09/30 22:19"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2024/09/30 22:18"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2024/09/30 16:23"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2025/10/02 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 39,
+   "fulljournalname": "JCO precision oncology",
+   "elocationid": "doi: 10.1200/PO.24.00363",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2024/10/01 00:00",
+   "sortfirstauthor": "Sherry AD",
+   "vernaculartitle": ""
+  },
+  "42237885": {
+   "uid": "42237885",
+   "pubdate": "2026 Jun",
+   "epubdate": "",
+   "source": "Stat Med",
+   "authors": [
+    {
+     "name": "Dahabreh IJ",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Robins JM",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Haneuse SJA",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Robertson SE",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Steingrimsson JA",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Hern\u00e1n MA",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Hern\u00e1n MA",
+   "title": "Global Sensitivity Analysis for Studies Extending Inferences From a Randomized Trial to a Target Population.",
+   "sorttitle": "global sensitivity analysis for studies extending inferences from a randomized trial to a target population",
+   "volume": "45",
+   "issue": "13-14",
+   "pages": "e70083",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "8215016",
+   "issn": "0277-6715",
+   "essn": "1097-0258",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "4",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "42237885"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1002/sim.70083"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "revised",
+     "date": "2025/01/17 00:00"
+    },
+    {
+     "pubstatus": "received",
+     "date": "2022/07/20 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2025/03/24 00:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2026/06/08 19:43"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2026/06/04 06:35"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2026/06/04 04:43"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": "",
+   "fulljournalname": "Statistics in medicine",
+   "elocationid": "doi: 10.1002/sim.70083",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2026/06/01 00:00",
+   "sortfirstauthor": "Dahabreh IJ",
+   "vernaculartitle": ""
+  },
+  "31634007": {
+   "uid": "31634007",
+   "pubdate": "2019 Oct 22",
+   "epubdate": "2019 Oct 21",
+   "source": "Circulation",
+   "authors": [
+    {
+     "name": "McCaw ZR",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Yin G",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Wei LJ",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Wei LJ",
+   "title": "Using the Restricted Mean Survival Time Difference as an Alternative to the Hazard Ratio for Analyzing Clinical Cardiovascular Studies.",
+   "sorttitle": "using the restricted mean survival time difference as an alternative to the hazard ratio for analyzing clinical cardiovascular studies",
+   "volume": "140",
+   "issue": "17",
+   "pages": "1366-1368",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "0147763",
+   "issn": "0009-7322",
+   "essn": "1524-4539",
+   "pubtype": [
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "31634007"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1161/CIRCULATIONAHA.119.040680"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "entrez",
+     "date": "2019/10/22 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2019/10/22 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2020/06/18 06:00"
+    }
+   ],
+   "references": [],
+   "attributes": [],
+   "pmcrefcount": "",
+   "fulljournalname": "Circulation",
+   "elocationid": "doi: 10.1161/CIRCULATIONAHA.119.040680",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2019/10/22 00:00",
+   "sortfirstauthor": "McCaw ZR",
+   "vernaculartitle": ""
+  },
+  "22763957": {
+   "uid": "22763957",
+   "pubdate": "2012 Dec 10",
+   "epubdate": "2012 Jul 4",
+   "source": "Stat Med",
+   "authors": [
+    {
+     "name": "Boyd AP",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Kittelson JM",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Gillen DL",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Gillen DL",
+   "title": "Estimation of treatment effect under non-proportional hazards and conditionally independent censoring.",
+   "sorttitle": "estimation of treatment effect under non proportional hazards and conditionally independent censoring",
+   "volume": "31",
+   "issue": "28",
+   "pages": "3504-15",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "8215016",
+   "issn": "0277-6715",
+   "essn": "1097-0258",
+   "pubtype": [
+    "Journal Article",
+    "Research Support, N.I.H., Extramural"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "256",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "22763957"
+    },
+    {
+     "idtype": "mid",
+     "idtypen": 8,
+     "value": "NIHMS533047"
+    },
+    {
+     "idtype": "pmc",
+     "idtypen": 8,
+     "value": "PMC3876422"
+    },
+    {
+     "idtype": "pmcid",
+     "idtypen": 5,
+     "value": "pmc-id: PMC3876422;manuscript-id: NIHMS533047;"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1002/sim.5440"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "received",
+     "date": "2010/11/03 00:00"
+    },
+    {
+     "pubstatus": "accepted",
+     "date": "2012/04/18 00:00"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "2012/07/06 06:00"
+    },
+    {
+     "pubstatus": "pubmed",
+     "date": "2012/07/06 06:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "2013/05/17 06:00"
+    },
+    {
+     "pubstatus": "pmc-release",
+     "date": "2013/12/31 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": 22,
+   "fulljournalname": "Statistics in medicine",
+   "elocationid": "doi: 10.1002/sim.5440",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "2012/12/10 00:00",
+   "sortfirstauthor": "Boyd AP",
+   "vernaculartitle": ""
+  },
+  "9408720": {
+   "uid": "9408720",
+   "pubdate": "1997 Dec",
+   "epubdate": "",
+   "source": "Control Clin Trials",
+   "authors": [
+    {
+     "name": "Pogue JM",
+     "authtype": "Author",
+     "clusterid": ""
+    },
+    {
+     "name": "Yusuf S",
+     "authtype": "Author",
+     "clusterid": ""
+    }
+   ],
+   "lastauthor": "Yusuf S",
+   "title": "Cumulating evidence from randomized trials: utilizing sequential monitoring boundaries for cumulative meta-analysis.",
+   "sorttitle": "cumulating evidence from randomized trials utilizing sequential monitoring boundaries for cumulative meta analysis",
+   "volume": "18",
+   "issue": "6",
+   "pages": "580-93; discussion 661-6",
+   "lang": [
+    "eng"
+   ],
+   "nlmuniqueid": "8006242",
+   "issn": "0197-2456",
+   "essn": "",
+   "pubtype": [
+    "Comparative Study",
+    "Journal Article"
+   ],
+   "recordstatus": "PubMed - indexed for MEDLINE",
+   "pubstatus": "4",
+   "articleids": [
+    {
+     "idtype": "pubmed",
+     "idtypen": 1,
+     "value": "9408720"
+    },
+    {
+     "idtype": "doi",
+     "idtypen": 3,
+     "value": "10.1016/s0197-2456(97)00051-2"
+    },
+    {
+     "idtype": "pii",
+     "idtypen": 4,
+     "value": "S0197-2456(97)00051-2"
+    }
+   ],
+   "history": [
+    {
+     "pubstatus": "pubmed",
+     "date": "1997/12/31 00:00"
+    },
+    {
+     "pubstatus": "medline",
+     "date": "1997/12/31 00:01"
+    },
+    {
+     "pubstatus": "entrez",
+     "date": "1997/12/31 00:00"
+    }
+   ],
+   "references": [],
+   "attributes": [
+    "Has Abstract"
+   ],
+   "pmcrefcount": "",
+   "fulljournalname": "Controlled clinical trials",
+   "elocationid": "",
+   "doctype": "citation",
+   "srccontriblist": [],
+   "booktitle": "",
+   "medium": "",
+   "edition": "",
+   "publisherlocation": "",
+   "publishername": "",
+   "srcdate": "",
+   "reportnumber": "",
+   "availablefromurl": "",
+   "locationlabel": "",
+   "doccontriblist": [],
+   "docdate": "",
+   "bookname": "",
+   "chapter": "",
+   "sortpubdate": "1997/12/01 00:00",
+   "sortfirstauthor": "Pogue JM",
+   "vernaculartitle": ""
+  }
+ }
+}

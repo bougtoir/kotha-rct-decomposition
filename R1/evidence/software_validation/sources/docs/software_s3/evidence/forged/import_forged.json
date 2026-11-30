@@ -1,0 +1,22 @@
+{
+ "F0_number_edited_not_rehashed": {
+  "report_rendered": false,
+  "text_head": "Result rejected; nothing is displayed.\n\nIntegrity errors (1)\n\nE_RESULT_HASH result_hash: result_hash does not match the result content (file altered or corrupted)"
+ },
+ "F1_number_edited_rehashed": {
+  "report_rendered": true,
+  "text_head": "Imported result: schema, version, analysis ID, input hash and result hash verified. This confirms identity of inputs, not correctness or causal validity. Computed by: python-cli, Python 3.10.12.\n\nRCT-only (Bayesian random effects, tau ~ HalfNormal(0.5)) \u2014 primary result\n\nMedian ratio 0.500 (95% credible interval 0.618\u20131.538); P(ratio < 1) = 0.999; k = 2.\n\nInformation fraction against the clinically relevant ratio 0.85: 2.281 (random-effects SE); 2.281 (common-effect SE).\n\nStatistical prior-data conflict diagnostic (separate from Stage C)\n\nz = 2.270, p = 0.023. Statistical prior-data conflict d"
+ },
+ "F2_settings_edited_rehashed": {
+  "report_rendered": true,
+  "text_head": "Imported result: schema, version, analysis ID, input hash and result hash verified against the job in this form. This confirms identity of inputs, not correctness or causal validity. Computed by: python-cli, Python 3.10.12.\n\nRCT-only (Bayesian random effects, tau ~ HalfNormal(0.5)) \u2014 primary result\n\nMedian ratio 0.973 (95% credible interval 0.618\u20131.538); P(ratio < 1) = 0.625; k = 2.\n\nInformation fraction against the clinically relevant ratio 0.85: 2.281 (random-effects SE); 2.281 (common-effect SE).\n\nStatistical prior-data conflict diagnostic (separate from Stage C)\n\nz = 2.270, p = 0.023. Stat"
+ },
+ "F3_engine_hash_edited_rehashed": {
+  "report_rendered": true,
+  "text_head": "Imported result: schema, version, analysis ID, input hash and result hash verified against the job in this form. This confirms identity of inputs, not correctness or causal validity. Computed by: python-cli, Python 3.10.12.\n\nRCT-only (Bayesian random effects, tau ~ HalfNormal(0.5)) \u2014 primary result\n\nMedian ratio 0.973 (95% credible interval 0.618\u20131.538); P(ratio < 1) = 0.625; k = 2.\n\nInformation fraction against the clinically relevant ratio 0.85: 2.281 (random-effects SE); 2.281 (common-effect SE).\n\nStatistical prior-data conflict diagnostic (separate from Stage C)\n\nz = 2.270, p = 0.023. Stat"
+ },
+ "F4_stagec_upgraded_rehashed": {
+  "report_rendered": false,
+  "text_head": "Result rejected; nothing is displayed.\n\nIntegrity errors (1)\n\nE_INPUT_HASH input_hash: result was computed from different inputs than the job in this session"
+ }
+}

@@ -1,0 +1,108 @@
+section,case,comparison,quantity,reference,value,abs_diff,tolerance,verdict,note
+identity,,frozen_engine_sha256,,7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef,7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef,,byte-identical,PASS,S3 baseline vs S3-R head
+identity,,numerical_ledger_R1_sha256,,291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0,291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0,,byte-identical,PASS,S3 baseline vs S3-R head
+identity,,ledger_entries,,869,869,,exact,PASS,top-level scientific entries
+S3_original_summary,ALL,engine_tau0_vs_REF-RB,n=9,,,max=2.399e-04,,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_summary,ALL,engine_tau0_vs_REF-RB,n=255,,,max=8.921e-05,,PASS,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_summary,ALL,pkg_vs_REF-BM,n=2,,,max=4.909e-03,,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_summary,ALL,pkg_vs_REF-BM,n=130,,,max=9.421e-04,,PASS,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_summary,ALL,pkg_vs_REF-H401,n=363,,,max=1.137e-13,,PASS,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_summary,ALL,pkg_vs_REF-Hquad,n=363,,,max=2.622e-04,,PASS,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_summary,ALL,pkg_vs_REF-metafor,n=33,,,max=4.547e-13,,PASS,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_fail_row,N2_rr_kE1,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.5).w_informative,0.72420659479475,0.7244067993839437,2.002e-04,0.0001,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_fail_row,N2_rr_kE1,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.396308654655497,0.3965485484133144,2.399e-04,0.0001,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_fail_row,N4_kR1_conflict,pkg_vs_REF-BM,rct_only.ratio_hi,2.98959782414233,2.984688577139679,4.909e-03,0.001,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_fail_row,N4_kR1_conflict,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.5).w_informative,0.587375647636413,0.5872406129133179,1.350e-04,0.0001,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_fail_row,N4_kR1_conflict,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.26247049437201,0.26236266031507394,1.078e-04,0.0001,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_fail_row,N5_extreme,pkg_vs_REF-BM,rct_only.ratio_hi,2.41024729525965,2.4066729592018676,3.574e-03,0.001,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_fail_row,N6_mixed_levels,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.569370163870231,0.5695027000719629,1.325e-04,0.0001,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_fail_row,N7_null_no_tip,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.587084531351218,0.5872259840481757,1.415e-04,0.0001,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_fail_row,magnesium,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.5).w_informative,0.487035060171872,0.4869315553336109,1.035e-04,0.0001,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_fail_row,synthetic_credible,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.7316187488722,0.7315129484223898,1.058e-04,0.0001,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_fail_row,synthetic_not_credible,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.2).w_informative,0.430205858306796,0.43006346065562157,1.424e-04,0.0001,FAIL,"original S3 (commit 3b2df21); preserved unchanged, tolerances not widened"
+S3_original_web_summary,ALL,web[chrome]_vs_CPython,n=4,,,max=2.376e-14,,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[chrome]_vs_CPython,n=7,,,max=3.109e-15,,PASS,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[chrome]_vs_R1csv,n=220,,,max=1.998e-15,,PASS,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[edge]_vs_CPython,n=4,,,max=2.376e-14,,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[edge]_vs_CPython,n=7,,,max=3.109e-15,,PASS,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[edge]_vs_R1csv,n=220,,,max=1.998e-15,,PASS,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[firefox]_vs_CPython,n=4,,,max=2.376e-14,,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[firefox]_vs_CPython,n=7,,,max=3.109e-15,,PASS,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[firefox]_vs_R1csv,n=220,,,max=1.998e-15,,PASS,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[mobile_chromium_pixel7]_vs_CPython,n=3,,,max=2.376e-14,,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[mobile_chromium_pixel7]_vs_CPython,n=7,,,max=3.109e-15,,PASS,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[mobile_chromium_pixel7]_vs_R1csv,n=220,,,max=1.998e-15,,PASS,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[mobile_webkit_iphone13]_vs_CPython,n=4,,,max=2.376e-14,,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[mobile_webkit_iphone13]_vs_CPython,n=7,,,max=3.109e-15,,PASS,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[mobile_webkit_iphone13]_vs_R1csv,n=220,,,max=1.998e-15,,PASS,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[webkit]_vs_CPython,n=4,,,max=2.376e-14,,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[webkit]_vs_CPython,n=7,,,max=3.109e-15,,PASS,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_summary,ALL,web[webkit]_vs_R1csv,n=220,,,max=1.998e-15,,PASS,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N2_rr_kE1,web[chrome]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N2_rr_kE1,web[edge]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N2_rr_kE1,web[firefox]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N2_rr_kE1,web[mobile_chromium_pixel7]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N2_rr_kE1,web[mobile_webkit_iphone13]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N2_rr_kE1,web[webkit]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N3_wide,web[chrome]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N3_wide,web[edge]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N3_wide,web[firefox]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N3_wide,web[mobile_chromium_pixel7]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N3_wide,web[mobile_webkit_iphone13]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N3_wide,web[webkit]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N5_extreme,web[chrome]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,2.376e-14,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N5_extreme,web[edge]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,2.376e-14,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N5_extreme,web[firefox]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,2.376e-14,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N5_extreme,web[mobile_chromium_pixel7]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,2.376e-14,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N5_extreme,web[mobile_webkit_iphone13]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,2.376e-14,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N5_extreme,web[webkit]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,2.376e-14,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N7_null_no_tip,web[chrome]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N7_null_no_tip,web[edge]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N7_null_no_tip,web[firefox]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N7_null_no_tip,web[mobile_webkit_iphone13]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3_original_web_fail_row,N7_null_no_tip,web[webkit]_vs_CPython,max_abs_all_numeric_results; input_hash_equal=False,,,0.000e+00,1e-10,FAIL,original S3 web rows; vs_CPython FAILs were input_hash mismatches from stage_c:null (D3)
+S3R_rerun_summary,ALL,engine_tau0_vs_REF-RB,n=9,,,max=2.399e-04,,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_summary,ALL,engine_tau0_vs_REF-RB,n=255,,,max=8.921e-05,,PASS,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_summary,ALL,pkg_vs_REF-BM,n=2,,,max=4.909e-03,,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_summary,ALL,pkg_vs_REF-BM,n=130,,,max=9.421e-04,,PASS,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_summary,ALL,pkg_vs_REF-H401,n=1331,,,max=1.661e-13,,PASS,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_summary,ALL,pkg_vs_REF-Hquad,n=2,,,max=1.880e-03,,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_summary,ALL,pkg_vs_REF-Hquad,n=1329,,,max=8.635e-04,,PASS,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_summary,ALL,pkg_vs_REF-metafor,n=33,,,max=4.547e-13,,PASS,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,N2_rr_kE1,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.5).w_informative,0.72420659479475,0.7244067993839437,2.002e-04,0.0001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,N2_rr_kE1,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.396308654655497,0.3965485484133144,2.399e-04,0.0001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,N4_kR1_conflict,pkg_vs_REF-BM,rct_only.ratio_hi,2.98959782414233,2.984688577139679,4.909e-03,0.001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,N4_kR1_conflict,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.5).w_informative,0.587375647636413,0.5872406129133179,1.350e-04,0.0001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,N4_kR1_conflict,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.26247049437201,0.26236266031507394,1.078e-04,0.0001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,N5_extreme,pkg_vs_REF-Hquad,rct_only.ratio_hi,2.4085530005765685,2.4066729592018676,1.880e-03,0.001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,N5_extreme,pkg_vs_REF-Hquad,Fixed-alpha power prior (alpha=0.1).ratio_hi,2.0447549047372107,2.043664225274302,1.091e-03,0.001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,N5_extreme,pkg_vs_REF-BM,rct_only.ratio_hi,2.41024729525965,2.4066729592018676,3.574e-03,0.001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,N6_mixed_levels,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.569370163870231,0.5695027000719629,1.325e-04,0.0001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,N7_null_no_tip,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.587084531351218,0.5872259840481757,1.415e-04,0.0001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,magnesium,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.5).w_informative,0.487035060171872,0.4869315553336109,1.035e-04,0.0001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,synthetic_credible,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.7316187488722,0.7315129484223898,1.058e-04,0.0001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_rerun_fail_row,synthetic_not_credible,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.2).w_informative,0.430205858306796,0.43006346065562157,1.424e-04,0.0001,FAIL,S3-R clean clone; hand refs now run for all 11 cases (S3 ran a subset)
+S3R_web_summary,ALL,web[chrome]_vs_CPython,n=11,,,max=2.376e-14,,PASS,"S3-R final web build, six Linux browser engines"
+S3R_web_summary,ALL,web[chrome]_vs_R1csv,n=220,,,max=1.998e-15,,PASS,"S3-R final web build, six Linux browser engines"
+S3R_web_summary,ALL,web[edge]_vs_CPython,n=11,,,max=2.376e-14,,PASS,"S3-R final web build, six Linux browser engines"
+S3R_web_summary,ALL,web[edge]_vs_R1csv,n=220,,,max=1.998e-15,,PASS,"S3-R final web build, six Linux browser engines"
+S3R_web_summary,ALL,web[firefox]_vs_CPython,n=11,,,max=2.376e-14,,PASS,"S3-R final web build, six Linux browser engines"
+S3R_web_summary,ALL,web[firefox]_vs_R1csv,n=220,,,max=1.998e-15,,PASS,"S3-R final web build, six Linux browser engines"
+S3R_web_summary,ALL,web[mobile_chromium_pixel7]_vs_CPython,n=11,,,max=2.376e-14,,PASS,"S3-R final web build, six Linux browser engines"
+S3R_web_summary,ALL,web[mobile_chromium_pixel7]_vs_R1csv,n=220,,,max=1.998e-15,,PASS,"S3-R final web build, six Linux browser engines"
+S3R_web_summary,ALL,web[mobile_webkit_iphone13]_vs_CPython,n=11,,,max=2.376e-14,,PASS,"S3-R final web build, six Linux browser engines"
+S3R_web_summary,ALL,web[mobile_webkit_iphone13]_vs_R1csv,n=220,,,max=1.998e-15,,PASS,"S3-R final web build, six Linux browser engines"
+S3R_web_summary,ALL,web[webkit]_vs_CPython,n=11,,,max=2.376e-14,,PASS,"S3-R final web build, six Linux browser engines"
+S3R_web_summary,ALL,web[webkit]_vs_R1csv,n=220,,,max=1.998e-15,,PASS,"S3-R final web build, six Linux browser engines"
+tau_truncation_diagnostic,N4_kR1_conflict,"quad(0,2) vs trap401(0,2)",rct_only.ratio_lo,0.3350433173689656,0.3350433300342277,1.267e-08,,INFO,"grid error with the same [0,2] truncation"
+tau_truncation_diagnostic,N4_kR1_conflict,"quad(0,inf) vs trap401(0,2)",rct_only.ratio_lo,0.33494643162952126,0.3350433300342277,9.690e-05,,INFO,truncation of HalfNormal(0.5) at 4*scale = 2 (engine design); dated protocol deviation 2026-11-22
+tau_truncation_diagnostic,N4_kR1_conflict,"quad(0,2) vs trap401(0,2)",rct_only.ratio_median,1.0,1.0,0.000e+00,,INFO,"grid error with the same [0,2] truncation"
+tau_truncation_diagnostic,N4_kR1_conflict,"quad(0,inf) vs trap401(0,2)",rct_only.ratio_median,1.0,1.0,0.000e+00,,INFO,truncation of HalfNormal(0.5) at 4*scale = 2 (engine design); dated protocol deviation 2026-11-22
+tau_truncation_diagnostic,N4_kR1_conflict,"quad(0,2) vs trap401(0,2)",rct_only.ratio_hi,2.9846886899664558,2.984688577139694,1.128e-07,,INFO,"grid error with the same [0,2] truncation"
+tau_truncation_diagnostic,N4_kR1_conflict,"quad(0,inf) vs trap401(0,2)",rct_only.ratio_hi,2.9855520333056775,2.984688577139694,8.635e-04,,INFO,truncation of HalfNormal(0.5) at 4*scale = 2 (engine design); dated protocol deviation 2026-11-22
+tau_truncation_diagnostic,N5_extreme,"quad(0,2) vs trap401(0,2)",rct_only.ratio_lo,0.26359332899458815,0.26359334978519317,2.079e-08,,INFO,"grid error with the same [0,2] truncation"
+tau_truncation_diagnostic,N5_extreme,"quad(0,inf) vs trap401(0,2)",rct_only.ratio_lo,0.2634162563389986,0.26359334978519317,1.771e-04,,INFO,truncation of HalfNormal(0.5) at 4*scale = 2 (engine design); dated protocol deviation 2026-11-22
+tau_truncation_diagnostic,N5_extreme,"quad(0,2) vs trap401(0,2)",rct_only.ratio_median,0.8546808647930404,0.854680864910347,1.173e-10,,INFO,"grid error with the same [0,2] truncation"
+tau_truncation_diagnostic,N5_extreme,"quad(0,inf) vs trap401(0,2)",rct_only.ratio_median,0.8546810351853653,0.854680864910347,1.703e-07,,INFO,truncation of HalfNormal(0.5) at 4*scale = 2 (engine design); dated protocol deviation 2026-11-22
+tau_truncation_diagnostic,N5_extreme,"quad(0,2) vs trap401(0,2)",rct_only.ratio_hi,2.4066731757172635,2.406672959201893,2.165e-07,,INFO,"grid error with the same [0,2] truncation"
+tau_truncation_diagnostic,N5_extreme,"quad(0,inf) vs trap401(0,2)",rct_only.ratio_hi,2.4085530005765685,2.406672959201893,1.880e-03,,INFO,truncation of HalfNormal(0.5) at 4*scale = 2 (engine design); dated protocol deviation 2026-11-22

@@ -1,0 +1,30 @@
+== chrome web result -> Windows CLI verify
+(a) integrity (schema, version, IDs, SHA-256): PASS
+(b) recomputation with this build's engine: MATCH (193 numbers, max |diff| 2.2e-15 <= 1e-10; all other fields identical)
+(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b, c)
+exit=0
+Traceback (most recent call last):
+  File "<local-win> 検証 S3R\tools\leafcmp.py", line 34, in <module>
+    if __name__ == "__main__": main(*sys.argv[1:5])
+                               ^^^^^^^^^^^^^^^^^^^^
+TypeError: main() missing 2 required positional arguments: 'out' and 'label'
+== edge web result -> Windows CLI verify
+(a) integrity (schema, version, IDs, SHA-256): PASS
+(b) recomputation with this build's engine: MATCH (193 numbers, max |diff| 2.2e-15 <= 1e-10; all other fields identical)
+(c) original job: MATCH (inputs equal the separately supplied job; trust in that job is yours to establish)
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+VERIFIED (a, b, c)
+exit=0
+Traceback (most recent call last):
+  File "<local-win> 検証 S3R\tools\leafcmp.py", line 34, in <module>
+    if __name__ == "__main__": main(*sys.argv[1:5])
+                               ^^^^^^^^^^^^^^^^^^^^
+TypeError: main() missing 2 required positional arguments: 'out' and 'label'
+    META_DIFF_EXPECTED software.runtime.pyodide None | '0.26.4'
+    META_DIFF_EXPECTED software.runtime.python '3.12.10' | '3.12.1'
+    META_DIFF_EXPECTED software.runtime.scipy '1.18.1' | '1.12.0'
+    META_DIFF_EXPECTED software.runtime.pyodide None | '0.26.4'
+    META_DIFF_EXPECTED software.runtime.python '3.12.10' | '3.12.1'
+    META_DIFF_EXPECTED software.runtime.scipy '1.18.1' | '1.12.0'

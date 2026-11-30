@@ -1,0 +1,25 @@
+# engine and ledger SHA-256 at each S3-R checkpoint (2026-11-22T09:16:09Z)
+## S3-R baseline
+291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0  results/numerical_ledger_R1.json
+## working tree (HEAD 796363fa7633fec25c6def334c72787125df8390)
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  code/kotha_borrow.py
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha_pkg/src/kotha/_engine/kotha_borrow.py
+291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0  results/numerical_ledger_R1.json
+## fresh clone clean2 (2fe1c1a9ecc9fed47fbc9c759d9a9645c826cb73)
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  clean2/rct-decomposition/R1/kotha_pkg/src/kotha/_engine/kotha_borrow.py
+291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0  clean2/rct-decomposition/R1/results/numerical_ledger_R1.json
+## fresh clone rerun3/clean3 (6b5cd3c590af62369b10f7e04b4e833373c955a6)
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  rerun3/clean3/rct-decomposition/R1/kotha_pkg/src/kotha/_engine/kotha_borrow.py
+291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0  rerun3/clean3/rct-decomposition/R1/results/numerical_ledger_R1.json
+## fresh clone rerun4/clean4 (ec49bcfde05c171169a79c7482feab02ac2c03d6)
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  rerun4/clean4/rct-decomposition/R1/kotha_pkg/src/kotha/_engine/kotha_borrow.py
+291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0  rerun4/clean4/rct-decomposition/R1/results/numerical_ledger_R1.json
+## built artefacts (clean)
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  ../clean/rct-decomposition/R1/code/kotha_borrow.py
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  ../clean/rct-decomposition/R1/kotha_pkg/src/kotha/_engine/kotha_borrow.py
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  whl/kotha/_engine/kotha_borrow.py
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  kotha-0.1.0/src/kotha/_engine/kotha_borrow.py
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  w/kotha-0.1.0-py3-none-any.whl/kotha/_engine/kotha_borrow.py
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  w/kotha-src.zip/kotha/_engine/kotha_borrow.py
+## diff of engine/ledger vs S3 baseline commit 2f0dcabf
+(empty = unchanged)

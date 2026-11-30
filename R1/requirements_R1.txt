@@ -1,0 +1,12 @@
+# Versions used for the R1 analysis and the Gate 3K public-mirror reproduction (Python 3.10).
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+matplotlib==3.10.9
+tabulate==0.10.0
+pytest==9.2.0
+python-docx==1.2.0
+python-pptx==1.0.2
+pypandoc_binary==1.17
+lxml==6.1.3
+pillow==12.3.0

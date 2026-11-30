@@ -1,0 +1,430 @@
+{
+ "schema": "kotha-result",
+ "schema_version": "1.0",
+ "analysis_id": "s3-n5-extreme",
+ "input_hash": "sha256:13d88ed6dc256a53babecbba847c89789addab1d54e4a600769f5d09afd1a0f7",
+ "job": {
+  "schema": "kotha-job",
+  "schema_version": "1.0",
+  "analysis_id": "s3-n5-extreme",
+  "title": "S3 N5: extreme ratios, mixed precision",
+  "target_estimand": {
+   "population": "synthetic",
+   "treatment_contrast": "synthetic treatment vs control",
+   "outcome": "synthetic outcome",
+   "follow_up": "synthetic",
+   "effect_measure": "HR",
+   "estimand_type": "ITT"
+  },
+  "clinically_relevant_ratio": 0.85,
+  "estimates": [
+   {
+    "label": "RCT a",
+    "role": "rct",
+    "effect_measure": "HR",
+    "estimate": 0.05,
+    "ci_lower": null,
+    "ci_upper": null,
+    "ci_level": null,
+    "se_log": 1.2,
+    "population": "synthetic",
+    "treatment_contrast": "synthetic treatment vs control",
+    "outcome": "synthetic outcome",
+    "follow_up": "synthetic",
+    "estimand_type": "ITT",
+    "source_doi": "not applicable (synthetic)",
+    "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+    "verification_level": "synthetic"
+   },
+   {
+    "label": "RCT b",
+    "role": "rct",
+    "effect_measure": "HR",
+    "estimate": 20,
+    "ci_lower": null,
+    "ci_upper": null,
+    "ci_level": null,
+    "se_log": 1.5,
+    "population": "synthetic",
+    "treatment_contrast": "synthetic treatment vs control",
+    "outcome": "synthetic outcome",
+    "follow_up": "synthetic",
+    "estimand_type": "ITT",
+    "source_doi": "not applicable (synthetic)",
+    "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+    "verification_level": "synthetic"
+   },
+   {
+    "label": "RCT c",
+    "role": "rct",
+    "effect_measure": "HR",
+    "estimate": 0.9,
+    "ci_lower": null,
+    "ci_upper": null,
+    "ci_level": null,
+    "se_log": 0.1,
+    "population": "synthetic",
+    "treatment_contrast": "synthetic treatment vs control",
+    "outcome": "synthetic outcome",
+    "follow_up": "synthetic",
+    "estimand_type": "ITT",
+    "source_doi": "not applicable (synthetic)",
+    "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+    "verification_level": "synthetic"
+   },
+   {
+    "label": "Ext a",
+    "role": "external",
+    "effect_measure": "HR",
+    "estimate": 0.3,
+    "ci_lower": null,
+    "ci_upper": null,
+    "ci_level": null,
+    "se_log": 0.2,
+    "population": "synthetic",
+    "treatment_contrast": "synthetic treatment vs control",
+    "outcome": "synthetic outcome",
+    "follow_up": "synthetic",
+    "estimand_type": "ITT",
+    "source_doi": "not applicable (synthetic)",
+    "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+    "verification_level": "synthetic"
+   },
+   {
+    "label": "Ext b",
+    "role": "external",
+    "effect_measure": "HR",
+    "estimate": 15,
+    "ci_lower": null,
+    "ci_upper": null,
+    "ci_level": null,
+    "se_log": 2,
+    "population": "synthetic",
+    "treatment_contrast": "synthetic treatment vs control",
+    "outcome": "synthetic outcome",
+    "follow_up": "synthetic",
+    "estimand_type": "ITT",
+    "source_doi": "not applicable (synthetic)",
+    "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+    "verification_level": "synthetic"
+   }
+  ],
+  "stage_c": null,
+  "client": {
+   "app": "kotha-web",
+   "version": "0.1.0",
+   "source_commit": "2979b06268dfd0feef99032c6ece7228e61c7edf"
+  },
+  "input_hash": "sha256:13d88ed6dc256a53babecbba847c89789addab1d54e4a600769f5d09afd1a0f7"
+ },
+ "created_at": "2026-11-22T09:23:36+00:00",
+ "validation": {
+  "errors": [],
+  "warnings": [
+   {
+    "code": "W_STAGEC_MISSING",
+    "path": "stage_c",
+    "message": "no design-credibility judgement recorded: all borrowing analyses are exploratory"
+   }
+  ],
+  "flags": [
+   {
+    "code": "F_SYNTHETIC",
+    "path": "estimates[0]",
+    "message": "synthetic illustrative value, not real data"
+   },
+   {
+    "code": "F_SYNTHETIC",
+    "path": "estimates[1]",
+    "message": "synthetic illustrative value, not real data"
+   },
+   {
+    "code": "F_SYNTHETIC",
+    "path": "estimates[2]",
+    "message": "synthetic illustrative value, not real data"
+   },
+   {
+    "code": "F_SYNTHETIC",
+    "path": "estimates[3]",
+    "message": "synthetic illustrative value, not real data"
+   },
+   {
+    "code": "F_SYNTHETIC",
+    "path": "estimates[4]",
+    "message": "synthetic illustrative value, not real data"
+   }
+  ]
+ },
+ "provenance_complete": true,
+ "settings": {
+  "tau_prior": {
+   "family": "halfnormal",
+   "scale": 0.5
+  },
+  "robust_map_w_vague": [
+   0.2,
+   0.5,
+   0.8
+  ],
+  "fixed_alpha_grid": [
+   0.1,
+   0.2,
+   0.3,
+   0.5,
+   0.7,
+   1
+  ],
+  "tipping_thresholds": [
+   0.975,
+   0.95
+  ],
+  "tipping_alpha_step": 0.01,
+  "credible_level": 0.95
+ },
+ "results": {
+  "primary": "rct_only",
+  "rct_only": {
+   "method": "RCT-only (Bayesian RE)",
+   "family": "reference",
+   "parameter": null,
+   "ratio_median": 0.8546808649103597,
+   "ratio_lo": 0.26359334978519394,
+   "ratio_hi": 2.4066729592018676,
+   "post_mean_log": -0.1865556078219611,
+   "post_sd_log": 0.5172317946864606,
+   "P_lt_1": 0.6898861112765258,
+   "P_lt_0.90": 0.5660251434644702,
+   "P_lt_0.85": 0.49311413092400486,
+   "P_lt_0.80": 0.4214129527520028,
+   "borrowing_strength": 0,
+   "k": 3,
+   "dl_tau2": 3.5743776538250365,
+   "required_information": 297.1664448420666,
+   "clinically_relevant_ratio": 0.85,
+   "fisher_information_dl": 0.6501071657934965,
+   "fisher_information_fe": 101.13888888888887,
+   "info_fraction_dl": 0.0021876869918439324,
+   "info_fraction_fe": 0.34034424358591564,
+   "info_fraction": 0.0021876869918439324
+  },
+  "external_summary": {
+   "m_E": -0.9523638107817026,
+   "V_E": 0.3469093763462887,
+   "T2_E": 0.301553774265686,
+   "k_E": 2
+  },
+  "conflict_diagnostics": {
+   "z": 0.8001551449634142,
+   "p": 0.4236209143745052,
+   "note": "Statistical prior-data conflict diagnostic only; it is not a design or causal assessment."
+  },
+  "borrowing": {
+   "status": "exploratory",
+   "label": "EXPLORATORY — not supported by recorded design judgement",
+   "stage_c_judgement": null,
+   "methods": [
+    {
+     "method": "Fixed-alpha power prior (alpha=0.1)",
+     "family": "fixed-alpha sensitivity",
+     "parameter": {
+      "alpha": 0.1
+     },
+     "ratio_median": 0.8297572077452388,
+     "ratio_lo": 0.2599605419624131,
+     "ratio_hi": 2.043664225274302,
+     "post_mean_log": -0.2354040740879254,
+     "post_sd_log": 0.48734668023389194,
+     "P_lt_1": 0.7280969153361372,
+     "P_lt_0.90": 0.6045446683684433,
+     "P_lt_0.85": 0.5303668175623002,
+     "P_lt_0.80": 0.45643784078251204,
+     "borrowing_strength": 0.1
+    },
+    {
+     "method": "Fixed-alpha power prior (alpha=0.2)",
+     "family": "fixed-alpha sensitivity",
+     "parameter": {
+      "alpha": 0.2
+     },
+     "ratio_median": 0.8079482391761985,
+     "ratio_lo": 0.2582798691783211,
+     "ratio_hi": 1.8195120105450175,
+     "post_mean_log": -0.27370348693395746,
+     "post_sd_log": 0.46708115957738094,
+     "P_lt_1": 0.7601952766291106,
+     "P_lt_0.90": 0.6382841788717228,
+     "P_lt_0.85": 0.563642615597437,
+     "P_lt_0.80": 0.48825728116088163,
+     "borrowing_strength": 0.2
+    },
+    {
+     "method": "Fixed-alpha power prior (alpha=0.3)",
+     "family": "fixed-alpha sensitivity",
+     "parameter": {
+      "alpha": 0.3
+     },
+     "ratio_median": 0.7878282847370214,
+     "ratio_lo": 0.25705676207894484,
+     "ratio_hi": 1.66602736207978,
+     "post_mean_log": -0.30606751074477145,
+     "post_sd_log": 0.4527264232188531,
+     "P_lt_1": 0.7878186181317142,
+     "P_lt_0.90": 0.668619306052569,
+     "P_lt_0.85": 0.5941966606367581,
+     "P_lt_0.80": 0.5180279272210916,
+     "borrowing_strength": 0.3
+    },
+    {
+     "method": "Fixed-alpha power prior (alpha=0.5)",
+     "family": "fixed-alpha sensitivity",
+     "parameter": {
+      "alpha": 0.5
+     },
+     "ratio_median": 0.7506170302058599,
+     "ratio_lo": 0.25550754100240514,
+     "ratio_hi": 1.4657525217777516,
+     "post_mean_log": -0.35998498509164745,
+     "post_sd_log": 0.43320960787688334,
+     "P_lt_1": 0.8330373216943805,
+     "P_lt_0.90": 0.7213828927700702,
+     "P_lt_0.85": 0.6489000671654626,
+     "P_lt_0.80": 0.5727207394941167,
+     "borrowing_strength": 0.5
+    },
+    {
+     "method": "Fixed-alpha power prior (alpha=0.7)",
+     "family": "fixed-alpha sensitivity",
+     "parameter": {
+      "alpha": 0.7
+     },
+     "ratio_median": 0.7162065919783082,
+     "ratio_lo": 0.25474135965995204,
+     "ratio_hi": 1.3383441645749814,
+     "post_mean_log": -0.4049402351977497,
+     "post_sd_log": 0.4197950566151945,
+     "P_lt_1": 0.8682540107142254,
+     "P_lt_0.90": 0.7657990643103115,
+     "P_lt_0.85": 0.6966573409246424,
+     "P_lt_0.80": 0.622034492029382,
+     "borrowing_strength": 0.7
+    },
+    {
+     "method": "Fixed-alpha power prior (alpha=1.0)",
+     "family": "fixed-alpha sensitivity",
+     "parameter": {
+      "alpha": 1
+     },
+     "ratio_median": 0.6695595813397976,
+     "ratio_lo": 0.25450270448145185,
+     "ratio_hi": 1.2131815537611044,
+     "post_mean_log": -0.4620136340663096,
+     "post_sd_log": 0.4044396468433566,
+     "P_lt_1": 0.9076531014630382,
+     "P_lt_0.90": 0.8201535042115258,
+     "P_lt_0.85": 0.7575877508288137,
+     "P_lt_0.80": 0.6873191586162442,
+     "borrowing_strength": 1
+    },
+    {
+     "method": "Normalised power prior (alpha~U(0,1))",
+     "family": "adaptive comparator",
+     "parameter": null,
+     "ratio_median": 0.7445740761105651,
+     "ratio_lo": 0.25575381094594696,
+     "ratio_hi": 1.5137448950500085,
+     "post_mean_log": -0.363136855217792,
+     "post_sd_log": 0.4414403569435914,
+     "P_lt_1": 0.8332645867971326,
+     "P_lt_0.90": 0.7251426008210005,
+     "P_lt_0.85": 0.6545923102639631,
+     "P_lt_0.80": 0.5800581500538228,
+     "borrowing_strength": 0.5479448982702174
+    },
+    {
+     "method": "Robust MAP (w_vague=0.2)",
+     "family": "robust-weight sensitivity",
+     "parameter": {
+      "w_vague": 0.2
+     },
+     "ratio_median": 0.7558212923381112,
+     "ratio_lo": 0.25582923578291605,
+     "ratio_hi": 1.5263836615066282,
+     "post_mean_log": -0.3501957301409291,
+     "post_sd_log": 0.4413959522178361,
+     "P_lt_1": 0.8245728847733439,
+     "P_lt_0.90": 0.7126654795492373,
+     "P_lt_0.85": 0.6404109702224695,
+     "P_lt_0.80": 0.5647103066949658,
+     "borrowing_strength": 0.8689337150490475
+    },
+    {
+     "method": "Robust MAP (w_vague=0.5)",
+     "family": "robust MAP",
+     "parameter": {
+      "w_vague": 0.5
+     },
+     "ratio_median": 0.7774445899048853,
+     "ratio_lo": 0.2568624628397757,
+     "ratio_hi": 1.694631596098592,
+     "post_mean_log": -0.3161890946895224,
+     "post_sd_log": 0.4590675898186552,
+     "P_lt_1": 0.7960274177622745,
+     "P_lt_0.90": 0.680800729850173,
+     "P_lt_0.85": 0.6080382398353873,
+     "P_lt_0.80": 0.5329089894075488,
+     "borrowing_strength": 0.6236968341039987
+    },
+    {
+     "method": "Robust MAP (w_vague=0.8)",
+     "family": "robust-weight sensitivity",
+     "parameter": {
+      "w_vague": 0.8
+     },
+     "ratio_median": 0.8068445189644885,
+     "ratio_lo": 0.25849139854892816,
+     "ratio_hi": 1.91111069161429,
+     "post_mean_log": -0.27032705679352403,
+     "post_sd_log": 0.478058840515587,
+     "P_lt_1": 0.7575304223246848,
+     "P_lt_0.90": 0.6378272824965481,
+     "P_lt_0.85": 0.5643797194289569,
+     "P_lt_0.80": 0.49002108829006763,
+     "borrowing_strength": 0.2929654054253296
+    }
+   ],
+   "tipping_alpha": {
+    "0.975": null,
+    "0.95": null
+   }
+  }
+ },
+ "limitations": [
+  "Research use only. Not validated for individual treatment decisions.",
+  "Aggregate data cannot distinguish bias in external evidence from genuine effect modification.",
+  "No automatic causal transportability: compatibility statistics are not evidence of exchangeability.",
+  "In the R1 simulations, the KOTHA workflow showed no net decision advantage over robust MAP combined with the same observable screen.",
+  "The prespecified Stage C beneficial-borrowing threshold failed in R1 (0.4895 < 0.5).",
+  "The Stage C design-credibility judgement is recorded as entered by the named assessor; the software does not verify it."
+ ],
+ "software": {
+  "kotha_version": "0.1.0",
+  "schema_version": "1.0",
+  "engine_file": "kotha/_engine/kotha_borrow.py",
+  "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+  "engine_matches_frozen_r1": true,
+  "build": {
+   "source_commit": "2979b06268dfd0feef99032c6ece7228e61c7edf",
+   "source_dirty": false,
+   "built_at": "unset"
+  },
+  "runtime": {
+   "access_path": "web-pyodide",
+   "python": "3.12.1",
+   "numpy": "1.26.4",
+   "scipy": "1.12.0",
+   "platform": "emscripten",
+   "pyodide": "0.26.4"
+  }
+ },
+ "result_hash": "sha256:fc20c56e3042b48eeba99ea1fd42e2f3e640c6b287d12f6d9ce567856c39a66f"
+}

@@ -1,0 +1,61 @@
+key,doi,resolved,first_author,year,journal,volume,issue,pages,title,n_authors
+ibrahim2000,10.1214/ss/1009212673,True,Chen,2000,Statistical Science,15,1,46-60,Power prior distributions for regression models,2
+ibrahim2015,10.1002/sim.6728,True,Ibrahim,2015,Statistics in Medicine,34,28,3724-3749,The power prior: theory and applications,4
+duan2006,10.1002/env.752,True,Duan,2005,Environmetrics,17,1,95-106,Evaluating water quality using power priors to incorporate historical information,3
+neuenschwander2009,10.1002/sim.3722,True,Neuenschwander,2009,Statistics in Medicine,28,28,3562-3566,A note on the power prior,3
+schmidli2014,10.1111/biom.12242,True,Schmidli,2014,Biometrics,70,4,1023-1032,Robust meta‐analytic‐predictive priors in clinical trials with historical control information,6
+neuenschwander2010,10.1177/1740774509356002,True,Neuenschwander,2010,Clinical Trials,7,1,5-18,Summarizing historical information on controls in clinical trials,4
+rover2021,10.1002/jrsm.1475,True,Röver,2021,Research Synthesis Methods,12,4,448-474,On weakly informative prior distributions for the heterogeneity parameter in Bayesian random‐effects meta‐analysis,8
+hobbs2011,10.1111/j.1541-0420.2011.01564.x,True,Hobbs,2011,Biometrics,67,3,1047-1056,Hierarchical Commensurate and Power Prior Models for Adaptive Incorporation of Historical Information in Clinical Trials,4
+viele2014,10.1002/pst.1589,True,Viele,2013,Pharmaceutical Statistics,13,1,41-54,Use of historical control data for assessing treatment effects in clinical trials,13
+evans2006,10.1214/06-BA129,True,Evans,2006,Bayesian Analysis,1,4,893-914,Checking for prior-data conflict,2
+wang2019,10.1080/10543406.2019.1657133,True,Wang,2019,Journal of Biopharmaceutical Statistics,29,5,731-748,Propensity score-integrated power prior approach for incorporating real-world evidence in single-arm clinical studies,7
+wetterslev2009,10.1186/1471-2288-9-86,True,Wetterslev,2009,BMC Medical Research Methodology,9,1,,Estimating required information size by quantifying diversity in random-effects model meta-analyses,4
+brok2008,10.1016/j.jclinepi.2007.10.007,True,Brok,2008,Journal of Clinical Epidemiology,61,8,763-769,Trial sequential analysis reveals insufficient information size and potentially false positive results in many meta-analyses,4
+pogue1997,10.1016/S0197-2456(97)00051-2,True,Pogue,1997,Controlled Clinical Trials,18,6,580-593,Cumulating evidence from randomized trials: Utilizing sequential monitoring boundaries for cumulative meta-analysis,2
+schoenfeld1983,10.2307/2531021,True,Schoenfeld,1983,Biometrics,39,2,499,Sample-Size Formula for the Proportional-Hazards Regression Model,1
+morris2019,10.1002/sim.8086,True,Morris,2019,Statistics in Medicine,38,11,2074-2102,Using simulation studies to evaluate statistical methods,3
+burton2006,10.1002/sim.2673,True,Burton,2006,Statistics in Medicine,25,24,4279-4292,The design of simulation studies in medical statistics,4
+guyatt2008,10.1136/bmj.39489.470347.AD,True,Guyatt,2008,BMJ,336,7650,924-926,GRADE: an emerging consensus on rating quality of evidence and strength of recommendations,7
+guyatt2011,10.1016/j.jclinepi.2011.04.014,True,Guyatt,2011,Journal of Clinical Epidemiology,64,12,1303-1310,GRADE guidelines: 8. Rating the quality of evidence—indirectness,17
+schunemann2019,10.1016/j.jclinepi.2018.01.012,True,Schünemann,2019,Journal of Clinical Epidemiology,111,,105-114,GRADE guidelines: 18. How ROBINS-I and other tools to assess risk of bias in nonrandomized studies should be used to rate the certainty of a body of evidence,13
+dahabreh2020,10.1002/sim.8426,True,Dahabreh,2020,Statistics in Medicine,39,14,1999-2014,Extending inferences from a randomized trial to a new target population,5
+pearl2014,10.1214/14-STS486,True,Pearl,2014,Statistical Science,29,4,579-595,External Validity: From Do-Calculus to Transportability Across Populations,2
+stuart2011,10.1111/j.1467-985X.2010.00673.x,True,Stuart,2010,Journal of the Royal Statistical Society Series A: Statistics in Society,174,2,369-386,The Use of Propensity Scores to Assess the Generalizability of Results from Randomized Trials,4
+cole2010,10.1093/aje/kwq084,True,Cole,2010,American Journal of Epidemiology,172,1,107-115,Generalizing Evidence From Randomized Clinical Trials to Target Populations: The ACTG 320 Trial,2
+rothwell2005,10.1016/S0140-6736(04)17670-8,True,Rothwell,2005,The Lancet,365,9453,82-93,External validity of randomised controlled trials: “To whom do the results of this trial apply?”,1
+kennedymartin2015,10.1186/s13063-015-1023-4,True,Kennedy-Martin,2015,Trials,16,1,,A literature review on the representativeness of randomized controlled trial samples and implications for the external validity of trial results,5
+hernan2016,10.1093/aje/kwv254,True,Hernán,2016,American Journal of Epidemiology,183,8,758-764,Using Big Data to Emulate a Target Trial When a Randomized Trial Is Not Available: Table 1.,2
+verde2015,10.1002/jrsm.1122,True,Verde,2014,Research Synthesis Methods,6,1,45-62,Combining randomized and non‐randomized evidence in clinical research: a review of methods and applications,2
+efthimiou2017,10.1002/sim.7223,True,Efthimiou,2017,Statistics in Medicine,36,8,1210-1226,Combining randomized and non‐randomized evidence in network meta‐analysis,9
+turner2009,10.1111/j.1467-985X.2008.00547.x,True,Turner,2008,Journal of the Royal Statistical Society Series A: Statistics in Society,172,1,21-47,Bias Modelling in Evidence Synthesis,4
+higgins2009,10.1111/j.1467-985X.2008.00552.x,True,Higgins,2008,Journal of the Royal Statistical Society Series A: Statistics in Society,172,1,137-159,A Re-Evaluation of Random-Effects Meta-Analysis,3
+dersimonian1986,10.1016/0197-2456(86)90046-2,True,DerSimonian,1986,Controlled Clinical Trials,7,3,177-188,Meta-analysis in clinical trials,2
+shrank2011,10.1007/s11606-010-1609-1,True,Shrank,2011,Journal of General Internal Medicine,26,5,546-550,Healthy User and Related Biases in Observational Studies of Preventive Interventions: A Primer for Physicians,3
+concato2000,10.1056/NEJM200006223422507,True,Concato,2000,New England Journal of Medicine,342,25,1887-1892,"Randomized, Controlled Trials, Observational Studies, and the Hierarchy of Research Designs",3
+anglemyer2014,10.1002/14651858.MR000034.pub2,True,Anglemyer,2014,Cochrane Database of Systematic Reviews,2014,4,,Healthcare outcomes assessed with observational study designs compared with those assessed in randomized trials,3
+li2007,10.1002/14651858.CD002755.pub2,True,Li,2007,Cochrane Database of Systematic Reviews,2009,1,,Intravenous magnesium for acute myocardial infarction,4
+magic2002,10.1016/S0140-6736(02)11278-5,True,Antman,2002,The Lancet,360,9341,1189-1196,Early administration of intravenous magnesium to high-risk patients with acute myocardial infarction in the Magnesium in Coronaries (MAGIC) Trial: a randomised controlled trial,1
+isis41995,10.1016/S0140-6736(95)90865-X,True,,1995,The Lancet,345,8951,669-685,"ISIS-4: A randomised factorial trial assessing early oral captopril, oral mononitrate, and intravenous magnesium sulphate in 58 050 patients with suspected acute myocardial infarction",1
+teo1991,10.1136/bmj.303.6816.1499,True,Teo,1991,BMJ,303,6816,1499-1503,Effects of intravenous magnesium in suspected acute myocardial infarction: overview of randomised trials.,5
+egger1995,10.1136/bmj.310.6982.752,True,Egger,1995,BMJ,310,6982,752-754,Misleading meta-analysis,2
+kjekshus2007,10.1056/NEJMoa0706201,True,Kjekshus,2007,New England Journal of Medicine,357,22,2248-2261,Rosuvastatin in Older Patients with Systolic Heart Failure,28
+gissihf2008,10.1016/S0140-6736(08)61240-4,True,GISSI-HF investigators,2008,The Lancet,372,9645,1231-1239,"Effect of rosuvastatin in patients with chronic heart failure (the GISSI-HF trial): a randomised, double-blind, placebo-controlled trial",1
+mozaffarian2004,10.1016/j.amjcard.2004.01.039,True,Mozaffarian,2004,The American Journal of Cardiology,93,9,1124-1129,Statin therapy is associated with lower mortality among patients with severe heart failure,3
+go2006,10.1001/jama.296.17.2105,True,Go,2006,JAMA,296,17,2105,Statin Therapy and Risks for Death and Hospitalization in Chronic Heart Failure,5
+foody2006,10.1161/CIRCULATIONAHA.105.591446,True,Foody,2006,Circulation,113,8,1086-1092,Statins and Mortality Among Elderly Patients Hospitalized With Heart Failure,6
+anker2006,10.1016/j.ijcard.2006.03.057,True,Anker,2006,International Journal of Cardiology,112,2,234-242,Statin use and survival in patients with chronic heart failure — results from two observational studies with 5200 patients,14
+horwich2004,10.1016/j.jacc.2003.07.049,True,Horwich,2004,Journal of the American College of Cardiology,43,4,642-648,Statin therapy is associated with improved survival in ischemic and non-ischemic heart failure,3
+viechtbauer2010,10.18637/jss.v036.i03,True,Viechtbauer,2010,Journal of Statistical Software,36,3,,"Conducting Meta-Analyses in
+                    <i>R</i>
+                    with the
+                    <b>metafor</b>
+                    Package",1
+lipsitch2010,10.1097/EDE.0b013e3181d61eeb,True,Lipsitch,2010,Epidemiology,21,3,383-388,Negative Controls,3
+lorgelly2010,10.1093/eurjhf/hfp172,True,Lorgelly,2009,European Journal of Heart Failure,12,1,66-74,An Economic Evaluation of Rosuvastatin Treatment in Systolic Heart Failure: Evidence from the CORONA Trial,13
+weber2021,10.18637/jss.v100.i19,True,Weber,2021,Journal of Statistical Software,100,19,,Applying Meta-Analytic-Predictive Priors with the <i>R</i> Bayesian Evidence Synthesis Tools,5
+onishi2026kotha,10.5281/zenodo.24459449,True,Onishi,2026,Zenodo,,,,KOTHA: RCT-anchored conditional borrowing workflow,1
+rover2020,10.18637/jss.v093.i06,True,Röver,2020,Journal of Statistical Software,93,6,,"Bayesian Random-Effects Meta-Analysis Using the
+                    <b>bayesmeta</b>
+                    <i>R</i>
+                    Package",1

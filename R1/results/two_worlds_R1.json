@@ -1,0 +1,51 @@
+{
+ "reps": 1000,
+ "identical_datasets": true,
+ "target_A": 0.0,
+ "target_B": -0.25,
+ "methods": {
+  "RCT-only": {
+   "mean_est": 0.003953268432237156,
+   "bias_A": 0.003953268432237156,
+   "bias_B": 0.25395326843223714,
+   "sum_abs_bias": 0.2579065368644743
+  },
+  "Fixed PP a=0.3": {
+   "mean_est": -0.10319509435389719,
+   "bias_A": -0.10319509435389719,
+   "bias_B": 0.14680490564610282,
+   "sum_abs_bias": 0.25
+  },
+  "Robust MAP w=0.5": {
+   "mean_est": -0.05320719982052189,
+   "bias_A": -0.05320719982052189,
+   "bias_B": 0.19679280017947812,
+   "sum_abs_bias": 0.25
+  },
+  "KOTHA without Stage C": {
+   "mean_est": -0.03899613430671188,
+   "bias_A": -0.03899613430671188,
+   "bias_B": 0.2110038656932881,
+   "sum_abs_bias": 0.25
+  },
+  "KOTHA with Stage C": {
+   "mean_est": -0.03899613430671188,
+   "bias_A": -0.03899613430671188,
+   "bias_B": 0.2110038656932881,
+   "sum_abs_bias": 0.25
+  },
+  "KOTHA with Stage C (NCO only)": {
+   "mean_est": -0.03899613430671188,
+   "bias_A": -0.03899613430671188,
+   "bias_B": 0.2110038656932881,
+   "sum_abs_bias": 0.25
+  },
+  "Robust MAP + Stage C": {
+   "mean_est": -0.05320719982052189,
+   "bias_A": -0.05320719982052189,
+   "bias_B": 0.19679280017947812,
+   "sum_abs_bias": 0.25
+  }
+ },
+ "confirmatory_generator_obs_se_max_rel_diff": 0.02854561341402236
+}

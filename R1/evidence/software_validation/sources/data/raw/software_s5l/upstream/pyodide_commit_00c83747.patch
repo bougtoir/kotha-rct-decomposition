@@ -1,0 +1,22 @@
+From 00c83747c89271cb67d9de0b1668950f10f50c51 Mon Sep 17 00:00:00 2001
+From: Hood Chatham <roberthoodchatham@gmail.com>
+Date: Mon, 2 Jun 2025 18:36:47 -0700
+Subject: [PATCH] Fix package.json license field (#5680)
+
+---
+ src/js/package.json | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/src/js/package.json b/src/js/package.json
+index e52f337d7b9..1a4d7ec0375 100644
+--- a/src/js/package.json
++++ b/src/js/package.json
+@@ -14,7 +14,7 @@
+   "bugs": {
+     "url": "https://github.com/pyodide/pyodide/issues"
+   },
+-  "license": "Apache-2.0",
++  "license": "MPL-2.0",
+   "devDependencies": {
+     "@types/assert": "^1.5.6",
+     "@types/expect": "^24.3.0",

@@ -1,0 +1,26 @@
+code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_model_base” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_stan_fit” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_rstantools_model_gMAP” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_rstantools_model_gMAP” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_rstantools_model_powerp” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_rstantools_model_powerp” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_rstantools_model_powerps_wattcon” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_rstantools_model_powerps_wattcon” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_rstantools_model_powerps” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_rstantools_model_powerps” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_rstantools_model_powerpsbinary” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+code for methods in class “Rcpp_rstantools_model_powerpsbinary” was not checked for suspicious field assignments (recommended package ‘codetools’ not available?)
+Warning messages:
+1: There were 1 divergent transitions after warmup. See
+https://mc-stan.org/misc/warnings.html#divergent-transitions-after-warmup
+to find out why this is a problem and how to eliminate them. 
+2: Examine the pairs() plot to diagnose sampling problems
+ 
+3: In gMAP(cbind(y, se) ~ 1 | label, data = E, family = gaussian, weights = NULL,  :
+  In total 1 divergent transitions occured during the sampling phase.
+Please consider increasing adapt_delta closer to 1 with the following command prior to gMAP:
+options(RBesT.MC.control=list(adapt_delta=0.99))
+Using the posterior mean from informative prior as the estimate of the treatment effect based on historical data.
+R rc=0

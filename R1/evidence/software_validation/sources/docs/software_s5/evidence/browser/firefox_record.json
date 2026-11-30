@@ -1,0 +1,480 @@
+{
+ "browser_id": "firefox",
+ "requests": [
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/index.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/app.css",
+   "post_bytes": 0,
+   "resource": "stylesheet",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/app.js",
+   "post_bytes": 0,
+   "resource": "script",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/manifest.json",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/manifest.json",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/worker.js",
+   "post_bytes": 0,
+   "resource": "script",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/pyodide.js",
+   "post_bytes": 0,
+   "resource": "script",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/python_stdlib.zip",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/pyodide.asm.wasm",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/pyodide-lock.json",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/pyodide.asm.js",
+   "post_bytes": 0,
+   "resource": "script",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/openblas-0.3.26.zip",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/py/kotha-src.zip",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/examples/synthetic_credible_result.json",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report.css",
+   "post_bytes": 0,
+   "resource": "stylesheet",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/report_frame.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  }
+ ],
+ "console_errors": [],
+ "screenshot_console_errors": [],
+ "cases": {
+  "N1_or": {
+   "ok": true,
+   "run_s": 0.54,
+   "preview": {
+    "chars": 5364,
+    "styled": true
+   }
+  },
+  "N2_rr_kE1": {
+   "ok": true,
+   "run_s": 0.64,
+   "preview": {
+    "chars": 4213,
+    "styled": true
+   }
+  },
+  "N3_wide": {
+   "ok": true,
+   "run_s": 0.64,
+   "preview": {
+    "chars": 4351,
+    "styled": true
+   }
+  },
+  "N4_kR1_conflict": {
+   "ok": true,
+   "run_s": 0.5,
+   "preview": {
+    "chars": 4026,
+    "styled": true
+   }
+  },
+  "N5_extreme": {
+   "ok": true,
+   "run_s": 0.62,
+   "preview": {
+    "chars": 4591,
+    "styled": true
+   }
+  },
+  "N6_mixed_levels": {
+   "ok": true,
+   "run_s": 0.7,
+   "preview": {
+    "chars": 4301,
+    "styled": true
+   }
+  },
+  "N7_null_no_tip": {
+   "ok": true,
+   "run_s": 0.63,
+   "preview": {
+    "chars": 4334,
+    "styled": true
+   }
+  },
+  "magnesium": {
+   "ok": true,
+   "run_s": 0.54,
+   "preview": {
+    "chars": 9280,
+    "styled": true
+   }
+  },
+  "statins": {
+   "ok": true,
+   "run_s": 0.64,
+   "preview": {
+    "chars": 6293,
+    "styled": true
+   }
+  },
+  "synthetic_credible": {
+   "ok": true,
+   "run_s": 0.7,
+   "preview": {
+    "chars": 4934,
+    "styled": true
+   }
+  },
+  "synthetic_not_credible": {
+   "ok": true,
+   "run_s": 0.51,
+   "preview": {
+    "chars": 4859,
+    "styled": true
+   }
+  }
+ },
+ "browser_version": "159.0",
+ "startup_s": 6.78,
+ "ready_state": {
+  "ready": true,
+  "selfcheck": {
+   "ok": true,
+   "n_values": 134,
+   "max_abs_diff": 0,
+   "worst_path": "results.rct_only.ratio_median",
+   "tolerance": 1e-10,
+   "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+   "engine_matches_frozen_r1": true
+  },
+  "times": {
+   "core_s": 1.616,
+   "numpy_scipy_s": 1.975,
+   "selfcheck_s": 0.416,
+   "total_s": 6.429
+  },
+  "info": {
+   "kotha_version": "0.2.0rc1",
+   "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+   "engine_matches_frozen_r1": true,
+   "build": {
+    "source_commit": "e1f6dfc9e29a03c62b294179408547186e03f66f",
+    "source_dirty": false,
+    "built_at": "1795373054"
+   },
+   "runtime": {
+    "access_path": "web-pyodide",
+    "python": "3.12.1",
+    "numpy": "1.26.4",
+    "scipy": "1.12.0",
+    "platform": "emscripten",
+    "pyodide": "0.26.4"
+   }
+  }
+ },
+ "js_heap_bytes": null,
+ "imports": {
+  "F0_number_edited_not_rehashed": {
+   "import_s": 0.19,
+   "report_rendered": false,
+   "verified_text": false,
+   "rejected_text": true,
+   "text_head": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): FAIL\n(b) recomputation with this build's engine: NOT RUN\n(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.\nNot verified: who produced the file, its runtime/build metadat"
+  },
+  "F10_stagec_changed_consistent_rerun": {
+   "import_s": 0.47,
+   "report_rendered": true,
+   "verified_text": true,
+   "rejected_text": false,
+   "text_head": "Imported result VERIFIED by recomputation (no separate job in the form: inputs, including the Stage C record, come from the file itself). File states it was computed by: python-api, Python 3.10.12 (not verified).\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MATCH (173 numbers, max |diff| 0.0e+00 <= 1e-10; all other fields identical)\n(c) original "
+  },
+  "F1_number_edited_rehashed": {
+   "import_s": 0.37,
+   "report_rendered": false,
+   "verified_text": false,
+   "rejected_text": true,
+   "text_head": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.\nNot verified: who produced the file, its runtime/build metada"
+  },
+  "F2_settings_edited_rehashed": {
+   "import_s": 0.36,
+   "report_rendered": false,
+   "verified_text": false,
+   "rejected_text": true,
+   "text_head": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.\nNot verified: who produced the file, its runtime/build metada"
+  },
+  "F3_engine_hash_edited_rehashed": {
+   "import_s": 0.38,
+   "report_rendered": false,
+   "verified_text": false,
+   "rejected_text": true,
+   "text_head": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.\nNot verified: who produced the file, its runtime/build metada"
+  },
+  "F4_stagec_upgraded_rehashed": {
+   "import_s": 0.37,
+   "report_rendered": false,
+   "verified_text": false,
+   "rejected_text": true,
+   "text_head": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.\nNot verified: who produced the file, its runtime/build metada"
+  },
+  "F5_version_rehashed": {
+   "import_s": 0.47,
+   "report_rendered": false,
+   "verified_text": false,
+   "rejected_text": true,
+   "text_head": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.\nNot verified: who produced the file, its runtime/build metada"
+  },
+  "F6_limitations_dropped_rehashed": {
+   "import_s": 0.37,
+   "report_rendered": false,
+   "verified_text": false,
+   "rejected_text": true,
+   "text_head": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.\nNot verified: who produced the file, its runtime/build metada"
+  },
+  "F7_tiny_1e-9_rehashed": {
+   "import_s": 0.46,
+   "report_rendered": false,
+   "verified_text": false,
+   "rejected_text": true,
+   "text_head": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.\nNot verified: who produced the file, its runtime/build metada"
+  },
+  "F8_method_dropped_rehashed": {
+   "import_s": 0.47,
+   "report_rendered": false,
+   "verified_text": false,
+   "rejected_text": true,
+   "text_head": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.\nNot verified: who produced the file, its runtime/build metada"
+  },
+  "F9_type_changed_rehashed": {
+   "import_s": 0.46,
+   "report_rendered": false,
+   "verified_text": false,
+   "rejected_text": true,
+   "text_head": "Result rejected: not verified; nothing is displayed.\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MISMATCH\n(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.\nNot verified: who produced the file, its runtime/build metada"
+  },
+  "G1_genuine_synthetic_credible": {
+   "import_s": 0.47,
+   "report_rendered": true,
+   "verified_text": true,
+   "rejected_text": false,
+   "text_head": "Imported result VERIFIED by recomputation (no separate job in the form: inputs, including the Stage C record, come from the file itself). File states it was computed by: python-cli, Python 3.10.12 (not verified).\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MATCH (173 numbers, max |diff| 0.0e+00 <= 1e-10; all other fields identical)\n(c) original "
+  },
+  "G2_genuine_runtime_metadata_edited": {
+   "import_s": 0.49,
+   "report_rendered": true,
+   "verified_text": true,
+   "rejected_text": false,
+   "text_head": "Imported result VERIFIED by recomputation (no separate job in the form: inputs, including the Stage C record, come from the file itself). File states it was computed by: web-pyodide, Python 3.10.12 (not verified).\n\n(a) integrity (schema, version, IDs, SHA-256): PASS\n(b) recomputation with this build's engine: MATCH (173 numbers, max |diff| 0.0e+00 <= 1e-10; all other fields identical)\n(c) original"
+  }
+ },
+ "storage": {
+  "ls": 0,
+  "ss": 0,
+  "cookies": 0,
+  "caches": 0
+ },
+ "summary": {
+  "n_requests": 31,
+  "hosts": [
+   "127.0.0.1:8791"
+  ],
+  "methods": [
+   "GET"
+  ],
+  "total_post_bytes": 0,
+  "query_strings": [],
+  "cases_ok": 11,
+  "cases_total": 11,
+  "imports": {
+   "F0_number_edited_not_rehashed": "REJECTED",
+   "F10_stagec_changed_consistent_rerun": "SHOWN",
+   "F1_number_edited_rehashed": "REJECTED",
+   "F2_settings_edited_rehashed": "REJECTED",
+   "F3_engine_hash_edited_rehashed": "REJECTED",
+   "F4_stagec_upgraded_rehashed": "REJECTED",
+   "F5_version_rehashed": "REJECTED",
+   "F6_limitations_dropped_rehashed": "REJECTED",
+   "F7_tiny_1e-9_rehashed": "REJECTED",
+   "F8_method_dropped_rehashed": "REJECTED",
+   "F9_type_changed_rehashed": "REJECTED",
+   "G1_genuine_synthetic_credible": "SHOWN",
+   "G2_genuine_runtime_metadata_edited": "SHOWN"
+  }
+ }
+}

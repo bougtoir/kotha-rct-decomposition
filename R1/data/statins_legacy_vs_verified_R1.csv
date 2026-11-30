@@ -1,0 +1,8 @@
+legacy_study,legacy_HR,legacy_N,legacy_events,verified
+CORONA 2007,0.95 (0.86-1.05),5011,728,"CORONA 2007: HR 0.95 (0.86-1.05), N 5011, deaths 1487.0"
+GISSI-HF 2008,1.0 (0.9-1.12),4574,657,"GISSI-HF 2008: HR 1.0 (0.898-1.122), N 4574, deaths 1301.0"
+Mozaffarian 2004,0.62 (0.49-0.78),1153,356,"Mozaffarian 2004: HR 0.52 (0.3-0.89), N 1153, deaths 413.0"
+Horwich 2004,0.59 (0.44-0.78),551,189,"Horwich 2004: HR 0.41 (0.18-0.94), N 551, deaths NR"
+Go 2006,0.69 (0.63-0.75),24598,5765,"Go 2006: HR 0.76 (0.72-0.8), N 24598, deaths 8235.0"
+Foody 2006,0.82 (0.79-0.85),54960,16573,"Foody 2006: HR 0.82 (0.79-0.85), N 54960, deaths NR"
+Anker 2006,0.75 (0.66-0.85),10510,2890,"Anker 2006 (ELITE 2): HR 0.66 (0.47-0.93), N 3132, deaths NR; Anker 2006 (5 centres): HR 0.58 (0.44-0.77), N 2068, deaths NR"

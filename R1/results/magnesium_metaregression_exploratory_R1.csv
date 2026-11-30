@@ -1,0 +1,5 @@
+covariate,slope,se,p,method
+log control risk,-0.2352904585606515,0.1557255842803752,0.1464456587299788,"inverse-variance weighted regression, multiplicative dispersion"
+SE (small-study / Egger-type),-1.3818035155927315,0.27514482387934386,6.532815458314608e-05,"inverse-variance weighted regression, multiplicative dispersion"
+publication year >=1995,0.4464392997183243,0.1903899645092389,0.029465000226391532,"inverse-variance weighted regression, multiplicative dispersion"
+large trial (N>=5000),0.5518884344927504,0.09394125017029965,9.542981023287619e-06,"inverse-variance weighted regression, multiplicative dispersion"

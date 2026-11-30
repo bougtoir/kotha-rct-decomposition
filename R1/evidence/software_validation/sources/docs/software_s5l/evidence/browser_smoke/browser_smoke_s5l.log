@@ -1,0 +1,109 @@
+PASS runtime_ready_and_selfcheck {'ok': True, 'n_values': 134, 'max_abs_diff': 0, 'worst_path': 'results.rct_only.ratio_median', 'tolerance': 1e-10, 'engine_sha256': '7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef', 'engine_matches_frozen_r1': True}
+PASS cold_load_under_60s 6.07
+PASS web_vs_cpython_statins {'max_abs_diff': 1.9984014443252818e-15, 'input_hash_equal': True, 'access_path': 'web-pyodide'}
+PASS label_statins exploratory
+PASS web_vs_cpython_magnesium {'max_abs_diff': 0.0, 'input_hash_equal': True, 'access_path': 'web-pyodide'}
+PASS label_magnesium exploratory
+PASS web_vs_cpython_synthetic_credible {'max_abs_diff': 0.0, 'input_hash_equal': True, 'access_path': 'web-pyodide'}
+PASS label_synthetic_credible supported_by_recorded_design_judgement
+PASS web_vs_cpython_synthetic_not_credible {'max_abs_diff': 6.938893903907228e-17, 'input_hash_equal': True, 'access_path': 'web-pyodide'}
+PASS label_synthetic_not_credible exploratory
+PASS local_runner_ok [0, 0]
+PASS roundtrip_import_verified Imported result VERIFIED by recomputation and matched to the job in this form. File states it was computed by: python-cli, Python 3.10.12 (not verified).
+
+(a) integrity (schema, version, IDs, SHA-256)
+PASS roundtrip_local_vs_web_numeric 
+PASS tampered_result_rejected Result rejected: not verified; nothing is displayed.
+
+(a) integrity (schema, version, IDs, SHA-256): FAIL
+(b) recomputation with this build's engine: NOT RUN
+(c) original job: NOT CHECKED (no separate
+PASS incompatible_schema_rejected Result rejected: not verified; nothing is displayed.
+
+(a) integrity (schema, version, IDs, SHA-256): FAIL
+(b) recomputation with this build's engine: NOT RUN
+(c) original job: NOT CHECKED (no separate
+PASS mismatched_analysis_id_rejected Result rejected: not verified; nothing is displayed.
+
+(a) integrity (schema, version, IDs, SHA-256): PASS
+(b) recomputation with this build's engine: MATCH (173 numbers, max |diff| 0.0e+00 <= 1e-10; a
+PASS modified_job_vs_result_rejected 
+PASS settingless_job_roundtrip_verified Imported result VERIFIED by recomputation and matched to the job in this form. File states it was computed by: python-cli, Python 3.10.12 (not verified).
+
+(a) integrity (schema, version, IDs, SHA-256)
+PASS ui_negative_E_MEASURE_MIXED Errors (1)
+
+E_MEASURE_MIXED estimates: all estimates must use the target effect measure; found ['HR', 'OR']
+
+Warnings: none
+
+Flags (5)
+
+F_SYNTHETIC estimates[0]
+PASS ui_negative_E_SE_INVALID Errors (1)
+
+E_SE_INVALID estimates[0].se_log: se_log must be > 0
+
+Warnings: none
+
+Flags (5)
+
+F_SYNTHETIC estimates[0]: synthetic illustrative value, not real da
+PASS ui_negative_E_ESTIMATE_NONNUMERIC Errors (1)
+
+E_ESTIMATE_NONNUMERIC estimates[0].estimate: must be a finite number
+
+Warnings: none
+
+Flags (5)
+
+F_SYNTHETIC estimates[0]: synthetic illustrative va
+PASS ui_negative_E_ESTIMATE_MISSING Errors (1)
+
+E_ESTIMATE_MISSING estimates[0].estimate: point estimate is required
+
+Warnings: none
+
+Flags (5)
+
+F_SYNTHETIC estimates[0]: synthetic illustrative va
+PASS ui_negative_E_CI_LEVEL_95 Errors (1)
+
+E_CI_LEVEL estimates[0].ci_level: ci_level must be a proportion in (0, 1) (did you mean 0.95?)
+
+Warnings: none
+
+Flags (5)
+
+F_SYNTHETIC estimates[0]: synthetic illustrative value, not real 
+PASS ui_negative_E_CI_ORDER 
+PASS ui_negative_credible_without_reason 
+PASS missing_stage_c_exploratory 
+PASS stage_c_draft_notes_kept {'judgement': None, 'reasons': {}, 'uncertainty': 'draft note', 'assessor': None, 'date': '2026-11-22'}
+PASS missing_locator_flagged 
+PASS one_external_warning 
+PASS csv_E_CSV_BOM CSV rejected: E_CSV_BOM: file starts with a UTF-8 byte-order mark; save as UTF-8 without BOM
+PASS csv_E_CSV_DELIMITER CSV rejected (1)
+
+E_CSV_DELIMITER csv: columns must be separated by commas
+PASS csv_E_CSV_COLUMNS CSV rejected (1)
+
+E_CSV_COLUMNS csv: columns must be exactly label, role, effect_measure, estimate, ci_lower, ci_upper, ci_level, se_log, population, 
+PASS csv_E_CSV_EMPTY CSV rejected (1)
+
+E_CSV_EMPTY csv: file is empty
+PASS csv_import_and_W_ROWS 
+PASS unsafe_html_not_executed {'dialogs': [], 'injected_nodes': 0}
+PASS form_cleared_after_reload 
+PASS keyboard_skip_link_first ['A|Skip to main content', 'btn-clear|Clear all inputs', 'SUMMARY|Runtime and self-check details']
+PASS keyboard_load_example 
+PASS no_persistent_storage {'ls': 0, 'ss': 0, 'idb': 0, 'caches': 0, 'cookies': 0}
+PASS clear_button 
+PASS no_csp_violations []
+PASS selfcheck_failure_blocks_results Computation unavailable: numerical self-check failed (max |diff| 0.000001000000 > 1e-10). Results are not shown. Use the local Python runner.
+PASS slow_load_fallback_shown_then_ready Still loading after 1 s. You can keep waiting, retry, or run the same analysis with the local Python runner (see “Local runner” below).
+PASS axe_wcag21aa_no_violations []
+PASS network_same_origin_only []
+PASS no_console_errors []
+FAILED: []
+rc=0

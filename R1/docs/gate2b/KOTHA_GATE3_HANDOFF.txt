@@ -1,0 +1,44 @@
+KOTHA JBS R1 - GATE 3 HANDOFF
+=============================
+
+STATUS: Gate 2B complete. Gate 3 NOT started. Nothing has been submitted.
+Gate 3 begins only after explicit author approval.
+
+BRANCH / PR
+  bougtoir/wip, branch devin/1795301541-kotha-jbs-r1-gate2a, PR #854
+  Everything under rct-decomposition/R1/. Original submission files unchanged.
+
+GATE 2B DELIVERABLES (R1/manuscript/out unless stated)
+  KOTHA_JBS_R1_MANUSCRIPT.docx            blinded; line numbers; double spaced; native Word equations
+  KOTHA_JBS_R1_TITLE_PAGE.docx            separate (blinded review)
+  KOTHA_JBS_R1_MAIN_TABLES.docx           Tables 1-3, editable
+  KOTHA_JBS_R1_SUPPLEMENTARY_MATERIAL.docx S1-S5 text, Figures S1-S4, Tables S1-S13
+  KOTHA_JBS_R1_RESPONSE_TO_REVIEWERS.docx
+  KOTHA_JBS_R1_COVER_LETTER.docx
+  KOTHA_JBS_R1_MAIN_FIGURES.pptx          editable captions, Figures 1-5 and S1-S4
+  R1/manuscript/figures/Figure*.png|pdf   individual figures, 300 dpi PNG and vector PDF
+  R1/docs/gate2b/                         changelog, numerical audit, citation audit, adversarial review, this file
+
+AUTHOR DECISIONS REQUIRED BEFORE GATE 3
+  G3-1  Approve the scientific content and wording of manuscript, response and cover letter.
+  G3-2  Supply affiliation and postal address (title page placeholders [AUTHOR TO CONFIRM]).
+  G3-3  Submit as revision (portal link in decision letter) or as new submission, given the new title and withdrawn claim.
+  G3-4  Tracked changes: accept the cover-letter explanation (full rewrite) or require a Word compare document.
+  G3-5  Full-text verification: provide full texts (CORONA, GISSI-HF, MAGIC, observational cohorts) or keep "abstract-level, provisional" as a stated limitation.
+  G3-6  Public mirror: confirm R1 sync excluding copyrighted PubMed abstract texts and journal-instruction snapshots.
+
+GATE 3 SCOPE (proposed)
+  - Re-fetch the live JBS instructions page and recheck compliance (blocked by HTTP 403 during Gate 2B).
+  - Fill title-page fields; final read-through of the rendered DOCX; fix Figure S2 title spacing.
+  - Final reproducibility check from the public mirror only (code + cited data).
+  - Build the submission ZIP. Upload only after the author says so.
+
+KNOWN LIMITATIONS (already in manuscript)
+  - Source values verified at abstract/dataset level; CORONA arm sizes provisional.
+  - Statin HR vs crude RR/OR scales; no HR<->OR conversion.
+  - Common-effect comparator is post hoc.
+  - KOTHA does not outperform robust MAP; Stage C not simulated.
+
+REPRODUCE
+  cd rct-decomposition/R1 && bash run_all_R1.sh
+  (simulation ~hours; manuscript build alone: python3 code/build_ms_R1.py)

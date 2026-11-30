@@ -1,0 +1,14 @@
+INFO add_decision: Id::<PubGrubPackage>(0) @ 0a0.dev0 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(3) @ 0.2.0rc1 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(1) @ 9.2.0 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(2) @ 4.26.0 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(4) @ 2.5.5 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(5) @ 1.18.1 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(6) @ 2.3.1 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(7) @ 26.3 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(8) @ 1.7.0 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(9) @ 2.21.0 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(10) @ 26.1.0 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(11) @ 2025.9.1 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(12) @ 0.37.0 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(13) @ 2026.9.1 without checking dependencies    

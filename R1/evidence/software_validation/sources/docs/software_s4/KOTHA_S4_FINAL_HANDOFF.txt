@@ -1,0 +1,21 @@
+KOTHA SOFTWARE GATE S4 - FINAL HANDOFF
+======================================
+Verdict          : RELEASE CANDIDATE 0.2.0rc1 PREPARED - NOT PUBLISHED; publication requires author approval
+S3-W             : CLOSED WITH EXPLICIT LIMITATIONS (not PASS); original BLOCKED verdict and FAIL/UNTESTED rows preserved
+Windows          : WINDOWS REPAIR NOT NATIVELY RE-TESTED; Windows Server 2022 evidence (0.1.0) accepted within scope; Windows 11 UNTESTED
+macOS            : not tested
+S4 test platform : Linux (Devin VM)
+Branch           : devin/1795351152-kotha-software-s4  (base 1bbb8c3c4 = PR #857 HEAD)
+Commits          : e4c1f29d3 repairs+tests+0.2.0rc1 | d36af1b70 raw -text | 1f41f18df docs | a6c159acb .gitattributes (tools/tests LF, data/raw -text) | then S4 reports
+Final tested code: a6c159acb9fd33a965a18b705bc2ade74450523b
+Full QC commit   : d36af1b707cd6862c165580c70a9c17186bb1bb0
+Engine SHA-256   : 7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef (unchanged)
+Ledger SHA-256   : 291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0 (869 entries, byte-identical)
+RC artefacts     : see docs/software_s4/evidence/release_candidate_artifacts.sha256 (built from fresh autocrlf=true clone of a6c159acb, source_dirty=false)
+Numerical FAILs  : 13 retained (RBesT 9, bayesmeta 2, N5 tau-truncation 2); tolerances unchanged
+AE-1             : unresolved (0.4895 < 0.5); no claim that KOTHA outperforms robust MAP
+Licences         : KOTHA MIT proposed (author decision pending); Pyodide 0.26.4 MPL-2.0 per LICENSE + upstream correction (residual: artefact metadata says Apache-2.0); pyodide.asm.wasm not audited per component
+Names            : PyPI/TestPyPI "kotha" 404, bougtoir/kotha 404 at 2026-11-22T13:03Z; nothing created
+Not done         : merge, public sync, public repo, GitHub Pages, PyPI/TestPyPI, Zenodo, JBS submission, manuscript revision
+Author decisions : (1) KOTHA licence; (2) accept Pyodide licence residuals; (3) public repo name (no journal name); (4) Pages/PyPI/Zenodo; (5) whether/how the JBS revision mentions the software (claim matrix rows marked YES only); (6) optional native Windows rerun of the repaired workflows
+Reproduce QC     : docs/software_s4/evidence/scripts/{eol_test.sh,run_s4_qc.sh,final_head_check.sh}

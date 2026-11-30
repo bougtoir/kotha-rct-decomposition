@@ -1,0 +1,39 @@
+KOTHA S5-L LICENCE CONFIRMATION — FINAL HANDOFF
+
+NO RELEASE / NO MERGE / NO DEPLOY / NO UPLOAD / NO SUBMISSION
+No public repository created, nothing pushed to bougtoir/kotha, no Pages, no TestPyPI/PyPI, no tag/release,
+no Zenodo, no JBS change, no merge. Not legal advice. This gate itself approves nothing; only the author's recorded answers (A, B) count.
+
+STATUS
+- AUTHOR ANSWERS (2026-11-23 13:12 JST): A = YES; B = ACCEPT WITH DOCUMENTED RESIDUALS, for the S5-L
+  candidate values below only (KOTHA_S5L_AUTHOR_DECISION_RECORD.md). C-H remain PENDING.
+- Card B recommendation: S5 candidate e1f6dfc9 -> HOLD (missing bundled-component notices).
+                         S5-L candidate b1659165 -> ACCEPT WITH DOCUMENTED RESIDUALS (R-B1..R-B5).
+- Card A recommendation was ELIGIBLE FOR AUTHOR ATTESTATION; the author has since answered A = YES
+  (checklist in KOTHA_S5L_RIGHTS_AND_MIT_SCOPE.md section 4 answered privately).
+- Engine 7b7d07f4..., ledger 291aca4a... (869 entries), Stage C 0.4895 < 0.5, AE-1, 13 retained FAILs: unchanged.
+
+NEW CANDIDATE VALUES (replace S5 values on the approval card)
+- wip export commit   4a22e01025f66896ff5b4cdef05663d844718f21
+- staged tree commit  b1659165b6ba2ecb1dae0fe41c5ddca069724188
+- wheel  ce09d577d893518e3f0fed3149cc1e0834c772826b6caa3146f3fe3f21ec0cd8
+- sdist  be2efa539576ff32fe7960f7b61283439476abd5d5048bc5d88e7a055dbb55d6
+- bundle 4fb228750aded7cd02b328c68e4c0ac772fee092c2f95ff02e6d3de28bc3fce0
+
+NEXT STEPS (each needs explicit author authorisation)
+1. DONE: A = YES, B = ACCEPT WITH DOCUMENTED RESIDUALS (S5-L candidate values above).
+   Next: author answers C, D, E, F1, F2, G1, G2, H against the S5-L values.
+2. Optional before Pages (E): re-fetch the libf2c notice from netlib.org to upgrade R-B2 to VERIFIED.
+3. Before Pages (E): A=YES and B=ACCEPT required. Before production PyPI (F2): A=YES and C/D decided;
+   TestPyPI (F1) first is recommended. G1/G2/H unchanged from the S5 card.
+4. If the author wants commits under their own name, re-export and rebuild; all hashes change again.
+
+DELIVERABLES (docs/software_s5l/)
+KOTHA_S5L_PRIMARY_LICENSE_EVIDENCE.md
+KOTHA_S5L_WASM_COMPONENT_AND_NOTICE_MATRIX.csv
+KOTHA_S5L_RIGHTS_AND_MIT_SCOPE.md
+KOTHA_S5L_APPROVAL_B_DECISION_MEMO.md
+KOTHA_S5L_QC_AND_DIFF.md
+KOTHA_S5L_FINAL_HANDOFF.txt
+KOTHA_S5L_AUTHOR_DECISION_RECORD.md
+Raw evidence + ledger: data/raw/software_s5l/ (ACQUISITION_LEDGER_S5L.csv, 83 rows)

@@ -1,0 +1,36 @@
+[
+ {
+  "case": "statins",
+  "n_values": 116,
+  "max_abs_diff": 1.1102230246251565e-16,
+  "tolerance": 1e-09,
+  "pass_numeric": true,
+  "tipping": {
+   "0.975": 0.91,
+   "0.95": 0.7
+  },
+  "tipping_ref": [
+   0.91,
+   0.7
+  ],
+  "pass_tipping_exact": true,
+  "integrity_errors": []
+ },
+ {
+  "case": "magnesium",
+  "n_values": 116,
+  "max_abs_diff": 2.220446049250313e-16,
+  "tolerance": 1e-09,
+  "pass_numeric": true,
+  "tipping": {
+   "0.975": 0.77,
+   "0.95": 0.66
+  },
+  "tipping_ref": [
+   0.77,
+   0.66
+  ],
+  "pass_tipping_exact": true,
+  "integrity_errors": []
+ }
+]

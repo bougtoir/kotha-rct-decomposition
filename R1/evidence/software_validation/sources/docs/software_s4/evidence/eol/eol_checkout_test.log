@@ -1,0 +1,5 @@
+git version 2.56.0
+rev=1bbb8c3c4 autocrlf=true engine_code=DRIFT:915e76169bda engine_pkg=DRIFT:915e76169bda ledger=DRIFT:d79662a1f55b ledger_n=869 crlf_lines_engine=211
+rev=1bbb8c3c4 autocrlf=false engine_code=OK engine_pkg=OK ledger=OK ledger_n=869 crlf_lines_engine=0
+rev=d36af1b70 autocrlf=true engine_code=OK engine_pkg=OK ledger=OK ledger_n=869 crlf_lines_engine=0
+rev=d36af1b70 autocrlf=false engine_code=OK engine_pkg=OK ledger=OK ledger_n=869 crlf_lines_engine=0

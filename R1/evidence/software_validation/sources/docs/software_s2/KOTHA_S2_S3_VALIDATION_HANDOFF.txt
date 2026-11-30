@@ -1,0 +1,52 @@
+KOTHA SOFTWARE GATE S2 -> S3 HANDOFF
+====================================
+S2 verdict: READY FOR S3 WITH REDUCED SCOPE
+S3 has NOT started. S3 requires explicit author approval.
+
+Tested source
+  Branch            devin/1795327294-kotha-software-s2 (bougtoir/wip)
+  Build commit      fc5753d4bcc02528e97f35ad75eed9f8bb9b7daf (source_dirty false)
+  Later commits     documentation and QC evidence only; git diff fc5753d4b..HEAD on
+                    R1/kotha_pkg/src, R1/webapp/src, R1/webapp/build.py, R1/code was empty
+  Frozen engine     R1/code/kotha_borrow.py  sha256 7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef
+  Wheel             kotha-0.1.0-py3-none-any.whl sha256 39a16468e7bebfe616d20d05f259f68349a7a72dec882cea77958d832bf26151
+  Web build         R1/webapp/dist (rebuild with R1/webapp/build.py; per-file hashes in
+                    R1/docs/software_s2/KOTHA_S2_WEBAPP_DIST_MANIFEST.json)
+  Pyodide           0.26.4, self-hosted; originals in R1/data/raw/software_s2/
+
+What S2 established (internal QC by the implementer, not independent)
+  - Browser and CPython results identical within 2.0e-15 on 4 fixtures; start-up self-check 134 values, diff 0
+  - CPython vs R1 empirical outputs <= 2.2e-16; tipping alphas exact (statins 0.91/0.70, Mg 0.77/0.66)
+  - bayesmeta <= 3.42e-4 (threshold 1e-3); RBesT tau=0 robust MAP <= 3.51e-5 (threshold 1e-4)
+  - Browser job -> local runner -> browser import roundtrip verified; tampered/incompatible results rejected
+  - 40 package tests, 46 browser checks (Chrome 156, Linux, headless) passed
+  - One origin contacted; no persistent browser storage; no CSP violations
+
+S3 must test independently (suggested order)
+  1. Independent rebuild from a clean clone; confirm engine hash and that wheel/ZIP embed the same engine.
+  2. Re-implement or re-run the reference calculations without the S2 tools (bayesmeta, RBesT, or hand code)
+     for the 4 fixtures plus at least 3 new cases chosen by the validator (incl. OR and RR, k_E = 1, wide CIs).
+  3. Direct Pyodide vs R1 empirical-output comparison (S2 has only a derived bound).
+  4. Browsers: Firefox, Safari, Edge, at least one mobile browser; headed, not only headless.
+  5. Local runner on Windows (PowerShell) and macOS, Python 3.10-3.13, install from wheel and from sdist.
+  6. Network audit on the actual hosting target (if deployment is approved), incl. worker requests and transfer size;
+     offline-after-caching only if it will be claimed.
+  7. Manual accessibility review (keyboard, screen reader, 200% zoom, contrast).
+  8. Adversarial inputs not in the S2 list (very large/small ratios, unicode, 50+ rows, duplicate labels, edited hashes).
+  9. Licence review: Pyodide MPL-2.0 vs Apache-2.0 declaration; notices inside NumPy/SciPy wheels.
+ 10. Usability protocol (if any usability claim is wanted), prespecified before testing.
+
+Claims that remain prohibited
+  novel Bayesian computation; first browser borrowing tool; superiority over robust MAP with the same screen;
+  automatic or accurate Stage C; causal transportability; time savings or better clinical outcomes;
+  "no data transmitted" as a general statement before S3; full accessibility; offline use.
+
+Author decisions needed before S3 or any release
+  A. Approve proceeding to S3 with the reduced scope above.
+  B. Licence for KOTHA code (MIT proposed) and the public repository name (topic only, no journal name).
+  C. Deployment target (GitHub Pages) and whether to reserve the PyPI name (both not done).
+  D. Whether and when the JBS revision mentions the software (no JBS text was changed in S2).
+
+Not done in S2 (by instruction)
+  No merge of PR #854/#855, no public mirror sync, no public repository, no GitHub Pages, no PyPI/TestPyPI,
+  no Zenodo, no JBS manuscript/response/cover-letter edits, no submission.

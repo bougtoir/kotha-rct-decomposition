@@ -1,0 +1,1 @@
+S3W_windows_evidence.zip sha256=b9ddb9f25cf590d9d46a362df293133abea398c529c265b6a3e3daa0f6502867 size=1663340 source=child session db0796699cfc447aa0dc2fce173cd15b attachment; unzipped to unz/ (non-ASCII names appear in CP437-decoded form because the zip has no UTF-8 flag)

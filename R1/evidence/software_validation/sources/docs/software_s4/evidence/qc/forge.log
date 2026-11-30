@@ -1,0 +1,9 @@
+['F0_number_edited_not_rehashed.json', 'F1_number_edited_rehashed.json', 'F2_settings_edited_rehashed.json', 'F3_engine_hash_edited_rehashed.json', 'F4_stagec_upgraded_rehashed.json']
+F5_version_rehashed                        no-job verified=False b=mismatch | with-original-job verified=False c=match
+F6_limitations_dropped_rehashed            no-job verified=False b=mismatch | with-original-job verified=False c=match
+F7_tiny_1e-9_rehashed                      no-job verified=False b=mismatch | with-original-job verified=False c=match
+F8_method_dropped_rehashed                 no-job verified=False b=mismatch | with-original-job verified=False c=match
+F9_type_changed_rehashed                   no-job verified=False b=mismatch | with-original-job verified=False c=match
+F10_stagec_changed_consistent_rerun        no-job verified=True  b=match    | with-original-job verified=False c=mismatch
+G1_genuine_synthetic_credible              no-job verified=True  b=match    | with-original-job verified=True  c=match
+G2_genuine_runtime_metadata_edited         no-job verified=True  b=match    | with-original-job verified=True  c=match

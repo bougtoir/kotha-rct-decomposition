@@ -1,0 +1,11 @@
+                                 scenario  rate_per_100py  control_risk_3y   HR  abs_risk_reduction_3y_if_HR_constant  NNT_3y  required_events  required_N  events_at_existing_RCT_N  se_logHR_at_existing_RCT_N  power_at_existing_RCT_N
+S1 lower-risk (RCT-type, pooled RCT rate)           8.841            0.233 0.85                                 0.031  32.123         1188.666    5467.586                  2083.801                       0.044                    0.960
+S1 lower-risk (RCT-type, pooled RCT rate)           8.841            0.233 0.90                                 0.021  48.506         2828.212   12701.946                  2134.193                       0.043                    0.682
+    S2 community HF cohort (Go 2006 rate)          13.949            0.342 0.85                                 0.043  23.457         1188.666    3707.193                  3073.313                       0.036                    0.995
+    S2 community HF cohort (Go 2006 rate)          13.949            0.342 0.90                                 0.028  35.559         2828.212    8625.435                  3142.845                       0.036                    0.840
+   S3 advanced HF (Mozaffarian 2004 rate)          27.554            0.562 0.85                                 0.058  17.314         1188.666    2227.676                  5114.460                       0.028                    1.000
+   S3 advanced HF (Mozaffarian 2004 rate)          27.554            0.562 0.90                                 0.038  26.523         2828.212    5202.585                  5210.565                       0.028                    0.967
+ subgroup_share  subgroup_N  subgroup_events  se_logHR  CI_halfwidth_ratio_scale  power_HR0.85
+           0.10      958.50          511.446     0.088                     1.189         0.451
+           0.25     2396.25         1278.615     0.056                     1.116         0.828
+           1.00     9585.00         5114.460     0.028                     1.056         1.000
