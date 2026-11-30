@@ -1,0 +1,37 @@
+KOTHA SOFTWARE GATE S3-R — FINAL HANDOFF
+Date: 2026-11-22
+Branch: devin/1795331592-kotha-software-s3   PR: https://github.com/bougtoir/wip/pull/857 (stacked on #856, #855, #854; none merged)
+Final tested code commit: 2979b06268dfd0feef99032c6ece7228e61c7edf (later commits: documents and evidence only)
+Test environment: Linux (Ubuntu VM) only. Phone rows are Playwright device emulation on Linux.
+
+DECISION FOR S4: CONDITIONAL (S4 readiness: READY WITH EXPLICIT LIMITATIONS)
+
+Linux repair ..................... PASS
+Linux S3 rerun ................... PASS WITH EXPLICIT LIMITATIONS
+Windows native validation ........ PENDING (WINDOWS VALIDATION PENDING; see KOTHA_S3R_WINDOWS_RUNBOOK.md)
+Engine SHA-256 / 869-item ledger . UNCHANGED (7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef / 291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0)
+Result integrity ................. RECOMPUTED MATCH (G1, G2) / NOT VERIFIED (F0-F9); F10 = RECOMPUTED MATCH with original job NOT CHECKED (NOT VERIFIED when the original job is supplied). Not proof of authenticity, authorship or provenance.
+Burden endpoints ................. protocol 2.4 criteria met for one task, one validator (code lines 0 vs 58; fields 123 vs 85 against KOTHA); no human-participant claim
+Reference comparisons ............ original FAIL rows kept (bayesmeta 2, RBesT 9); + REF-Hquad 2 (N5), explained by engine tau truncation at 2 (dated deviation)
+Privacy .......................... Linux browsers tested: GET to 127.0.0.1 only, 0 POST bytes, no storage. UNTESTED: IndexedDB, extensions, proxies, deployed copies
+AE-1 ............................. UNRESOLVED (Stage C 0.4895 < 0.5; no net decision benefit; not shown to outperform robust MAP)
+merge/public sync/deploy/upload/submission: NOT DONE
+
+OPEN ITEMS (owner: author unless stated)
+1. Windows 11 native validation: approve a Windows 11 machine/VM and a cost limit (cost = ACUs x the organisation's per-ACU price; price not available to Devin). Runbook ready.
+2. Pyodide licence discrepancy (repository MPL-2.0 vs npm Apache-2.0): decide before any public deployment.
+3. KOTHA code licence (MIT proposed) and public repository name (no journal name).
+4. Whether/when to mention the software in the JBS revision; use only YES rows of KOTHA_S3R_JBS_CLAIM_ELIGIBILITY.md with their wording conditions.
+5. Accessibility: screen-reader, real zoom and OS high-contrast checks UNTESTED; needs a human tester or an environment with assistive technology.
+6. Result authenticity beyond recomputation (signing / trusted timestamps) is not implemented; F10-type edits need the original job.
+7. sdist is not byte-reproducible (content-identical); wheel is.
+
+NEXT STEP (S4) ONLY AFTER APPROVAL OF 1-4 AS APPLICABLE. Devin stops here.
+
+FILES (R1/docs/software_s3_repair/)
+KOTHA_S3R_MASTER_REPORT.md, KOTHA_S3R_DEFECT_FIX_LEDGER.md, KOTHA_S3R_RESULT_VERIFICATION_THREAT_MODEL.md,
+KOTHA_S3R_NUMERICAL_NONREGRESSION.csv, KOTHA_S3R_SEMANTIC_CODE_AUDIT.md, KOTHA_S3R_PRIVACY_AND_LICENSE_AUDIT.md,
+KOTHA_S3R_BURDEN_BENCHMARK.csv, KOTHA_S3R_BURDEN_BENCHMARK_METHODS.md, KOTHA_S3R_PLATFORM_MATRIX.csv,
+KOTHA_S3R_COMPETITOR_FUNCTION_CHECK.md, KOTHA_S3R_ADVERSARIAL_REVIEW.md, KOTHA_S3R_JBS_CLAIM_ELIGIBILITY.md,
+KOTHA_S3R_WINDOWS_RUNBOOK.md, KOTHA_S3R_FINAL_HANDOFF.txt, evidence/ (baseline, build, pkgmatrix, forged, numerical,
+platform, a11y, burden, competitor, licence), tools: kotha_pkg/tools/s3r_* and s3_independent/.

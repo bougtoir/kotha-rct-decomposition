@@ -1,0 +1,555 @@
+{
+ "tab_stops": [
+  {
+   "tag": "A",
+   "id": "",
+   "type": "",
+   "name": "Skip to main content",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "BUTTON",
+   "id": "btn-clear",
+   "type": "button",
+   "name": "Clear all inputs",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "SUMMARY",
+   "id": "",
+   "type": "",
+   "name": "Runtime and self-check details",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "SELECT",
+   "id": "example",
+   "type": "select-one",
+   "name": "Load an example:",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "BUTTON",
+   "id": "btn-example",
+   "type": "button",
+   "name": "Load",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "file-job",
+   "type": "file",
+   "name": "or open a job file:",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "analysis_id",
+   "type": "text",
+   "name": "Analysis ID",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "title",
+   "type": "text",
+   "name": "Title",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "clinically_relevant_ratio",
+   "type": "text",
+   "name": "Clinically relevant ratio",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "t_population",
+   "type": "text",
+   "name": "Population",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "t_treatment_contrast",
+   "type": "text",
+   "name": "Treatment contrast",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "t_outcome",
+   "type": "text",
+   "name": "Outcome",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "t_follow_up",
+   "type": "text",
+   "name": "Follow-up",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "SELECT",
+   "id": "t_effect_measure",
+   "type": "select-one",
+   "name": "Effect measure (log scale) \nHR\nOR\nRR",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "SELECT",
+   "id": "t_estimand_type",
+   "type": "select-one",
+   "name": "Estimand type \nITT\nmITT\nas-treated\nper-protocol\not",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "BUTTON",
+   "id": "btn-add",
+   "type": "button",
+   "name": "Add row",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "file-csv",
+   "type": "file",
+   "name": "Import CSV:",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "BUTTON",
+   "id": "btn-csv-out",
+   "type": "button",
+   "name": "Download rows as CSV",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "type": "",
+   "name": "Estimates\nlabel\trole\teffect_measure\testimate\tci_lo",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "",
+   "type": "radio",
+   "name": "not recorded",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "TEXTAREA",
+   "id": "r_confounding",
+   "type": "textarea",
+   "name": "Confounding",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "TEXTAREA",
+   "id": "r_treatment_definition",
+   "type": "textarea",
+   "name": "Treatment definition",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "TEXTAREA",
+   "id": "r_outcome",
+   "type": "textarea",
+   "name": "Outcome",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "TEXTAREA",
+   "id": "r_population",
+   "type": "textarea",
+   "name": "Population",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "TEXTAREA",
+   "id": "r_negative_controls",
+   "type": "textarea",
+   "name": "Negative controls",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "TEXTAREA",
+   "id": "sc_uncertainty",
+   "type": "textarea",
+   "name": "Uncertainty",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "sc_assessor",
+   "type": "text",
+   "name": "Assessor",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "sc_date",
+   "type": "date",
+   "name": "Date",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "sc_date",
+   "type": "date",
+   "name": "Date",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "sc_date",
+   "type": "date",
+   "name": "Date",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "sc_date",
+   "type": "date",
+   "name": "Date",
+   "focus_visible": false,
+   "outline": false,
+   "box_shadow": false
+  },
+  {
+   "tag": "BUTTON",
+   "id": "btn-validate",
+   "type": "button",
+   "name": "Validate inputs",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "BUTTON",
+   "id": "btn-run",
+   "type": "button",
+   "name": "Run full analysis in this browser",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "BUTTON",
+   "id": "btn-job-out",
+   "type": "button",
+   "name": "Download kotha_job.json",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "file-result",
+   "type": "file",
+   "name": "Import kotha_result.json:",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "A",
+   "id": "",
+   "type": "",
+   "name": "third_party/NOTICES.md",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "BODY",
+   "id": "",
+   "type": "",
+   "name": "Skip to main content\nKOTHA 0.2.0rc1\n\nRCT-anchored ",
+   "focus_visible": false,
+   "outline": false,
+   "box_shadow": false
+  },
+  {
+   "tag": "A",
+   "id": "",
+   "type": "",
+   "name": "Skip to main content",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "BUTTON",
+   "id": "btn-clear",
+   "type": "button",
+   "name": "Clear all inputs",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "SUMMARY",
+   "id": "",
+   "type": "",
+   "name": "Runtime and self-check details",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "SELECT",
+   "id": "example",
+   "type": "select-one",
+   "name": "Load an example:",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "BUTTON",
+   "id": "btn-example",
+   "type": "button",
+   "name": "Load",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "file-job",
+   "type": "file",
+   "name": "or open a job file:",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "analysis_id",
+   "type": "text",
+   "name": "Analysis ID",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "title",
+   "type": "text",
+   "name": "Title",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "clinically_relevant_ratio",
+   "type": "text",
+   "name": "Clinically relevant ratio",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "t_population",
+   "type": "text",
+   "name": "Population",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "t_treatment_contrast",
+   "type": "text",
+   "name": "Treatment contrast",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "t_outcome",
+   "type": "text",
+   "name": "Outcome",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "t_follow_up",
+   "type": "text",
+   "name": "Follow-up",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "SELECT",
+   "id": "t_effect_measure",
+   "type": "select-one",
+   "name": "Effect measure (log scale) \nHR\nOR\nRR",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "SELECT",
+   "id": "t_estimand_type",
+   "type": "select-one",
+   "name": "Estimand type \nITT\nmITT\nas-treated\nper-protocol\not",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "BUTTON",
+   "id": "btn-add",
+   "type": "button",
+   "name": "Add row",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "file-csv",
+   "type": "file",
+   "name": "Import CSV:",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "BUTTON",
+   "id": "btn-csv-out",
+   "type": "button",
+   "name": "Download rows as CSV",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "DIV",
+   "id": "",
+   "type": "",
+   "name": "Estimates\nlabel\trole\teffect_measure\testimate\tci_lo",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "INPUT",
+   "id": "",
+   "type": "radio",
+   "name": "not recorded",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "TEXTAREA",
+   "id": "r_confounding",
+   "type": "textarea",
+   "name": "Confounding",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "TEXTAREA",
+   "id": "r_treatment_definition",
+   "type": "textarea",
+   "name": "Treatment definition",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  },
+  {
+   "tag": "TEXTAREA",
+   "id": "r_outcome",
+   "type": "textarea",
+   "name": "Outcome",
+   "focus_visible": true,
+   "outline": true,
+   "box_shadow": false
+  }
+ ],
+ "unnamed_controls": [],
+ "live_regions": [
+  "rt-status:polite",
+  "val-out:polite",
+  "import-out:polite"
+ ],
+ "lang": "en",
+ "contrast": [],
+ "contrast_checked": 86,
+ "reflow_200pct_horizontal_scroll": false,
+ "reflow_400pct_horizontal_scroll": false
+}

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html class="html-devise-layout gl-system" lang="en">
+<head prefix="og: http://ogp.me/ns#">
+<meta charset="utf-8">
+<meta content="IE=edge" http-equiv="X-UA-Compatible">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>Sign in · GitLab</title>
+<link as="font" crossorigin="" href="/assets/gitlab-sans/GitLabSans-9892dc17af892e03de41625c0ee325117a3b8ee4ba6005f3a3eac68510030aed.woff2" rel="preload">
+<link as="font" crossorigin="" href="/assets/gitlab-sans/GitLabSans-Italic-f96f17332d67b21ada2dfba5f0c0e1d5801eab99330472057bf18edd93d4ccf7.woff2" rel="preload">
+<link as="font" crossorigin="" href="/assets/gitlab-mono/GitLabMono-29c2152dac8739499dd0fe5cd37a486ebcc7d4798c9b6d3aeab65b3172375b05.woff2" rel="preload">
+<link as="font" crossorigin="" href="/assets/gitlab-mono/GitLabMono-Italic-af36701a2188df32a9dcea12e0424c380019698d4f76da9ad8ea2fd59432cf83.woff2" rel="preload">
+
+<script>
+//<![CDATA[
+window.gon={};gon.features={"twoStepSignIn":false};
+//]]>
+</script>
+
+<script>
+//<![CDATA[
+const root = document.documentElement;
+if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+  root.classList.add('gl-dark');
+}
+
+window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+  if (e.matches) {
+    root.classList.add('gl-dark');
+  } else {
+    root.classList.remove('gl-dark');
+  }
+});
+
+//]]>
+</script>
+
+
+
+
+<meta content="light dark" name="color-scheme">
+<link rel="stylesheet" href="/assets/application-df5bda75fdb94e7f3e9e97781f24b25015267fef9c8ef3211582a22b5ea85b20.css" media="(prefers-color-scheme: light)" />
+<link rel="stylesheet" href="/assets/application_dark-9dd677c6a298fab7e531dba016fb0a735940f68684f595a6e3714658bace6b32.css" media="(prefers-color-scheme: dark)" />
+<link rel="stylesheet" href="/assets/page_bundles/login-3ec976d9dffa42e31701205d5ec9278bcebc30cb236179b8ee23a08067fcc2da.css" /><link rel="stylesheet" href="/assets/page_bundles/commit_description-9e7efe20f0cef17d0606edabfad0418e9eb224aaeaa2dae32c817060fa60abcc.css" /><link rel="stylesheet" href="/assets/page_bundles/design_management-7f46da841f39673afa8cb0c263561c7ed7ba5bb19b8d0a13b37215783c4c904d.css" /><link rel="stylesheet" href="/assets/page_bundles/issuable_list-2011c09d156c199953618a4f91d5e4977cbe0e55950809e0520ff63f69a4a658.css" /><link rel="stylesheet" href="/assets/page_bundles/issues_list-1d9cdbbaf9469f9073c410dc7a7f2543b02071773aa332daf63803eaaec87e62.css" /><link rel="stylesheet" href="/assets/page_bundles/issues_show-ec954ae4932e0bfe7383adee3c75f53c5985c6edea62c7ae4370cb1f6e85a91a.css" /><link rel="stylesheet" href="/assets/page_bundles/notes_shared-80d039cfdb92eed90319ba1bdbb1dabaf7bc8b543e73f33d4220f670654a1546.css" /><link rel="stylesheet" href="/assets/page_bundles/work_items-30f28543d983bf5c7928f79cdcb693d7c7f00693c97e291e572bd70a50c197c7.css" />
+<link rel="stylesheet" href="/assets/tailwind-879f3bf274471894e1cfadbe48d904f3a6d45b59f2264ee1d6cf47c45a0e712b.css" />
+
+
+<link rel="stylesheet" href="/assets/fonts-deb7ad1d55ca77c0172d8538d53442af63604ff490c74acc2859db295c125bdb.css" />
+<link rel="stylesheet" href="/assets/highlight/themes/white-2512b051af2aba63354e3a6e6b8a574e666261ddbe54bd95982cd545577c0f9b.css" media="(prefers-color-scheme: light)" />
+<link rel="stylesheet" href="/assets/highlight/themes/dark-2cd9f35b637538c7bbc5f728be89f8c7974eb1ad73216406c15852cf2581206c.css" media="(prefers-color-scheme: dark)" />
+
+<script src="/assets/webpack/runtime.badd6bdb.bundle.js" defer="defer"></script>
+<script src="/assets/webpack/framework.2e4fe7c2.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/tracker.663eadd4.chunk.js" defer="defer"></script>
+<script>
+//<![CDATA[
+window.snowplowOptions = {"namespace":"gl","hostname":"gitlab.gwdg.de:443","postPath":"/-/collect_events","forceSecureTracker":true,"appId":"gitlab_sm"};
+gl = window.gl || {};
+gl.snowplowStandardContext = {"schema":"iglu:com.gitlab/gitlab_standard/jsonschema/1-1-8","data":{"environment":"self-managed","source":"gitlab-rails","client_type":"browser","correlation_id":"01M80W1CBWV231JEMB2PGEEPA8","extra":{},"user_id":null,"global_user_id":null,"user_type":null,"is_gitlab_team_member":null,"namespace_id":null,"ultimate_parent_namespace_id":null,"project_id":null,"feature_enabled_by_namespace_ids":null,"realm":"self-managed","deployment_type":"self-managed","context_generated_at":"2026-11-22T05:35:35.321Z","organization_id":1}};
+gl.snowplowPseudonymizedPageUrl = "https://gitlab.gwdg.de/users/sign_in";
+gl.maskedDefaultReferrerUrl = null;
+gl.ga4MeasurementId = 'G-ENFH3X7M5Y';
+gl.duoEvents = [];
+gl.onlySendDuoEvents = false;
+
+
+//]]>
+</script>
+
+
+
+<script src="/assets/webpack/vue3_runtime.0e984f22.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/gitlab_ui.d36f5e00.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/main_shared.a204bc70.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/16542.3f3b9d90.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/81957.638ad2ab.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/33480.6df4a556.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/68097.a5c27226.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/6368.b30463b3.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/18052.f013cbe1.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/super_sidebar.57396d1e.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/main.2ef51941.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/98034.0b185d47.chunk.js" defer="defer"></script>
+<script src="/assets/webpack/pages.sessions.new.64b0f0de.chunk.js" defer="defer"></script>
+
+
+
+<meta content="object" property="og:type">
+<meta content="GitLab" property="og:site_name">
+<meta content="Sign in · GitLab" property="og:title">
+<meta content="GitLab" property="og:description">
+<meta content="https://gitlab.gwdg.de/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg" property="og:image">
+<meta content="64" property="og:image:width">
+<meta content="64" property="og:image:height">
+<meta content="https://gitlab.gwdg.de/users/sign_in" property="og:url">
+<meta content="summary" property="twitter:card">
+<meta content="Sign in · GitLab" property="twitter:title">
+<meta content="GitLab" property="twitter:description">
+<meta content="https://gitlab.gwdg.de/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg" property="twitter:image">
+
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="SCGR-RnzHttVFNnT2DKRaNesc6_1YzRO7MiYQx5PhNyRxqBGoE_ONbN2CICPGyUx7LHY6t7K0yT-0dNkqFL8Ug" />
+<meta name="csp-nonce" />
+<meta name="action-cable-url" content="/-/cable" />
+<link crossorigin="use-credentials" href="/-/manifest.json" rel="manifest">
+<link rel="icon" type="image/png" href="/assets/favicon-72a2cad5025aa931d6ea56c3201d1f18e68a8cd39788c7c80d5b2b82aa5143ef.png" id="favicon" data-original-href="/assets/favicon-72a2cad5025aa931d6ea56c3201d1f18e68a8cd39788c7c80d5b2b82aa5143ef.png" />
+<link rel="apple-touch-icon" type="image/x-icon" href="/assets/apple-touch-icon-b049d4bc0dd9626f31db825d61880737befc7835982586d015bded10b4435460.png" />
+<link crossorigin="use-credentials" href="/search/opensearch.xml" rel="search" title="Search GitLab" type="application/opensearchdescription+xml">
+
+
+
+
+<meta content="GitLab" name="description">
+<meta content="#F1F0F6" media="(prefers-color-scheme: light)" name="theme-color">
+<meta content="#232128" media="(prefers-color-scheme: dark)" name="theme-color">
+</head>
+
+<body class="gl-min-h-full gl-flex gl-flex-col login-page gl-browser-generic gl-platform-other" data-page="sessions:new" data-testid="login-page">
+
+<script>
+//<![CDATA[
+gl = window.gl || {};
+gl.client = {"isGeneric":true,"isOther":true};
+
+
+//]]>
+</script>
+
+
+
+
+<div class="gl-grow gl-flex gl-flex-wrap gl-@container/panel">
+<div class="container gl-self-center">
+<main class="content">
+<div class="flash-container flash-container-page sticky" data-testid="flash-container">
+<div id="js-global-alerts"></div>
+</div>
+
+<div class="row gl-mt-5 gl-gap-y-6">
+<div class="col-md !gl-order-12">
+<div class="col-sm-12">
+<h1 class="gl-mb-5 gl-text-size-h2 gl-hidden md:gl-block">
+GitLab
+</h1>
+<div class="md" id="js-custom-sign-in-description"><h1 data-sourcepos="1:1-1:23" dir="auto">&#x000A;<a id="user-content-how-can-i-use-gitlab" class="anchor" href="#how-can-i-use-gitlab" aria-hidden="true"></a>How can I use GitLab?</h1>&#x000A;<p data-sourcepos="2:1-3:65" dir="auto">The following user groups can login directly to GitLab  by entering their  <strong data-sourcepos="2:76-2:92">email address</strong>&#x000A;and  password  into the login dialog of the <strong data-sourcepos="3:45-3:65">eMail-address tab</strong></p>&#x000A;<ul data-sourcepos="5:1-7:0" dir="auto">&#x000A;<li data-sourcepos="5:1-5:60">Students and employees of all universities in Lower Saxony</li>&#x000A;<li data-sourcepos="6:1-7:0">Employees of the Max Planck Society who work at institutes connected to GWDG Identity Management</li>&#x000A;</ul>&#x000A;<h2 data-sourcepos="8:1-8:47" dir="auto">&#x000A;<a id="user-content-please-do-not-use-the-standard-tab-to-login" class="anchor" href="#please-do-not-use-the-standard-tab-to-login" aria-hidden="true"></a>Please do not use the Standard tab to login.</h2>&#x000A;<p data-sourcepos="10:1-10:114" dir="auto">Register an account at <a href="https://gwdg.de/registration" rel="nofollow noreferrer noopener" target="_blank">https://gwdg.de/registration</a> and then contact <a href="mailto:support@gwdg.de">support@gwdg.de</a> if you want to use GitLab and</p>&#x000A;<ul data-sourcepos="11:2-13:0" dir="auto">&#x000A;<li data-sourcepos="11:2-11:87">you are an employee of a Max Planck Institute, that is not connected to the GWDG IDM</li>&#x000A;<li data-sourcepos="12:2-13:0">you are an external user and want to collaborate with a user of the groups named above</li>&#x000A;</ul>&#x000A;<p data-sourcepos="14:1-15:82" dir="auto">The documentation of GitLab can be found here (Currently just in German)&#x000A;<a href="https://info.gwdg.de/docs/doku.php?id=de:services:email_collaboration:gitlab:start" rel="nofollow noreferrer noopener" target="_blank">https://info.gwdg.de/docs/doku.php?id=de:services:email_collaboration:gitlab:start</a></p>&#x000A;<p data-sourcepos="18:1-18:74" dir="auto"><a data-sourcepos="18:1-18:74" href="https://gitlab.gwdg.de/gwdg/gitlab-imprint/wikis/home">Imprint/Impressum</a></p></div>
+</div>
+</div>
+<div class="col-md order-md-12">
+<div class="col-sm-12 bar">
+<div class="gl-text-center gl-mb-5">
+<img alt="GitLab" class="gl-invisible gl-h-10 js-portrait-logo-detection lazy" data-src="/uploads/-/system/appearance/logo/1/gitlab.png" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" />
+<h1 class="gl-mb-3 gl-text-size-h2 md:gl-hidden">
+GitLab
+</h1>
+</div>
+
+<div class="js-non-oauth-login">
+</div>
+<div class="gl-mt-5 gl-text-center gl-flex gl-flex-col gl-gap-3 js-oauth-login">
+<form class="js-omniauth-form" method="post" action="/users/auth/saml"><button class="gl-button btn btn-block btn-md btn-default " data-testid="saml-login-button" type="submit"><span class="gl-button-text">
+<span class="gl-button-text">
+AcademicID
+</span>
+
+</span>
+
+</button><input type="hidden" name="authenticity_token" value="6hb9jhTV_h-M-DzNZF2ocSeXA3l_qRieYtme1byXOdYz8cwxrWku8Wqa7Z4zdBwoHIqoPFQA__RwwNXyCopBWA" autocomplete="off" /></form>
+<div class="gl-form-checkbox custom-control custom-checkbox">
+<input type="checkbox" name="js-remember-me-omniauth" id="js-remember-me-omniauth" class="custom-control-input" />
+<label class="custom-control-label" for="js-remember-me-omniauth"><span>Remember me
+</span></label>
+</div>
+</div>
+
+
+</div>
+</div>
+</div>
+</main>
+</div>
+<div class="gl-w-full gl-self-end">
+<div class="footer-container">
+<hr class="gl-m-0">
+<div class="container gl-py-5 gl-flex gl-justify-between gl-items-start">
+<div class="gl-hidden md:gl-flex gl-gap-5 gl-flex-wrap">
+<a href="/explore">Explore</a>
+<a href="/help">Help</a>
+<a href="https://about.gitlab.com">About GitLab</a>
+<a target="_blank" class="!gl-whitespace-nowrap" rel="noopener noreferrer" href="https://forum.gitlab.com">GitLab community forum</a>
+</div>
+<div class="js-language-switcher" data-locales="[{&quot;value&quot;:&quot;en&quot;,&quot;percentage&quot;:100,&quot;text&quot;:&quot;English&quot;},{&quot;value&quot;:&quot;ga_IE&quot;,&quot;percentage&quot;:99,&quot;text&quot;:&quot;Gaeilge&quot;},{&quot;value&quot;:&quot;ja&quot;,&quot;percentage&quot;:98,&quot;text&quot;:&quot;日本語&quot;},{&quot;value&quot;:&quot;zh_TW&quot;,&quot;percentage&quot;:97,&quot;text&quot;:&quot;繁體中文 (台灣)&quot;},{&quot;value&quot;:&quot;pt_BR&quot;,&quot;percentage&quot;:95,&quot;text&quot;:&quot;português (Brasil)&quot;},{&quot;value&quot;:&quot;it&quot;,&quot;percentage&quot;:95,&quot;text&quot;:&quot;italiano&quot;},{&quot;value&quot;:&quot;fr&quot;,&quot;percentage&quot;:95,&quot;text&quot;:&quot;français&quot;},{&quot;value&quot;:&quot;es&quot;,&quot;percentage&quot;:95,&quot;text&quot;:&quot;español&quot;},{&quot;value&quot;:&quot;zh_CN&quot;,&quot;percentage&quot;:94,&quot;text&quot;:&quot;简体中文&quot;},{&quot;value&quot;:&quot;ko&quot;,&quot;percentage&quot;:93,&quot;text&quot;:&quot;한국어&quot;},{&quot;value&quot;:&quot;tr_TR&quot;,&quot;percentage&quot;:92,&quot;text&quot;:&quot;Türkçe&quot;}]"></div>
+
+</div>
+</div>
+
+</div>
+
+</div>
+</body>
+</html>

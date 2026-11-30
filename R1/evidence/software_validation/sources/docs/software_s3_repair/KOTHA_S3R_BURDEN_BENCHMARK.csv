@@ -1,0 +1,19 @@
+workflow,phase,code_lines_written,commands,user_entered_fields,ui_actions,file_handoffs,outputs_produced,outputs_native,outputs_by_manual_code,rc,wall_median_s,rss_peak_mb,notes,source
+W1,repeat_use,19,1,70,0,1,3,"O1,O2,O6",,"[0, 0, 0, 0, 0]",11.97,482.1,"O6 robust MAP uses tau=0 RCT likelihood and MCMC (gMAP); O3,O4,O5,O7-O15 not produced natively","measured (measure_burden.py, 5 repeats after 1 warm-up)"
+W2,repeat_use,58,1,85,0,2,15,"O1,O2","O3,O4,O5,O6,O7,O8,O9,O10,O11,O12,O13,O14,O15","[0, 0, 0, 0, 0]",8.43,466.4,all O-items by hand-written code; Stage C/estimand typed into a JSON file,"measured (measure_burden.py, 5 repeats after 1 warm-up)"
+W4,repeat_use,0,1,123,0,1,15,O1-O15,,"[0, 0, 0, 0, 0]",0.84,98.2,job JSON (or CSV + form) holds the same inputs as W2's CSV+JSON; validate is optional,"measured (measure_burden.py, 5 repeats after 1 warm-up)"
+W3,repeat_use,0,0,123,5,1,15,O1-O15,,,0.469,,startup 5.77 s; main-thread JS heap 1.5 MB (worker not measurable); content-length sum 68951709 B; wall = file select to report shown,"measured (measure_burden.py, 5 repeats after 1 warm-up)"
+W5,repeat_use,0,1,123,4,2,15,O1-O15,,,1.434,,browser job -> kotha run -> browser import with recomputation; all 5 repeats verified: True,"measured (measure_burden.py, 5 repeats after 1 warm-up)"
+W1,initial_setup,,3,,,,,,,,,,"3 setup steps; software to install: 2; R 4.x; install.packages(c('bayesmeta','RBesT')) (RBesT needs a C++ toolchain / rstan)","measured (measure_burden.py, 5 repeats after 1 warm-up)"
+W2,initial_setup,,4,,,,,,,,,,"4 setup steps; software to install: 4; R 4.x; install.packages(c('bayesmeta','RBesT','jsonlite','digest'))","measured (measure_burden.py, 5 repeats after 1 warm-up)"
+W3,initial_setup,,1,,,,,,,,,,1 setup steps; software to install: 0; open the URL in a desktop browser; first load downloads the runtime,"measured (measure_burden.py, 5 repeats after 1 warm-up)"
+W4,initial_setup,,2,,,,,,,,,,"2 setup steps; software to install: 1; python -m venv; pip install kotha-<ver>.whl (NumPy, SciPy pulled in)","measured (measure_burden.py, 5 repeats after 1 warm-up)"
+W5,initial_setup,,3,,,,,,,,,,3 setup steps; software to install: 1; W3 + W4,"measured (measure_burden.py, 5 repeats after 1 warm-up)"
+DERIVED,"criterion: repeat-use code lines W3,W4 <= W2",,,,,,,,,,,,W2=58; W3=0; W4=0 -> met,protocol 2.4
+DERIVED,"criterion: repeat-use commands W3,W4 <= W2",,,,,,,,,,,,W2=1; W3=0; W4=1 -> met,protocol 2.4
+DERIVED,"criterion: initial setup steps W3,W4 <= 2 x W1",,,,,,,,,,,,W1=3 (limit 6); W3=1; W4=2 -> met,protocol 2.4
+DERIVED,sensitivity: W2 code reused (repeat lines = 0),,,,,,,,,,,,W2=0; W3=0; W4=0 -> criterion still met (ties),protocol 2.4
+DERIVED,user-entered fields (not a protocol criterion),,,,,,,,,,,,W2=85; W3/W4/W5=123: KOTHA requires MORE fields (35 per-source estimand fields + title + analysis_id + clinically_relevant_ratio),measured
+DERIVED,compute wall time ratio W2/W4,,,,,,,,,,,,"10.0 (R start-up + package load included; machine time, not user time)",measured
+DERIVED,mandatory human scientific decisions,,,,,,,,,,,,"identical in all workflows: choice of sources; target estimand (6 fields); per-source estimand/provenance; Stage C judgement, 5 reasons, uncertainty, assessor, date; interpretation",by construction
+DERIVED,failure recovery (invalid input),,,,,,,,,,,,"not measured by the burden driver; covered by CLI/Web error tests (exit 2, no traceback; validation errors listed) in the platform and adversarial records",protocol deviation (measure not implemented in the driver)

@@ -1,0 +1,13 @@
+source_id,field,quote,found_in_raw
+CORONA 2007,quote_hr,"0.95; 95% CI, 0.86 to 1.05",True
+CORONA 2007,quote_events,"728 patients and 759 patients, respectively, died",True
+GISSI-HF 2008,quote_hr,1.00 [95.5% CI 0.898-1.122],True
+GISSI-HF 2008,quote_events,657 (29%) patients died from any,True
+Mozaffarian 2004,quote_hr,"0.52, 95% confidence interval 0.30 to 0.89",True
+Mozaffarian 2004,quote_events,there were 413 deaths,True
+Go 2006,quote_hr,"0.76 [95% confidence interval, 0.72-0.80]",True
+Go 2006,quote_events,There were 8235 patients who died,True
+Foody 2006,quote_hr,"0.82; 95% CI, 0.79 to 0.85",True
+Anker 2006 (ELITE 2),quote_hr,"adjusted HR 0.66, 95% CI 0.47-0.93",True
+Anker 2006 (5 centres),quote_hr,"adjusted HR 0.58, 95% CI 0.44-0.77",True
+Horwich 2004,quote_hr,hazard ratio 0.41 95% confidence interval 0.18 to 0.94,True

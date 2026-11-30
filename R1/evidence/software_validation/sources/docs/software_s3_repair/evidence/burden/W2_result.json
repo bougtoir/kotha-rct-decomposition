@@ -1,0 +1,175 @@
+{
+  "primary": "rct_only",
+  "rct_only": {
+    "median": 0.97327338037217,
+    "lo": 0.618123982869923,
+    "hi": 1.53689685155087,
+    "P_lt_1": 0.625258799487698
+  },
+  "external": {
+    "m_E": -0.33975216499905,
+    "V_E": 0.0148187743514268,
+    "T2_E": 0.051137108005254
+  },
+  "conflict": {
+    "z": 1.27635573537086,
+    "p": 0.201829796130737
+  },
+  "stage_c": {
+    "judgement": "not_credible",
+    "reasons": {
+      "confounding": "nonrandomised statin use; healthy-user and indication bias plausible",
+      "treatment_definition": "time-varying, as-treated exposure (e.g. Mozaffarian 2004) vs randomised assignment",
+      "outcome": "all-cause death in all sources",
+      "population": "observational cohorts include patients unlike trial populations",
+      "negative_controls": "no negative-control outcomes available in the published aggregates"
+    },
+    "uncertainty": "high",
+    "assessor": "DEMONSTRATION ONLY (mirrors the R1 manuscript reasoning; not an independent expert judgement)",
+    "date": "2026-11-22"
+  },
+  "borrowing_label": "EXPLORATORY",
+  "fixed_alpha": [
+    {
+      "alpha": 0.1,
+      "median": 0.954849657014269,
+      "lo": 0.625543098170667,
+      "hi": 1.20840133951913,
+      "P_lt_1": 0.724614166366714,
+      "P_lt_085": 0.174769739827064
+    },
+    {
+      "alpha": 0.2,
+      "median": 0.940352056130379,
+      "lo": 0.622951123725803,
+      "hi": 1.13138581750487,
+      "P_lt_1": 0.790070085123471,
+      "P_lt_085": 0.219714584254924
+    },
+    {
+      "alpha": 0.3,
+      "median": 0.925973815604608,
+      "lo": 0.620204105615155,
+      "hi": 1.09173437328296,
+      "P_lt_1": 0.83985258335679,
+      "P_lt_085": 0.268374589735263
+    },
+    {
+      "alpha": 0.5,
+      "median": 0.89353782778343,
+      "lo": 0.616871272856988,
+      "hi": 1.04808449522087,
+      "P_lt_1": 0.909050878372878,
+      "P_lt_085": 0.373473445986323
+    },
+    {
+      "alpha": 0.7,
+      "median": 0.856510180594842,
+      "lo": 0.616049113706918,
+      "hi": 1.02146777525341,
+      "P_lt_1": 0.950555854753656,
+      "P_lt_085": 0.48104790122555
+    },
+    {
+      "alpha": 1,
+      "median": 0.810217596867937,
+      "lo": 0.61758056164159,
+      "hi": 0.991573905610146,
+      "P_lt_1": 0.981679435695874,
+      "P_lt_085": 0.6279672344199
+    }
+  ],
+  "npp": {
+    "median": 0.902917818286698,
+    "lo": 0.618344407099185,
+    "hi": 1.09520648850445,
+    "P_lt_1": 0.86822091824368,
+    "P_lt_085": 0.355061227640562
+  },
+  "robust_map": [
+    {
+      "w_vague": 0.2,
+      "median": 0.939007360726176,
+      "lo": 0.622119727774453,
+      "hi": 1.13807944924971,
+      "P_lt_1": 0.792796905596857,
+      "P_lt_085": 0.225391548502138,
+      "w_informative": 0.937833396835477
+    },
+    {
+      "w_vague": 0.5,
+      "median": 0.944146116872267,
+      "lo": 0.621843777805882,
+      "hi": 1.19109249763161,
+      "P_lt_1": 0.767275632121801,
+      "P_lt_085": 0.211149500847411,
+      "w_informative": 0.790420183241134
+    },
+    {
+      "w_vague": 0.8,
+      "median": 0.954902337739185,
+      "lo": 0.6211202339671,
+      "hi": 1.32127940321969,
+      "P_lt_1": 0.71445020173725,
+      "P_lt_085": 0.181670474353942,
+      "w_informative": 0.485295658005277
+    }
+  ],
+  "tipping_alpha": {
+    "0.975": 0.91,
+    "0.95": 0.7
+  },
+  "target_estimand": {
+    "population": "adults with chronic heart failure",
+    "treatment_contrast": "statin vs placebo/no statin",
+    "outcome": "all-cause death",
+    "follow_up": "approximately 1-4 years",
+    "effect_measure": "HR",
+    "estimand_type": "ITT"
+  },
+  "provenance": [
+    {
+      "label": "CORONA 2007",
+      "source_doi": "10.1056/NEJMoa0706201",
+      "source_locator": "PMID 17984166; quoted: 0.95; 95% CI, 0.86 to 1.05",
+      "verification_level": "full_text"
+    },
+    {
+      "label": "GISSI-HF 2008",
+      "source_doi": "10.1016/S0140-6736(08)61240-4",
+      "source_locator": "PMID 18757089; quoted: 1.00 [95.5% CI 0.898-1.122]",
+      "verification_level": "abstract"
+    },
+    {
+      "label": "Mozaffarian 2004",
+      "source_doi": "10.1016/j.amjcard.2004.01.039",
+      "source_locator": "PMID 15110204; quoted: 0.52, 95% confidence interval 0.30 to 0.89",
+      "verification_level": "full_text"
+    },
+    {
+      "label": "Go 2006",
+      "source_doi": "10.1001/jama.296.17.2105",
+      "source_locator": "PMID 17077375; quoted: 0.76 [95% confidence interval, 0.72-0.80]",
+      "verification_level": "abstract"
+    },
+    {
+      "label": "Foody 2006",
+      "source_doi": "10.1161/CIRCULATIONAHA.105.591446",
+      "source_locator": "PMID 16490817; quoted: 0.82; 95% CI, 0.79 to 0.85",
+      "verification_level": "abstract"
+    },
+    {
+      "label": "Anker 2006 (ELITE 2)",
+      "source_doi": "10.1016/j.ijcard.2006.03.057",
+      "source_locator": "PMID 16846656; quoted: adjusted HR 0.66, 95% CI 0.47-0.93",
+      "verification_level": "abstract"
+    },
+    {
+      "label": "Anker 2006 (5 centres)",
+      "source_doi": "10.1016/j.ijcard.2006.03.057",
+      "source_locator": "PMID 16846656; quoted: adjusted HR 0.58, 95% CI 0.44-0.77",
+      "verification_level": "abstract"
+    }
+  ],
+  "input_hash": "f868f2ba82ec8954b68cf48db6e3816d1df69cf2098f4f42f5f521858a3e7c5b"
+}

@@ -1,0 +1,59 @@
+{
+  "note": "Gate 2B scale audit (statins): consistent-scale sensitivity for the RCT-only analysis.\n\nAll statin inputs (RCT and observational) are published hazard ratios, so the borrowing analysis is on a\nsingle log-HR scale. This script checks whether the RCT-only conclusion depends on the HR scale by\nre-analysing the RCT arm-level death counts on the log-RR and log-OR scales (crude, cumulative incidence;\nignores censoring/follow-up). CORONA arm sizes are not stated in the PubMed abstract; they were verified against Lorgelly et al. 2010 (CORONA investigators, PMC2796144, Results and Table 1).\nObservational studies are NOT converted: no defensible HR->OR conversion exists for adjusted cohort HRs.",
+  "per_trial": {
+    "CORONA 2007": {
+      "status": "arm sizes verified against the primary report (NEJM 2007, p.2253 and Table 1) and Lorgelly et al. 2010 (PMC2796144, Table 1)",
+      "risk_trt": 0.28957836117740654,
+      "risk_ctl": 0.3039647577092511,
+      "RR": {
+        "ratio": 0.9526708403952361,
+        "lo": 0.8748010213378032,
+        "hi": 1.0374721885342928,
+        "p_two_sided": 0.2650962971371933
+      },
+      "OR": {
+        "ratio": 0.9333787753379749,
+        "lo": 0.8268070029333877,
+        "hi": 1.0536871787013713,
+        "p_two_sided": 0.2650422279724004
+      }
+    },
+    "GISSI-HF 2008": {
+      "status": "verified against PubMed abstract",
+      "risk_trt": 0.287527352297593,
+      "risk_ctl": 0.28134556574923547,
+      "RR": {
+        "ratio": 1.0219722195794883,
+        "lo": 0.9322040084437736,
+        "hi": 1.120384817198757,
+        "p_two_sided": 0.6431210313514923
+      },
+      "OR": {
+        "ratio": 1.0308393868176478,
+        "lo": 0.9065532946718389,
+        "hi": 1.1721647780225022,
+        "p_two_sided": 0.6431129271174665
+      }
+    }
+  },
+  "pooled_common_effect": {
+    "log_HR (published)": {
+      "ratio": 0.9725152709957819,
+      "lo": 0.9035369905319045,
+      "hi": 1.046759526428711,
+      "p_two_sided": 0.45779731120743805
+    },
+    "log_RR (crude counts)": {
+      "ratio": 0.9841145152092422,
+      "lo": 0.9244709060603236,
+      "hi": 1.0476061201025255,
+      "p_two_sided": 0.615672684618768
+    },
+    "log_OR (crude counts)": {
+      "ratio": 0.9780816956710893,
+      "lo": 0.8955298517287317,
+      "hi": 1.068243343937812,
+      "p_two_sided": 0.6222906816064325
+    }
+  }
+}

@@ -1,0 +1,29 @@
+== fresh venv 2026-11-22T06:51:08Z Python 3.10.12
+kotha @ file:///home/ubuntu/repos/wip/rct-decomposition/R1/kotha_pkg/dist/kotha-0.1.0-py3-none-any.whl
+numpy==2.2.6
+scipy==1.15.3
+kotha 0.1.0
+errors: 0
+warnings: 0
+RCT-only median ratio 0.974 (0.619-1.535); borrowing status: exploratory
+wrote /tmp/tmp.8MYAgewhoc/statins_r.json
+integrity check passed (does not verify correctness)
+statins wheel-vs-example max_abs_diff 0 input_hash_equal True engine 7b7d07f4bf6e2983 commit fc5753d4bcc0 dirty False path python-cli
+errors: 0
+warnings: 0
+RCT-only median ratio 1.041 (0.652-1.630); borrowing status: exploratory
+wrote /tmp/tmp.8MYAgewhoc/magnesium_r.json
+integrity check passed (does not verify correctness)
+magnesium wheel-vs-example max_abs_diff 0 input_hash_equal True engine 7b7d07f4bf6e2983 commit fc5753d4bcc0 dirty False path python-cli
+errors: 0
+warnings: 0
+RCT-only median ratio 0.973 (0.618-1.538); borrowing status: supported_by_recorded_design_judgement
+wrote /tmp/tmp.8MYAgewhoc/synthetic_credible_r.json
+integrity check passed (does not verify correctness)
+synthetic_credible wheel-vs-example max_abs_diff 0 input_hash_equal True engine 7b7d07f4bf6e2983 commit fc5753d4bcc0 dirty False path python-cli
+errors: 0
+warnings: 0
+RCT-only median ratio 0.973 (0.618-1.538); borrowing status: exploratory
+wrote /tmp/tmp.8MYAgewhoc/synthetic_not_credible_r.json
+integrity check passed (does not verify correctness)
+synthetic_not_credible wheel-vs-example max_abs_diff 0 input_hash_equal True engine 7b7d07f4bf6e2983 commit fc5753d4bcc0 dirty False path python-cli

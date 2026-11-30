@@ -1,0 +1,7 @@
+(a) integrity (schema, version, IDs, SHA-256): PASS
+(b) recomputation with this build's engine: MISMATCH
+(c) original job: NOT CHECKED (no separate job supplied). The inputs, including the Stage C record, are taken from the file itself and could have been edited before recomputation.
+Not verified: who produced the file, its runtime/build metadata and timestamp, and whether the analysis or the Stage C judgement is scientifically valid.
+  E_RECOMPUTE                software.kotha_version: value (file "'0.1.0'", recomputed "'0.2.0rc1'")
+NOT VERIFIED
+rc=3

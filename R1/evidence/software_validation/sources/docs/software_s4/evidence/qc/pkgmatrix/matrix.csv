@@ -1,0 +1,9 @@
+python,artifact,install_rc,numpy,scipy,version_out,pytest_summary,build_tests,cli_run_rc,cli_verify_rc,cli_report_rc,forged_rcs_no_job,F10_with_job_rc,missing_file_rc,bad_json_rc,traceback_seen,jp_cp1252_run_rc,jp_cp1252_files,bom_validate_rc,result_numeric_maxabs_vs_example
+python3.10,wheel,0,2.2.6,1.15.3,"kotha 0.2.0rc1","61 passed in 27.47s","4 passed in 0.03s",0,0,0,"F0=3 F10=0 F1=3 F2=3 F3=3 F4=3 F5=3 F6=3 F7=3 F8=3 F9=3 G1=0 G2=0 ",3,2,2,0,0,2,0,0
+python3.10,sdist,0,2.2.6,1.15.3,"kotha 0.2.0rc1","61 passed in 18.81s","4 passed in 0.01s",0,0,0,"F0=3 F10=0 F1=3 F2=3 F3=3 F4=3 F5=3 F6=3 F7=3 F8=3 F9=3 G1=0 G2=0 ",3,2,2,0,0,2,0,0
+python3.11,wheel,0,2.4.6,1.17.1,"kotha 0.2.0rc1","61 passed in 28.03s","4 passed in 0.03s",0,0,0,"F0=3 F10=0 F1=3 F2=3 F3=3 F4=3 F5=3 F6=3 F7=3 F8=3 F9=3 G1=0 G2=0 ",3,2,2,0,0,2,0,2.22e-15
+python3.11,sdist,0,2.4.6,1.17.1,"kotha 0.2.0rc1","61 passed in 34.98s","4 passed in 0.01s",0,0,0,"F0=3 F10=0 F1=3 F2=3 F3=3 F4=3 F5=3 F6=3 F7=3 F8=3 F9=3 G1=0 G2=0 ",3,2,2,0,0,2,0,2.22e-15
+python3.12,wheel,0,2.5.5,1.18.1,"kotha 0.2.0rc1","61 passed in 34.55s","4 passed in 0.03s",0,0,0,"F0=3 F10=0 F1=3 F2=3 F3=3 F4=3 F5=3 F6=3 F7=3 F8=3 F9=3 G1=0 G2=0 ",3,2,2,0,0,2,0,2.22e-15
+python3.12,sdist,0,2.5.5,1.18.1,"kotha 0.2.0rc1","61 passed in 27.20s","4 passed in 0.02s",0,0,0,"F0=3 F10=0 F1=3 F2=3 F3=3 F4=3 F5=3 F6=3 F7=3 F8=3 F9=3 G1=0 G2=0 ",3,2,2,0,0,2,0,2.22e-15
+python3.13,wheel,0,2.5.5,1.18.1,"kotha 0.2.0rc1","61 passed in 43.89s","4 passed in 0.03s",0,0,0,"F0=3 F10=0 F1=3 F2=3 F3=3 F4=3 F5=3 F6=3 F7=3 F8=3 F9=3 G1=0 G2=0 ",3,2,2,0,0,2,0,2.22e-15
+python3.13,sdist,0,2.5.5,1.18.1,"kotha 0.2.0rc1","61 passed in 40.33s","4 passed in 0.03s",0,0,0,"F0=3 F10=0 F1=3 F2=3 F3=3 F4=3 F5=3 F6=3 F7=3 F8=3 F9=3 G1=0 G2=0 ",3,2,2,0,0,2,0,2.22e-15

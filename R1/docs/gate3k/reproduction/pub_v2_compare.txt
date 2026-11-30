@@ -1,0 +1,30 @@
+files in tag 1331 after run 1344 new ['R1/.pytest_cache/.gitignore', 'R1/.pytest_cache/CACHEDIR.TAG', 'R1/.pytest_cache/README.md', 'R1/.pytest_cache/v/cache/nodeids', 'R1/code/__pycache__/empirical_R1.cpython-310.pyc', 'R1/code/__pycache__/figures_R1.cpython-310.pyc', 'R1/code/__pycache__/kotha_borrow.cpython-310.pyc', 'R1/code/__pycache__/scale_audit_R1.cpython-310.pyc', 'R1/code/__pycache__/sim_stagec_R1.cpython-310.pyc', 'R1/code/__pycache__/simulation_R1.cpython-310.pyc', 'R1/code/__pycache__/supp_tables_R1.cpython-310.pyc', 'R1/results/sim_summary_log_R1.txt', 'R1/tests/__pycache__/test_kotha_borrow.cpython-310-pytest-9.2.0.pyc'] removed []
+byte-identical 1308 differing 23
+R1/figures/Fig2_R1_populations_event_rates.pdf | semantic-identical (PDF CreationDate only)
+R1/figures/Fig3_R1_power_information.pdf | semantic-identical (PDF CreationDate only)
+R1/figures/Fig4_R1_forest_borrowing.pdf | semantic-identical (PDF CreationDate only)
+R1/figures/Fig5_R1_tipping_point.pdf | semantic-identical (PDF CreationDate only)
+R1/figures/Fig6_R1_simulation_main.pdf | semantic-identical (PDF CreationDate only)
+R1/figures/Fig7_R1_simulation_underserved.pdf | semantic-identical (PDF CreationDate only)
+R1/manuscript/figures/Figure1.pdf | semantic-identical (PDF CreationDate only)
+R1/manuscript/figures/Figure2.pdf | semantic-identical (PDF CreationDate only)
+R1/manuscript/figures/Figure3.pdf | semantic-identical (PDF CreationDate only)
+R1/manuscript/figures/Figure4.pdf | semantic-identical (PDF CreationDate only)
+R1/manuscript/figures/Figure5.pdf | semantic-identical (PDF CreationDate only)
+R1/manuscript/figures/Figure6.pdf | semantic-identical (PDF CreationDate only)
+R1/manuscript/figures/FigureS1.pdf | semantic-identical (PDF CreationDate only)
+R1/manuscript/figures/FigureS2.pdf | semantic-identical (PDF CreationDate only)
+R1/manuscript/figures/FigureS3.pdf | semantic-identical (PDF CreationDate only)
+R1/manuscript/figures/FigureS4.pdf | semantic-identical (PDF CreationDate only)
+R1/manuscript/out/KOTHA_JBS_R1_COVER_LETTER.docx | semantic-identical (only docProps/core.xml)
+R1/manuscript/out/KOTHA_JBS_R1_MAIN_FIGURES.pptx | semantic-identical (only )
+R1/manuscript/out/KOTHA_JBS_R1_MAIN_TABLES.docx | semantic-identical (only docProps/core.xml)
+R1/manuscript/out/KOTHA_JBS_R1_MANUSCRIPT.docx | semantic-identical (only docProps/core.xml)
+R1/manuscript/out/KOTHA_JBS_R1_RESPONSE_TO_REVIEWERS.docx | semantic-identical (only docProps/core.xml)
+R1/manuscript/out/KOTHA_JBS_R1_SUPPLEMENTARY_MATERIAL.docx | semantic-identical (only docProps/core.xml)
+R1/manuscript/out/KOTHA_JBS_R1_TITLE_PAGE.docx | semantic-identical (only docProps/core.xml)
+R1/code/kotha_borrow.py 7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef
+R1/results/numerical_ledger_R1.json 291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0
+R1/results/software_evaluation_ledger_R1.json a716c07d3f9aae166d70e621bb371cd88f0df123f6abb88215bed6568177575c
+R1/kotha_pkg/src/kotha/_engine/kotha_borrow.py 7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef
+ALL_SEMANTIC_OK True

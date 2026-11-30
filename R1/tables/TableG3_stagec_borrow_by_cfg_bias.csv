@@ -1,0 +1,19 @@
+method,cfg,-0.25,-0.1,0.0
+Fixed PP a=0.3,M,1.0,1.0,1.0
+Fixed PP a=0.3,U,1.0,1.0,1.0
+Fixed PP a=0.3,X,1.0,1.0,1.0
+KOTHA with Stage C,M,0.002375,0.1955,0.652625
+KOTHA with Stage C,U,0.00125,0.071875,0.323875
+KOTHA with Stage C,X,0.0,0.0,0.0
+KOTHA with Stage C (NCO only),M,0.002375,0.1955,0.652625
+KOTHA with Stage C (NCO only),U,0.00125,0.071875,0.323875
+KOTHA with Stage C (NCO only),X,0.0015,0.143125,0.6619999999999999
+KOTHA without Stage C,M,0.62725,0.94425,0.996
+KOTHA without Stage C,U,0.194125,0.396125,0.5315
+KOTHA without Stage C,X,0.31275,0.60725,0.86825
+Robust MAP + Stage C,M,0.0055,0.20550000000000002,0.6555
+Robust MAP + Stage C,U,0.005875,0.182875,0.601125
+Robust MAP + Stage C,X,0.0,0.0,0.0
+Robust MAP w=0.5,M,1.0,1.0,1.0
+Robust MAP w=0.5,U,1.0,1.0,1.0
+Robust MAP w=0.5,X,1.0,1.0,1.0

@@ -1,0 +1,175 @@
+Python 3.10.12
++ '[' -z 1 ']'
++ return
++ set -euo pipefail
+++ dirname run_public_R1.sh
++ cd .
++ python3 code/empirical_R1.py
++ python3 code/design_illustration_R1.py
++ '[' -z 1 ']'
++ python3 code/tables_R1.py
+tables: ['TableG3_design_borrowing_cap.csv', 'TableG3_design_stratum_precision.csv', 'TableG3_stagec_borrow_by_cfg_bias.csv', 'TableG3_stagec_borrow_by_cfg_bias.md', 'TableG3_stagec_borrow_frequency.csv', 'TableG3_stagec_borrow_frequency.md', 'TableG3_stagec_operating_characteristics.csv', 'TableG3_stagec_summary_by_method.csv', 'TableG3_stagec_summary_by_method.md', 'TableG3_stagec_verdicts_by_validity.csv', 'TableG3_stagec_verdicts_by_validity.md', 'TableR1_1a_statin_inputs.csv', 'TableR1_1a_statin_inputs.md', 'TableR1_1b_magnesium_inputs.csv', 'TableR1_1b_magnesium_inputs.md', 'TableR1_2_magnesium_borrowing.csv', 'TableR1_2_magnesium_borrowing.md', 'TableR1_2_statins_borrowing.csv', 'TableR1_2_statins_borrowing.md', 'TableR1_2c_magnesium_sets.csv', 'TableR1_2c_magnesium_sets.md', 'TableR1_3_simulation_operating_characteristics.csv', 'TableR1_3a_verdict_counts.csv', 'TableR1_3a_verdict_counts.md', 'TableR1_3b_verdict_by_validity.csv', 'TableR1_3b_verdict_by_validity.md', 'TableR1_3c_summary_by_method.csv', 'TableR1_3c_summary_by_method.md', 'TableR1_3d_kotha_decisions.csv', 'TableR1_3d_kotha_decisions.md', 'TableR1_3e_underserved.csv', 'TableR1_3e_underserved.md', 'TableR1_4_design_illustration.csv', 'TableR1_4_design_illustration.md', 'TableR1_4b_subgroup_precision.csv', 'TableR1_4b_subgroup_precision.md', 'TableS_posthoc_ce_comparators.csv', 'TableS_posthoc_ce_comparators.md', 'TableS_posthoc_ce_verdicts.csv', 'TableS_posthoc_ce_verdicts.md']
+ledger rows 63
++ python3 code/sim_summary_R1.py
++ '[' -z 1 ']'
++ python3 code/scale_audit_R1.py
+{
+  "log_HR (published)": {
+    "ratio": 0.9725152709957819,
+    "lo": 0.9035369905319045,
+    "hi": 1.046759526428711,
+    "p_two_sided": 0.45779731120743805
+  },
+  "log_RR (crude counts)": {
+    "ratio": 0.9841145152092422,
+    "lo": 0.9244709060603236,
+    "hi": 1.0476061201025255,
+    "p_two_sided": 0.615672684618768
+  },
+  "log_OR (crude counts)": {
+    "ratio": 0.9780816956710893,
+    "lo": 0.8955298517287317,
+    "hi": 1.068243343937812,
+    "p_two_sided": 0.6222906816064325
+  }
+}
+CORONA 2007 {'RR': 0.9527, 'OR': 0.9334} arm sizes verified against the primary report (NEJM 2007, p.2253 and Table 1) and Lorgelly et al. 2010 (PMC2796144, Table 1)
+GISSI-HF 2008 {'RR': 1.022, 'OR': 1.0308} verified against PubMed abstract
++ '[' -z 1 ']'
++ python3 code/stagec_summary_R1.py
+                          method  max_t1e  min_coverage  max_abs_bias  valid_uninf_mean_rmse  valid_uninf_mean_rmse_ratio_vs_rmap  valid_uninf_mean_rmse_rct  harmful_borrow_freq  beneficial_borrow_freq  beneficial_borrow_freq_rho1
+0                 Fixed PP a=0.3    0.918         0.081         0.321                  0.072                                0.496                       0.28                1.000                   1.000                        1.000
+1             KOTHA with Stage C    0.001         0.028         0.334                  0.221                                1.436                       0.28                0.039                   0.488                        0.490
+2  KOTHA with Stage C (NCO only)    0.010         0.028         0.334                  0.221                                1.436                       0.28                0.154                   0.488                        0.490
+3          KOTHA without Stage C    0.033         0.032         0.329                  0.177                                1.114                       0.28                0.564                   0.764                        0.764
+4           Robust MAP + Stage C    0.001         0.028         0.333                  0.211                                1.382                       0.28                0.057                   0.628                        0.631
+5               Robust MAP w=0.5    0.033         0.464         0.301                  0.156                                1.000                       0.28                1.000                   1.000                        1.000
+verdict                         method  valid  harms  helps  no clear difference
+0                       Fixed PP a=0.3  False     36     20                    0
+1                       Fixed PP a=0.3   True      4     12                    0
+2                   KOTHA with Stage C  False     16      4                   36
+3                   KOTHA with Stage C   True      8      8                    0
+4        KOTHA with Stage C (NCO only)  False     16     12                   28
+5        KOTHA with Stage C (NCO only)   True      8      8                    0
+6                KOTHA without Stage C  False     20     26                   10
+7                KOTHA without Stage C   True      7      9                    0
+8                 Robust MAP + Stage C  False     16      4                   36
+9                 Robust MAP + Stage C   True      4     12                    0
+10                    Robust MAP w=0.5  False      8     44                    4
+11                    Robust MAP w=0.5   True      4     12                    0
+rho                         method  valid    0.5    1.0
+0                   Fixed PP a=0.3  False  1.000  1.000
+1                   Fixed PP a=0.3   True  1.000  1.000
+2               KOTHA with Stage C  False  0.068  0.009
+3               KOTHA with Stage C   True  0.487  0.490
+4    KOTHA with Stage C (NCO only)  False  0.199  0.109
+5    KOTHA with Stage C (NCO only)   True  0.487  0.490
+6            KOTHA without Stage C  False  0.566  0.563
+7            KOTHA without Stage C   True  0.763  0.764
+8             Robust MAP + Stage C  False  0.100  0.014
+9             Robust MAP + Stage C   True  0.626  0.631
+10                Robust MAP w=0.5  False  1.000  1.000
+11                Robust MAP w=0.5   True  1.000  1.000
+obs_bias                         method  cfg  -0.25   -0.1    0.0
+0                        Fixed PP a=0.3    M  1.000  1.000  1.000
+1                        Fixed PP a=0.3    U  1.000  1.000  1.000
+2                        Fixed PP a=0.3    X  1.000  1.000  1.000
+3                    KOTHA with Stage C    M  0.002  0.196  0.653
+4                    KOTHA with Stage C    U  0.001  0.072  0.324
+5                    KOTHA with Stage C    X  0.000  0.000  0.000
+6         KOTHA with Stage C (NCO only)    M  0.002  0.196  0.653
+7         KOTHA with Stage C (NCO only)    U  0.001  0.072  0.324
+8         KOTHA with Stage C (NCO only)    X  0.002  0.143  0.662
+9                 KOTHA without Stage C    M  0.627  0.944  0.996
+10                KOTHA without Stage C    U  0.194  0.396  0.532
+11                KOTHA without Stage C    X  0.313  0.607  0.868
+12                 Robust MAP + Stage C    M  0.006  0.206  0.656
+13                 Robust MAP + Stage C    U  0.006  0.183  0.601
+14                 Robust MAP + Stage C    X  0.000  0.000  0.000
+15                     Robust MAP w=0.5    M  1.000  1.000  1.000
+16                     Robust MAP w=0.5    U  1.000  1.000  1.000
+17                     Robust MAP w=0.5    X  1.000  1.000  1.000
++ python3 code/two_worlds_R1.py
+RCT-only                         mean +0.0040 biasA +0.0040 biasB +0.2540 sum|bias| 0.2579
+Fixed PP a=0.3                   mean -0.1032 biasA -0.1032 biasB +0.1468 sum|bias| 0.2500
+Robust MAP w=0.5                 mean -0.0532 biasA -0.0532 biasB +0.1968 sum|bias| 0.2500
+KOTHA without Stage C            mean -0.0390 biasA -0.0390 biasB +0.2110 sum|bias| 0.2500
+KOTHA with Stage C               mean -0.0390 biasA -0.0390 biasB +0.2110 sum|bias| 0.2500
+KOTHA with Stage C (NCO only)    mean -0.0390 biasA -0.0390 biasB +0.2110 sum|bias| 0.2500
+Robust MAP + Stage C             mean -0.0532 biasA -0.0532 biasB +0.1968 sum|bias| 0.2500
++ python3 code/design_prospective_R1.py
+{
+ "lam_R_per_100py": 8.840876899985203,
+ "lam_U_per_100py": 27.55353926212556,
+ "horizon_years": 3.0,
+ "N_total": 9585,
+ "HR_U": 0.85,
+ "D_req_U": 1188.6657793682664,
+ "N_U_req": 2227.676223932597,
+ "V_E": 0.014790568123966855,
+ "ext_event_equiv_alpha1_nobias": 270.44262035603225,
+ "ext_event_cap_bmax010": 161.3516874642702,
+ "ext_event_cap_bmax005": 231.33999827660423
+}
+   HR_R  HR_U  delta_logHR  U_share      N_U  events_U  events_R  se_logHR_U  power_U  mdd_interaction_logHR  power_interaction
+0  0.85  0.85        0.000     0.10   958.50   511.446  1875.421       0.088    0.451                  0.280                NaN
+1  0.85  0.85        0.000     0.25  2396.25  1278.615  1562.851       0.056    0.828                  0.211                NaN
+2  0.85  0.85        0.000     0.50  4792.50  2557.230  1041.900       0.040    0.984                  0.206                NaN
+3  0.85  0.85        0.000     1.00  9585.00  5114.460     0.000       0.028    1.000                    NaN                NaN
+4  0.97  0.85       -0.132     0.10   958.50   511.446  1983.266       0.088    0.451                  0.278              0.265
+5  0.97  0.85       -0.132     0.25  2396.25  1278.615  1652.722       0.056    0.828                  0.209              0.426
+6  0.97  0.85       -0.132     0.50  4792.50  2557.230  1101.815       0.040    0.984                  0.202              0.449
+7  0.97  0.85       -0.132     1.00  9585.00  5114.460     0.000       0.028    1.000                    NaN                NaN
+    b_max  alpha  external_event_equivalent  randomized_U_events_needed  randomized_U_N_needed
+0     0.0    0.0                        0.0                      1188.7                 2227.7
+1     0.0    0.2                       67.6                      1121.1                 2101.0
+2     0.0    0.5                      135.2                      1053.4                 1974.3
+3     0.0    1.0                      270.4                       918.2                 1720.8
+4     0.0    0.0                        0.0                      1188.7                 2227.7
+5     0.0    0.2                       57.8                      1130.8                 2119.3
+6     0.0    0.5                      115.7                      1073.0                 2010.9
+7     0.0    1.0                      231.3                       957.3                 1794.1
+8     0.1    0.0                        0.0                      1188.7                 2227.7
+9     0.1    0.2                       40.3                      1148.3                 2152.1
+10    0.1    0.5                       80.7                      1108.0                 2076.5
+11    0.1    1.0                      161.4                      1027.3                 1925.3
+12    0.2    0.0                        0.0                      1188.7                 2227.7
+13    0.2    0.2                       12.9                      1175.7                 2203.4
+14    0.2    0.5                       25.9                      1162.8                 2179.2
+15    0.2    1.0                       51.8                      1136.9                 2130.7
++ python3 code/mozaffarian_sensitivity_R1.py
+                                  mozaffarian_input  moz_hr  moz_lo  moz_hi  k_obs    ext_HR  compat_p   rMAP_HR   rMAP_lo   rMAP_hi  rMAP_P_lt_1  rMAP_weight_informative  tipping_alpha_975
+0        primary: PS-stratified HR 0.52 (0.30-0.89)    0.52    0.30    0.89      5  0.711941  0.347126  0.944638  0.622030  1.190760     0.766606                 0.790270               0.91
+1  model 2 extensively adjusted HR 0.44 (0.26-0.75)    0.44    0.26    0.75      5  0.692462  0.348740  0.948643  0.611789  1.212187     0.748479                 0.778494                NaN
+2           Cox adjusted for PS HR 0.43 (0.25-0.72)    0.43    0.25    0.72      5  0.689440  0.349634  0.949241  0.610435  1.215660     0.745732                 0.776642                NaN
+3              model 1 adjusted HR 0.38 (0.23-0.65)    0.38    0.23    0.65      5  0.670706  0.356713  0.952568  0.603248  1.237011     0.730158                 0.764822                NaN
+4                               Mozaffarian removed     NaN     NaN     NaN      4  0.732505  0.403895  0.949033  0.635504  1.197474     0.751775                 0.806096                NaN
++ python3 code/gate3g_source_ledger_R1.py
+category
+SECONDARY VERIFIED    21
+ABSTRACT VERIFIED      7
+FULL-TEXT VERIFIED     2
++ python3 code/numerical_ledger_R1.py
+869 entries -> <local> 291aca4a0d47deea
++ python3 code/software_ledger_R1.py
+39 entries
+{'swb_w1_lines': '19', 'swb_w1_fields': '70', 'swb_w1_outputs': '3', 'swb_w2_lines': '58', 'swb_w2_fields': '85', 'swb_w2_outputs': '15', 'swb_w4_lines': '0', 'swb_w4_fields': '123', 'swb_w4_outputs': '15', 'swb_w3_lines': '0', 'swb_w3_fields': '123', 'swb_w3_outputs': '15', 'swb_w5_lines': '0', 'swb_w5_fields': '123', 'swb_w5_outputs': '15', 'swb_w1_setup': '3', 'swb_w2_setup': '4', 'swb_w3_setup': '1', 'swb_w4_setup': '2', 'swb_w5_setup': '3', 'swb_n_outputs': '15', 'swn_total': '4,477', 'swn_fail': '13', 'swn_cases': '11', 'swn_h401_n': '1,331', 'swn_h401_fail': '0', 'swn_hquad_n': '1,331', 'swn_hquad_fail': '2', 'swn_metafor_n': '33', 'swn_metafor_fail': '0', 'swn_bm_n': '132', 'swn_bm_fail': '2', 'swn_rb_n': '264', 'swn_rb_fail': '9', 'swn_web_n': '1,386', 'swn_web_fail': '0', 'swn_web_profiles': '6', 'swn_hquad_fail_cases': 'N5_extreme', 'sw_release_version': '0.2.0rc1'}
++ python3 code/public_evidence_R1.py
+CHECK PASS 737 files; 4477 comparisons; 13 FAIL rows; mismatched: []
++ python3 code/figures_ms_R1.py
+['Figure1.pdf', 'Figure1.png', 'Figure2.pdf', 'Figure2.png', 'Figure3.pdf', 'Figure3.png', 'Figure4.pdf', 'Figure4.png', 'Figure5.pdf', 'Figure5.png', 'Figure6.pdf', 'Figure6.png', 'FigureS1.pdf', 'FigureS1.png', 'FigureS2.pdf', 'FigureS2.png', 'FigureS3.pdf', 'FigureS3.png', 'FigureS4.pdf', 'FigureS4.png']
++ python3 code/build_ms_R1.py
+cited 53 uncited []
++ python3 code/pptx_R1.py
+pptx 10
++ python3 code/audit_ms_R1.py
++ python3 code/audit_docs_R1.py
+ledger identical True labels 53 missing [] sorted True refs 53 doi 53
++ python3 code/figures_R1.py
+figures written: ['Fig1_R1_workflow.png', 'Fig2_R1_populations_event_rates.pdf', 'Fig2_R1_populations_event_rates.png', 'Fig3_R1_power_information.pdf', 'Fig3_R1_power_information.png', 'Fig4_R1_forest_borrowing.pdf', 'Fig4_R1_forest_borrowing.png', 'Fig5_R1_tipping_point.pdf', 'Fig5_R1_tipping_point.png', 'Fig6_R1_simulation_main.pdf', 'Fig6_R1_simulation_main.png', 'Fig7_R1_simulation_underserved.pdf', 'Fig7_R1_simulation_underserved.png']
++ python3 code/figures_R1.py --sim
+figures written: ['Fig1_R1_workflow.png', 'Fig2_R1_populations_event_rates.pdf', 'Fig2_R1_populations_event_rates.png', 'Fig3_R1_power_information.pdf', 'Fig3_R1_power_information.png', 'Fig4_R1_forest_borrowing.pdf', 'Fig4_R1_forest_borrowing.png', 'Fig5_R1_tipping_point.pdf', 'Fig5_R1_tipping_point.png', 'Fig6_R1_simulation_main.pdf', 'Fig6_R1_simulation_main.png', 'Fig7_R1_simulation_underserved.pdf', 'Fig7_R1_simulation_underserved.png']
++ python3 -m pytest -q tests
+......                                                                   [100%]
+6 passed in 0.32s
+EXIT 0

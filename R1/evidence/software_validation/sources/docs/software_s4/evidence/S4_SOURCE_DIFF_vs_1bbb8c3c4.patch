@@ -1,0 +1,775 @@
+diff --git a/rct-decomposition/R1/.gitattributes b/rct-decomposition/R1/.gitattributes
+new file mode 100644
+index 000000000..7f737b8ab
+--- /dev/null
++++ b/rct-decomposition/R1/.gitattributes
+@@ -0,0 +1,16 @@
++# Hash-sensitive KOTHA files must keep LF on every platform (e.g. Git for Windows core.autocrlf=true):
++# the frozen engine and numerical ledger are identified by byte-level SHA-256.
++code/*.py text eol=lf
++results/*.json text eol=lf
++kotha_pkg/src/** text eol=lf
++kotha_pkg/examples/** text eol=lf
++kotha_pkg/tests/** text eol=lf
++kotha_pkg/pyproject.toml text eol=lf
++kotha_pkg/README.md text eol=lf
++kotha_pkg/LICENSE text eol=lf
++webapp/build.py text eol=lf
++webapp/src/** text eol=lf
++webapp/third_party/** text eol=lf
++# Raw acquired files and their ledgers are stored byte-for-byte (SHA-256 recorded in the acquisition ledgers).
++data/raw/software_s2/** -text
++data/raw/software_s4/** -text
+diff --git a/rct-decomposition/R1/kotha_pkg/CHANGELOG.md b/rct-decomposition/R1/kotha_pkg/CHANGELOG.md
+new file mode 100644
+index 000000000..5623838ac
+--- /dev/null
++++ b/rct-decomposition/R1/kotha_pkg/CHANGELOG.md
+@@ -0,0 +1,28 @@
++# Changelog
++
++Versions below are development and candidate versions. None has been published (no PyPI/TestPyPI upload,
++no public repository, no GitHub Pages deployment, no DOI).
++
++## 0.2.0rc1 — S4 release candidate (unpublished)
++
++Engine and numbers unchanged: `kotha/_engine/kotha_borrow.py` SHA-256 `7b7d07f4…a2e7ef`; the R1 869-entry
++numerical ledger is byte-identical. Example results were regenerated only to carry the new version string
++(maximum numeric difference 0).
++
++- Line endings: `R1/.gitattributes` keeps the frozen engine, numerical ledger, package sources, examples
++  and web sources LF on every platform (Git for Windows `core.autocrlf=true` previously changed the engine
++  hash). Raw acquisition files are stored byte-for-byte (`-text`).
++- CLI: a console that cannot encode a character (PowerShell 5.1, cp1252) no longer turns a successful
++  `kotha run` into exit 1; unencodable characters are printed as `\uXXXX`. Files keep their real UTF-8 names.
++- Job files with a UTF-8 byte-order mark (Notepad, PowerShell 5.1 `Set-Content -Encoding UTF8`) are
++  accepted; the parsed job and its input hash are identical to the file without the BOM.
++- Web build: manifest and zip keys use `/` on every OS (Windows build stopped with `KeyError`).
++- Web build: `--runtime-dir DIR` accepts Pyodide files downloaded by the user; every file is still checked
++  against the ledger SHA-256. `--fetch-runtime` keeps TLS verification on and explains the alternative
++  when certificate verification fails.
++- Results produced by 0.1.0 are reported as NOT VERIFIED by 0.2.0rc1 (`software.kotha_version` differs);
++  re-run the job with the installed version.
++
++## 0.1.0 — S2/S3-R development version (unpublished)
++
++Package, CLI, static Pyodide web app on the frozen R1 engine; result import verified by recomputation (S3-R).
+diff --git a/rct-decomposition/R1/kotha_pkg/CITATION.cff b/rct-decomposition/R1/kotha_pkg/CITATION.cff
+index d04e522d7..81fb8c599 100644
+--- a/rct-decomposition/R1/kotha_pkg/CITATION.cff
++++ b/rct-decomposition/R1/kotha_pkg/CITATION.cff
+@@ -1,7 +1,7 @@
+ cff-version: 1.2.0
+ message: "Unreleased development version; cite the accompanying article when available."
+ title: "KOTHA: RCT-anchored conditional borrowing workflow"
+-version: 0.1.0
++version: 0.2.0rc1
+ authors:
+   - family-names: Onishi
+     given-names: Tatsuki
+diff --git a/rct-decomposition/R1/kotha_pkg/README.md b/rct-decomposition/R1/kotha_pkg/README.md
+index 62fb0a25c..654289517 100644
+--- a/rct-decomposition/R1/kotha_pkg/README.md
++++ b/rct-decomposition/R1/kotha_pkg/README.md
+@@ -1,4 +1,4 @@
+-# kotha (0.1.0, unreleased development version)
++# kotha (0.2.0rc1, release candidate — not published)
+ 
+ **Research use only. Not validated for individual treatment decisions.**
+ 
+@@ -26,7 +26,7 @@ hash-sealed job/result files.
+ ```
+ python -m venv .venv
+ # Linux/macOS: source .venv/bin/activate     Windows PowerShell: .venv\Scripts\Activate.ps1
+-pip install kotha-0.1.0-py3-none-any.whl
++pip install kotha-0.2.0rc1-py3-none-any.whl
+ ```
+ 
+ Dependencies: Python >= 3.10, NumPy >= 1.24, SciPy >= 1.10.
+@@ -54,7 +54,10 @@ causally valid or transportable. Missing or malformed files give a one-line erro
+ exit code 2; add `--verbose` to see a traceback for internal errors.
+ 
+ Development: `pip install -e .[test]` (pytest, jsonschema). Building the web app:
+-`pip install -r ../webapp/requirements-build.txt`, then `python ../webapp/build.py --fetch-runtime`.
++`pip install -r ../webapp/requirements-build.txt`, then `python ../webapp/build.py --fetch-runtime`
++(or `--runtime-dir DIR` with the eight Pyodide files downloaded yourself; every file must match the
++SHA-256 in the acquisition ledger, and TLS verification is never disabled). Windows notes:
++`docs/INSTALL_WINDOWS.md`. Privacy: `docs/PRIVACY.md`. Changes: `CHANGELOG.md`.
+ 
+ ## Python API
+ 
+@@ -75,6 +78,6 @@ verify. See `docs/LOCAL_RUNNER.md`.
+ 
+ ## Licence and citation
+ 
+-The MIT licence in `LICENSE` is **proposed** and pending author approval and a
+-third-party licence audit. See `CITATION.cff`. The distribution name `kotha` and any
++The MIT licence in `LICENSE` is **proposed** and pending author approval. Third-party
++notices for the web build are in `webapp/third_party/NOTICES.md` (Pyodide: MPL-2.0). See `CITATION.cff`. The distribution name `kotha` and any
+ repository name are candidates only and have not been reserved.
+diff --git a/rct-decomposition/R1/kotha_pkg/docs/INSTALL_WINDOWS.md b/rct-decomposition/R1/kotha_pkg/docs/INSTALL_WINDOWS.md
+new file mode 100644
+index 000000000..d9355cb1b
+--- /dev/null
++++ b/rct-decomposition/R1/kotha_pkg/docs/INSTALL_WINDOWS.md
+@@ -0,0 +1,49 @@
++# Windows notes (0.2.0rc1)
++
++Status: 0.1.0 was tested natively on **Windows Server 2022** (PowerShell 5.1, Python 3.11/3.12, Chrome 156,
++Edge 158; S3-W). The 0.2.0rc1 repairs below were tested on **Linux only** (simulated `core.autocrlf`,
++cp1252 console, Windows path semantics via `ntpath`). **Windows 11 has not been tested.**
++
++## Get the source without the rest of the monorepo
++
++`bougtoir/wip` contains unrelated projects with `:` in file names, which NTFS cannot store, so a full
++checkout fails on Windows. Check out only the KOTHA tree (sparse checkout; this sequence was run on Linux):
++
++```
++git clone --no-checkout --filter=blob:none https://github.com/bougtoir/wip.git kotha-src
++cd kotha-src
++git sparse-checkout set --no-cone /rct-decomposition/R1/
++git checkout <commit>
++```
++
++Line endings: `rct-decomposition/R1/.gitattributes` keeps hash-checked files LF even with
++`core.autocrlf=true`. Check the engine after checkout:
++
++```
++Get-FileHash rct-decomposition\R1\kotha_pkg\src\kotha\_engine\kotha_borrow.py -Algorithm SHA256
++# expect 7B7D07F4BF6E29833EA869E82DB5141258A8408682AA2F3DDD1E6059A8A2E7EF
++```
++
++## Install and run (PowerShell 5.1)
++
++```
++py -3 -m venv kotha-venv
++.\kotha-venv\Scripts\Activate.ps1      # if blocked: Set-ExecutionPolicy -Scope Process RemoteSigned
++pip install .\kotha-0.2.0rc1-py3-none-any.whl
++kotha run .\kotha_job.json --output ".\結果 kotha.json" --report ".\報告 kotha.html"
++```
++
++Non-ASCII file names are written correctly; if the console cannot show them they are printed as `\uXXXX`.
++Job files saved with a UTF-8 BOM are accepted.
++
++## Building the web app when `--fetch-runtime` fails with a certificate error
++
++TLS verification is never disabled. Download the eight files listed for Pyodide 0.26.4 in
++`R1/data/raw/software_s2/ACQUISITION_LEDGER_S2.csv` from `https://cdn.jsdelivr.net/pyodide/v0.26.4/full/`
++(browser or `Invoke-WebRequest`) into one folder, then:
++
++```
++python rct-decomposition\R1\webapp\build.py --runtime-dir C:\path\to\folder
++```
++
++Files whose SHA-256 differs from the ledger are refused.
+diff --git a/rct-decomposition/R1/kotha_pkg/docs/LOCAL_RUNNER.md b/rct-decomposition/R1/kotha_pkg/docs/LOCAL_RUNNER.md
+index 699f1c156..7867c9959 100644
+--- a/rct-decomposition/R1/kotha_pkg/docs/LOCAL_RUNNER.md
++++ b/rct-decomposition/R1/kotha_pkg/docs/LOCAL_RUNNER.md
+@@ -10,7 +10,7 @@
+ ```
+ py -3 -m venv kotha-venv
+ .\kotha-venv\Scripts\Activate.ps1
+-pip install .\kotha-0.1.0-py3-none-any.whl
++pip install .\kotha-0.2.0rc1-py3-none-any.whl
+ kotha validate .\kotha_job.json
+ kotha run .\kotha_job.json --output .\kotha_result.json --report .\kotha_report.html
+ ```
+@@ -22,10 +22,11 @@ If script execution is blocked: `Set-ExecutionPolicy -Scope Process RemoteSigned
+ ```
+ python3 -m venv kotha-venv
+ source kotha-venv/bin/activate
+-pip install ./kotha-0.1.0-py3-none-any.whl
++pip install ./kotha-0.2.0rc1-py3-none-any.whl
+ kotha validate kotha_job.json
+ kotha run kotha_job.json --output kotha_result.json --report kotha_report.html
+ ```
+ 
+-S2 testing status: the local runner was exercised on Linux (Python 3.10) only.
+-Windows and macOS instructions are documented but **untested** (S3 item).
++Testing status: the local runner was tested on Linux (Python 3.10–3.13) and, for 0.1.0, natively on
++Windows Server 2022 with PowerShell 5.1 (S3-W). The 0.2.0rc1 Windows repairs were tested on Linux only;
++Windows 11 and macOS were not tested. See `INSTALL_WINDOWS.md`.
+diff --git a/rct-decomposition/R1/kotha_pkg/docs/PRIVACY.md b/rct-decomposition/R1/kotha_pkg/docs/PRIVACY.md
+new file mode 100644
+index 000000000..3884e3406
+--- /dev/null
++++ b/rct-decomposition/R1/kotha_pkg/docs/PRIVACY.md
+@@ -0,0 +1,17 @@
++# Privacy and data flow (0.2.0rc1)
++
++Scope: aggregate research data (study-level effect estimates and standard errors). Not for patient-level data.
++
++- **Web app.** A static site. Opening it downloads the app code and the self-hosted Pyodide runtime from the
++  same origin that serves the site. All analysis runs in the browser tab. The app sends no analysis data
++  anywhere: no upload, analytics, telemetry, cookies, third-party resources or network API. It stores nothing in
++  localStorage, sessionStorage, IndexedDB, Cache Storage or service workers. Jobs, results and reports leave the
++  browser only when the user downloads them. Static hosting (e.g. GitHub Pages, if the author later approves
++  deployment) means visitors *download* code and assets; the host's own access logs (IP address, time, URL)
++  are outside KOTHA's control.
++- **Python package / CLI.** Runs offline; reads and writes only the files named on the command line.
++- **Evidence.** S3-R and S4 recorded every browser request (same-origin GET only, no POST bodies, no query
++  strings) and the browser storage after use (empty) in Chrome, Edge, Firefox, WebKit and two mobile
++  emulations on Linux; S3-W repeated this in Chrome 156 and Edge 158 on Windows Server 2022 (0.1.0).
++- Result files contain the full job (estimates, provenance text, Stage C record and assessor name). Share
++  them as you would share the underlying analysis.
+diff --git a/rct-decomposition/R1/kotha_pkg/examples/magnesium_report.html b/rct-decomposition/R1/kotha_pkg/examples/magnesium_report.html
+index 0cb77d534..addf62ff9 100644
+--- a/rct-decomposition/R1/kotha_pkg/examples/magnesium_report.html
++++ b/rct-decomposition/R1/kotha_pkg/examples/magnesium_report.html
+@@ -74,9 +74,9 @@
+ <h2>6. Reproducibility</h2><table>
+ <tr><th>analysis_id</th><td><code>magnesium-ami-r1</code></td></tr>
+ <tr><th>input_hash</th><td><code>sha256:9c0911d63aa2ce218f7876e6f7754ca870a9db86937ba01db438ec52b25bf216</code></td></tr>
+-<tr><th>result_hash</th><td><code>sha256:a0fccfdc1dedf0e24e5c09a97f06bf6c3046151b345100593c5ba75c992d124a</code></td></tr>
+-<tr><th>created_at</th><td><code>2026-11-22T06:26:17+00:00</code></td></tr>
+-<tr><th>kotha_version</th><td><code>0.1.0</code></td></tr>
++<tr><th>result_hash</th><td><code>sha256:5338a045d0373c8157e4d761864aa449861b790052bfd8f68179428a0bd91ea2</code></td></tr>
++<tr><th>created_at</th><td><code>2026-11-22T12:43:48+00:00</code></td></tr>
++<tr><th>kotha_version</th><td><code>0.2.0rc1</code></td></tr>
+ <tr><th>schema_version</th><td><code>1.0</code></td></tr>
+ <tr><th>engine_sha256</th><td><code>7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef</code></td></tr>
+ <tr><th>engine matches frozen R1 engine</th><td><code>True</code></td></tr>
+diff --git a/rct-decomposition/R1/kotha_pkg/examples/magnesium_result.json b/rct-decomposition/R1/kotha_pkg/examples/magnesium_result.json
+index 357cb3897..d619ede1c 100644
+--- a/rct-decomposition/R1/kotha_pkg/examples/magnesium_result.json
++++ b/rct-decomposition/R1/kotha_pkg/examples/magnesium_result.json
+@@ -455,7 +455,7 @@
+   },
+   "input_hash": "sha256:9c0911d63aa2ce218f7876e6f7754ca870a9db86937ba01db438ec52b25bf216"
+  },
+- "created_at": "2026-11-22T06:26:17+00:00",
++ "created_at": "2026-11-22T12:43:48+00:00",
+  "validation": {
+   "errors": [],
+   "warnings": [],
+@@ -713,7 +713,7 @@
+   "The Stage C design-credibility judgement is recorded as entered by the named assessor; the software does not verify it."
+  ],
+  "software": {
+-  "kotha_version": "0.1.0",
++  "kotha_version": "0.2.0rc1",
+   "schema_version": "1.0",
+   "engine_file": "kotha/_engine/kotha_borrow.py",
+   "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+@@ -732,5 +732,5 @@
+    "pyodide": null
+   }
+  },
+- "result_hash": "sha256:a0fccfdc1dedf0e24e5c09a97f06bf6c3046151b345100593c5ba75c992d124a"
++ "result_hash": "sha256:5338a045d0373c8157e4d761864aa449861b790052bfd8f68179428a0bd91ea2"
+ }
+\ No newline at end of file
+diff --git a/rct-decomposition/R1/kotha_pkg/examples/statins_report.html b/rct-decomposition/R1/kotha_pkg/examples/statins_report.html
+index e69852c7d..c7220a781 100644
+--- a/rct-decomposition/R1/kotha_pkg/examples/statins_report.html
++++ b/rct-decomposition/R1/kotha_pkg/examples/statins_report.html
+@@ -60,9 +60,9 @@
+ <h2>6. Reproducibility</h2><table>
+ <tr><th>analysis_id</th><td><code>statins-hf-r1</code></td></tr>
+ <tr><th>input_hash</th><td><code>sha256:73627b5550601de8612f01712e5a4125ac0efe85902ed6853c031955ca8c0d44</code></td></tr>
+-<tr><th>result_hash</th><td><code>sha256:4abb4e2c026f2c37bf764dc41aae967fd8ac36259ba8cd7b1b71bd86f64f3c0c</code></td></tr>
+-<tr><th>created_at</th><td><code>2026-11-22T06:26:16+00:00</code></td></tr>
+-<tr><th>kotha_version</th><td><code>0.1.0</code></td></tr>
++<tr><th>result_hash</th><td><code>sha256:934d9073ee5c43819ab6143bd68a988621ab9702997eefa93eef74f82b792f98</code></td></tr>
++<tr><th>created_at</th><td><code>2026-11-22T12:43:47+00:00</code></td></tr>
++<tr><th>kotha_version</th><td><code>0.2.0rc1</code></td></tr>
+ <tr><th>schema_version</th><td><code>1.0</code></td></tr>
+ <tr><th>engine_sha256</th><td><code>7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef</code></td></tr>
+ <tr><th>engine matches frozen R1 engine</th><td><code>True</code></td></tr>
+diff --git a/rct-decomposition/R1/kotha_pkg/examples/statins_result.json b/rct-decomposition/R1/kotha_pkg/examples/statins_result.json
+index eb2d59bd4..6b68efca6 100644
+--- a/rct-decomposition/R1/kotha_pkg/examples/statins_result.json
++++ b/rct-decomposition/R1/kotha_pkg/examples/statins_result.json
+@@ -185,7 +185,7 @@
+   },
+   "input_hash": "sha256:73627b5550601de8612f01712e5a4125ac0efe85902ed6853c031955ca8c0d44"
+  },
+- "created_at": "2026-11-22T06:26:16+00:00",
++ "created_at": "2026-11-22T12:43:47+00:00",
+  "validation": {
+   "errors": [],
+   "warnings": [],
+@@ -474,7 +474,7 @@
+   "The Stage C design-credibility judgement is recorded as entered by the named assessor; the software does not verify it."
+  ],
+  "software": {
+-  "kotha_version": "0.1.0",
++  "kotha_version": "0.2.0rc1",
+   "schema_version": "1.0",
+   "engine_file": "kotha/_engine/kotha_borrow.py",
+   "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+@@ -493,5 +493,5 @@
+    "pyodide": null
+   }
+  },
+- "result_hash": "sha256:4abb4e2c026f2c37bf764dc41aae967fd8ac36259ba8cd7b1b71bd86f64f3c0c"
++ "result_hash": "sha256:934d9073ee5c43819ab6143bd68a988621ab9702997eefa93eef74f82b792f98"
+ }
+\ No newline at end of file
+diff --git a/rct-decomposition/R1/kotha_pkg/examples/synthetic_credible_report.html b/rct-decomposition/R1/kotha_pkg/examples/synthetic_credible_report.html
+index 0e5d390c7..86b64fc7b 100644
+--- a/rct-decomposition/R1/kotha_pkg/examples/synthetic_credible_report.html
++++ b/rct-decomposition/R1/kotha_pkg/examples/synthetic_credible_report.html
+@@ -58,9 +58,9 @@
+ <h2>6. Reproducibility</h2><table>
+ <tr><th>analysis_id</th><td><code>synthetic-compatible</code></td></tr>
+ <tr><th>input_hash</th><td><code>sha256:a432cd308df81007b0e0f852884ac8b6424835d205d3bae84b1931d9985b2887</code></td></tr>
+-<tr><th>result_hash</th><td><code>sha256:1c2a04627433298f80425e0c276ceb2012f8894cf9bc3d59a7e1b37970e623a1</code></td></tr>
+-<tr><th>created_at</th><td><code>2026-11-22T06:26:19+00:00</code></td></tr>
+-<tr><th>kotha_version</th><td><code>0.1.0</code></td></tr>
++<tr><th>result_hash</th><td><code>sha256:11b067988666da3c9fdeb72b920facd325e7ba7d7ed6af9ff4a8f52eb1427bb0</code></td></tr>
++<tr><th>created_at</th><td><code>2026-11-22T12:43:48+00:00</code></td></tr>
++<tr><th>kotha_version</th><td><code>0.2.0rc1</code></td></tr>
+ <tr><th>schema_version</th><td><code>1.0</code></td></tr>
+ <tr><th>engine_sha256</th><td><code>7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef</code></td></tr>
+ <tr><th>engine matches frozen R1 engine</th><td><code>True</code></td></tr>
+diff --git a/rct-decomposition/R1/kotha_pkg/examples/synthetic_credible_result.json b/rct-decomposition/R1/kotha_pkg/examples/synthetic_credible_result.json
+index 2ae21931d..c62bf411e 100644
+--- a/rct-decomposition/R1/kotha_pkg/examples/synthetic_credible_result.json
++++ b/rct-decomposition/R1/kotha_pkg/examples/synthetic_credible_result.json
+@@ -149,7 +149,7 @@
+   },
+   "input_hash": "sha256:a432cd308df81007b0e0f852884ac8b6424835d205d3bae84b1931d9985b2887"
+  },
+- "created_at": "2026-11-22T06:26:19+00:00",
++ "created_at": "2026-11-22T12:43:48+00:00",
+  "validation": {
+   "errors": [],
+   "warnings": [],
+@@ -433,7 +433,7 @@
+   "The Stage C design-credibility judgement is recorded as entered by the named assessor; the software does not verify it."
+  ],
+  "software": {
+-  "kotha_version": "0.1.0",
++  "kotha_version": "0.2.0rc1",
+   "schema_version": "1.0",
+   "engine_file": "kotha/_engine/kotha_borrow.py",
+   "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+@@ -452,5 +452,5 @@
+    "pyodide": null
+   }
+  },
+- "result_hash": "sha256:1c2a04627433298f80425e0c276ceb2012f8894cf9bc3d59a7e1b37970e623a1"
++ "result_hash": "sha256:11b067988666da3c9fdeb72b920facd325e7ba7d7ed6af9ff4a8f52eb1427bb0"
+ }
+\ No newline at end of file
+diff --git a/rct-decomposition/R1/kotha_pkg/examples/synthetic_not_credible_report.html b/rct-decomposition/R1/kotha_pkg/examples/synthetic_not_credible_report.html
+index b69ea584c..508adee36 100644
+--- a/rct-decomposition/R1/kotha_pkg/examples/synthetic_not_credible_report.html
++++ b/rct-decomposition/R1/kotha_pkg/examples/synthetic_not_credible_report.html
+@@ -58,9 +58,9 @@
+ <h2>6. Reproducibility</h2><table>
+ <tr><th>analysis_id</th><td><code>synthetic-conflict</code></td></tr>
+ <tr><th>input_hash</th><td><code>sha256:327b40c1ba1d01d2a635315b039f7c5e276958bb959d7e1e9748c9e6c1278e07</code></td></tr>
+-<tr><th>result_hash</th><td><code>sha256:0537bb051604f6d4ec4b2bd15fec72620e77e2bba2ac368fc7789b9f09a12d86</code></td></tr>
+-<tr><th>created_at</th><td><code>2026-11-22T06:26:21+00:00</code></td></tr>
+-<tr><th>kotha_version</th><td><code>0.1.0</code></td></tr>
++<tr><th>result_hash</th><td><code>sha256:6af64ab34ada7d4a8e7c73a893e63de0efa27b224869319a02a46e6f05091253</code></td></tr>
++<tr><th>created_at</th><td><code>2026-11-22T12:43:49+00:00</code></td></tr>
++<tr><th>kotha_version</th><td><code>0.2.0rc1</code></td></tr>
+ <tr><th>schema_version</th><td><code>1.0</code></td></tr>
+ <tr><th>engine_sha256</th><td><code>7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef</code></td></tr>
+ <tr><th>engine matches frozen R1 engine</th><td><code>True</code></td></tr>
+diff --git a/rct-decomposition/R1/kotha_pkg/examples/synthetic_not_credible_result.json b/rct-decomposition/R1/kotha_pkg/examples/synthetic_not_credible_result.json
+index ade589fa3..d7be84659 100644
+--- a/rct-decomposition/R1/kotha_pkg/examples/synthetic_not_credible_result.json
++++ b/rct-decomposition/R1/kotha_pkg/examples/synthetic_not_credible_result.json
+@@ -149,7 +149,7 @@
+   },
+   "input_hash": "sha256:327b40c1ba1d01d2a635315b039f7c5e276958bb959d7e1e9748c9e6c1278e07"
+  },
+- "created_at": "2026-11-22T06:26:21+00:00",
++ "created_at": "2026-11-22T12:43:49+00:00",
+  "validation": {
+   "errors": [],
+   "warnings": [],
+@@ -433,7 +433,7 @@
+   "The Stage C design-credibility judgement is recorded as entered by the named assessor; the software does not verify it."
+  ],
+  "software": {
+-  "kotha_version": "0.1.0",
++  "kotha_version": "0.2.0rc1",
+   "schema_version": "1.0",
+   "engine_file": "kotha/_engine/kotha_borrow.py",
+   "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+@@ -452,5 +452,5 @@
+    "pyodide": null
+   }
+  },
+- "result_hash": "sha256:0537bb051604f6d4ec4b2bd15fec72620e77e2bba2ac368fc7789b9f09a12d86"
++ "result_hash": "sha256:6af64ab34ada7d4a8e7c73a893e63de0efa27b224869319a02a46e6f05091253"
+ }
+\ No newline at end of file
+diff --git a/rct-decomposition/R1/kotha_pkg/pyproject.toml b/rct-decomposition/R1/kotha_pkg/pyproject.toml
+index d92a71fb3..07912450f 100644
+--- a/rct-decomposition/R1/kotha_pkg/pyproject.toml
++++ b/rct-decomposition/R1/kotha_pkg/pyproject.toml
+@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
+ 
+ [project]
+ name = "kotha"
+-version = "0.1.0"
++version = "0.2.0rc1"
+ description = "RCT-anchored conditional borrowing of external aggregate evidence with recorded design judgement (research use only)"
+ readme = "README.md"
+ requires-python = ">=3.10"
+diff --git a/rct-decomposition/R1/kotha_pkg/src/kotha/__init__.py b/rct-decomposition/R1/kotha_pkg/src/kotha/__init__.py
+index b9053f6b6..cae8f4b11 100644
+--- a/rct-decomposition/R1/kotha_pkg/src/kotha/__init__.py
++++ b/rct-decomposition/R1/kotha_pkg/src/kotha/__init__.py
+@@ -9,7 +9,8 @@ import json as _json
+ 
+ 
+ def load_job(path):
+-    with open(path, encoding="utf-8") as fh:
++    # utf-8-sig: accept a leading BOM (Windows Notepad, PowerShell 5.1 Set-Content -Encoding UTF8); content and hashes are unchanged.
++    with open(path, encoding="utf-8-sig") as fh:
+         return _json.load(fh)
+ 
+ 
+diff --git a/rct-decomposition/R1/kotha_pkg/src/kotha/analysis.py b/rct-decomposition/R1/kotha_pkg/src/kotha/analysis.py
+index 95e35e1d6..c09c334f3 100644
+--- a/rct-decomposition/R1/kotha_pkg/src/kotha/analysis.py
++++ b/rct-decomposition/R1/kotha_pkg/src/kotha/analysis.py
+@@ -16,7 +16,7 @@ from . import texts
+ from .contract import RESULT_SCHEMA, SCHEMA_VERSION, ContractError, input_hash, result_hash
+ from .validate import DEFAULT_SETTINGS, validate_job
+ 
+-__version__ = "0.1.0"
++__version__ = "0.2.0rc1"
+ FROZEN_ENGINE_SHA256 = "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef"
+ 
+ 
+diff --git a/rct-decomposition/R1/kotha_pkg/src/kotha/cli.py b/rct-decomposition/R1/kotha_pkg/src/kotha/cli.py
+index b9b49f8ad..153b6ef59 100644
+--- a/rct-decomposition/R1/kotha_pkg/src/kotha/cli.py
++++ b/rct-decomposition/R1/kotha_pkg/src/kotha/cli.py
+@@ -47,7 +47,19 @@ def _verify(result, job):
+     return rec
+ 
+ 
++def _safe_console():
++    # A console that cannot encode a character (e.g. cp1252 under PowerShell 5.1) must not turn a
++    # successful run into an error; files are always written as UTF-8 under their real names.
++    for s in (sys.stdout, sys.stderr):
++        if hasattr(s, "reconfigure") and (s.errors or "strict") == "strict":
++            try:
++                s.reconfigure(errors="backslashreplace")
++            except (ValueError, OSError):
++                pass
++
++
+ def main(argv=None):
++    _safe_console()
+     argv = sys.argv[1:] if argv is None else list(argv)
+     verbose = "--verbose" in argv
+     argv = [a for a in argv if a != "--verbose"]
+diff --git a/rct-decomposition/R1/kotha_pkg/tests/test_package.py b/rct-decomposition/R1/kotha_pkg/tests/test_package.py
+index 9998dec80..af746c566 100644
+--- a/rct-decomposition/R1/kotha_pkg/tests/test_package.py
++++ b/rct-decomposition/R1/kotha_pkg/tests/test_package.py
+@@ -286,3 +286,45 @@ def test_legacy_null_stage_c_hash_still_accepted():
+     assert "E_INPUT_HASH" in codes(validate_job(j2))
+     rec = kotha.verify_by_recomputation(r, j2)
+     assert not rec["verified"] and {e["code"] for e in rec["original_job"]["errors"]} == {"E_INPUT_HASH"}
++
++
++# --- S4: Windows compatibility and import robustness ---
++
++def test_cli_unencodable_console_still_succeeds(tmp_path):
++    # PowerShell 5.1 / redirected output: stdout in cp1252 cannot encode Japanese file names.
++    k = [sys.executable, "-m", "kotha"]
++    env = dict(os.environ, PYTHONIOENCODING="cp1252")
++    jp = os.path.join(EX, "statins_job.json"); out = tmp_path / "結果 statins.json"; rep = tmp_path / "報告 statins.html"
++    p = subprocess.run(k + ["run", jp, "--output", str(out), "--report", str(rep)], capture_output=True, env=env)
++    assert p.returncode == 0, p.stderr
++    assert out.exists() and rep.exists() and b"\\u7d50\\u679c" in p.stdout
++    assert subprocess.run(k + ["verify", str(out), "--job", jp], capture_output=True, env=env).returncode == 0
++    p = subprocess.run(k + ["validate", str(tmp_path / "存在しない.json")], capture_output=True, env=env)
++    assert p.returncode == 2 and b"Traceback" not in p.stderr and p.stderr.startswith(b"kotha: error:")
++
++
++def test_bom_job_accepted_with_identical_hash(tmp_path):
++    jp = os.path.join(EX, "statins_job.json"); raw = open(jp, "rb").read()
++    bom = tmp_path / "bom.json"; bom.write_bytes(b"\xef\xbb\xbf" + raw)
++    crlf = tmp_path / "crlf.json"; crlf.write_bytes(raw.replace(b"\n", b"\r\n"))
++    j0, j1, j2 = kotha.load_job(jp), kotha.load_job(str(bom)), kotha.load_job(str(crlf))
++    assert j0 == j1 == j2 and input_hash(j0) == input_hash(j1) == input_hash(j2)
++    k = [sys.executable, "-m", "kotha"]
++    assert subprocess.run(k + ["validate", str(bom)], capture_output=True).returncode == 0
++    bad = tmp_path / "bom_bad.json"; bad.write_bytes(b"\xef\xbb\xbf{bad")
++    p = subprocess.run(k + ["validate", str(bad)], capture_output=True, text=True)
++    assert p.returncode == 2 and "Traceback" not in p.stderr
++
++
++def test_result_from_unrelated_job_rejected(res):
++    other = job("statins")
++    rec = kotha.verify_by_recomputation(res, other)
++    assert not rec["verified"] and rec["original_job"]["status"] == "mismatch"
++    codes_ = {e["code"] for e in rec["original_job"]["errors"]}
++    assert codes_ & {"E_ANALYSIS_ID", "E_INPUT_HASH"}
++
++
++def test_missing_metadata_rejected(res):
++    for key in ("software", "settings", "limitations", "job", "input_hash"):
++        r = copy.deepcopy(res); r.pop(key); r["result_hash"] = kotha.result_hash(r)
++        assert not kotha.verify_by_recomputation(r)["verified"], key
+diff --git a/rct-decomposition/R1/kotha_pkg/tools/package_audit.sh b/rct-decomposition/R1/kotha_pkg/tools/package_audit.sh
+index 00d3b6c05..5a07fee1a 100755
+--- a/rct-decomposition/R1/kotha_pkg/tools/package_audit.sh
++++ b/rct-decomposition/R1/kotha_pkg/tools/package_audit.sh
+@@ -4,13 +4,14 @@ set -euo pipefail
+ cd "$(dirname "$0")/.."
+ PY=${PY:-python3}; DEV=${DEV:-<local>
+ L=docs/logs/package_build_audit_s2.log; S=docs/logs/wheel_install_smoke.log
+-W=dist/kotha-0.1.0-py3-none-any.whl; T=dist/kotha-0.1.0.tar.gz
++VER=${VER:-$(sed -n 's/^version = "\(.*\)"/\1/p' pyproject.toml)}
++W=dist/kotha-$VER-py3-none-any.whl; T=dist/kotha-$VER.tar.gz
+ { echo "== audit $(date -u +%FT%TZ)"; echo "== artefacts"; sha256sum dist/*; ls -l dist
+   echo "== wheel contents"; unzip -l $W; echo "== sdist contents"; tar tzf $T
+-  echo "== METADATA"; unzip -p $W kotha-0.1.0.dist-info/METADATA | sed -n '1,20p'
++  echo "== METADATA"; unzip -p $W kotha-$VER.dist-info/METADATA | sed -n '1,20p'
+   echo "== build_info"; unzip -p $W kotha/_build_info.json; echo
+   echo "== engine sha in wheel"; unzip -p $W kotha/_engine/kotha_borrow.py | sha256sum
+-  echo "== engine sha in sdist"; tar xzf $T -O kotha-0.1.0/src/kotha/_engine/kotha_borrow.py | sha256sum
++  echo "== engine sha in sdist"; tar xzf $T -O kotha-$VER/src/kotha/_engine/kotha_borrow.py | sha256sum
+   echo "== frozen R1 engine"; sha256sum ../code/kotha_borrow.py
+   echo "== twine check"; $DEV/twine check dist/*; } > $L 2>&1
+ V=$(mktemp -d)/venv; $PY -m venv "$V"; WD=$(mktemp -d)
+diff --git a/rct-decomposition/R1/webapp/build.py b/rct-decomposition/R1/webapp/build.py
+index 6e9b45f24..6c1dd9580 100644
+--- a/rct-decomposition/R1/webapp/build.py
++++ b/rct-decomposition/R1/webapp/build.py
+@@ -1,9 +1,10 @@
+ """Build the static web app (webapp/dist) and the Python wheel/sdist (kotha_pkg/dist) from ONE staged copy of kotha_pkg.
+ 
+ The staged copy gets _build_info.json stamped with the git commit, so the browser and the wheel carry identical
+-kotha sources. Usage: python webapp/build.py [--skip-wheel] [--fetch-runtime]
+---fetch-runtime downloads missing Pyodide 0.26.4 files (git-ignored for size) from the official distribution into
+-R1/data/raw/software_s2/pyodide-0.26.4/ and accepts them only if their SHA-256 matches the acquisition ledger.
++kotha sources. Usage: python webapp/build.py [--skip-wheel] [--fetch-runtime | --runtime-dir DIR]
++Missing Pyodide 0.26.4 files (git-ignored for size) go into R1/data/raw/software_s2/pyodide-0.26.4/ and are accepted
++only if their SHA-256 matches the acquisition ledger. --fetch-runtime downloads them from the official distribution
++(TLS verified); --runtime-dir copies them from a directory you downloaded yourself (e.g. with a browser).
+ """
+ import csv, hashlib, html, json, os, shutil, subprocess, sys, zipfile
+ H = os.path.dirname(os.path.abspath(__file__)); R1 = os.path.dirname(H)
+@@ -30,35 +31,70 @@ def stage():
+     shutil.copytree(PKG, STAGE, ignore=shutil.ignore_patterns("build", "dist", "*.egg-info", "__pycache__", ".pytest_cache"))
+     dirty = bool(git("status", "--porcelain", "--", "kotha_pkg/src", "kotha_pkg/pyproject.toml", "kotha_pkg/LICENSE", "kotha_pkg/README.md", "webapp/src", "webapp/build.py", "webapp/third_party", "code/kotha_borrow.py"))
+     info = {"source_commit": git("rev-parse", "HEAD"), "source_dirty": dirty, "built_at": os.environ.get("SOURCE_DATE_EPOCH", "unset")}
+-    json.dump(info, open(os.path.join(STAGE, "src", "kotha", "_build_info.json"), "w"))
++    write_text(os.path.join(STAGE, "src", "kotha", "_build_info.json"), json.dumps(info))
+     return info
+ 
+ 
++def relkey(path, root, pathmod=os.path):
++    """Manifest/zip key: path relative to root with '/' separators on every OS."""
++    return pathmod.relpath(path, root).replace(pathmod.sep, "/")
++
++
++def read_text(p):
++    with open(p, encoding="utf-8") as fh:
++        return fh.read()
++
++
++def write_text(p, text):
++    with open(p, "w", encoding="utf-8", newline="\n") as fh:
++        fh.write(text)
++
++
++def read_ledger():
++    with open(LEDGER, encoding="utf-8", newline="") as fh:
++        return {os.path.basename(r["path"]): r["sha256"] for r in csv.DictReader(fh)}
++
++
+ def det_zip(src_dir, out, prefix=""):
+-    files = sorted(os.path.relpath(os.path.join(d, f), src_dir) for d, _, fs in os.walk(src_dir) for f in fs if "__pycache__" not in d)
++    files = sorted(relkey(os.path.join(d, f), src_dir) for d, _, fs in os.walk(src_dir) for f in fs if "__pycache__" not in d)
+     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
+         for f in files:
+-            zi = zipfile.ZipInfo(os.path.join(prefix, f).replace(os.sep, "/"), EPOCH); zi.external_attr = 0o644 << 16; zi.compress_type = zipfile.ZIP_DEFLATED
+-            z.writestr(zi, open(os.path.join(src_dir, f), "rb").read())
++            zi = zipfile.ZipInfo(prefix + f, EPOCH); zi.external_attr = 0o644 << 16; zi.compress_type = zipfile.ZIP_DEFLATED
++            z.writestr(zi, open(os.path.join(src_dir, *f.split("/")), "rb").read())
+ 
+ 
+-def ensure_runtime(fetch):
+-    led = {os.path.basename(r["path"]): r["sha256"] for r in csv.DictReader(open(LEDGER))}
++def ensure_runtime(fetch, runtime_dir=None):
++    led = read_ledger()
+     missing = [f for f in PYODIDE_FILES if not os.path.exists(os.path.join(VENDOR, f))]
+-    if missing and not fetch:
+-        sys.exit("missing Pyodide runtime files in " + VENDOR + ": " + ", ".join(missing) + "\nrerun with --fetch-runtime")
+-    import urllib.request
++    if missing and not (fetch or runtime_dir):
++        sys.exit("missing Pyodide runtime files in " + VENDOR + ": " + ", ".join(missing) + "\nrerun with --fetch-runtime or --runtime-dir DIR")
+     os.makedirs(VENDOR, exist_ok=True)
+     for f in missing:
+         p = os.path.join(VENDOR, f); tmp = p + ".part"
+-        urllib.request.urlretrieve(RUNTIME_URL + f, tmp)
++        if runtime_dir:
++            src = os.path.join(runtime_dir, f)
++            if not os.path.isfile(src):
++                sys.exit(f"{f} not found in --runtime-dir {runtime_dir}; download it from {RUNTIME_URL}{f}")
++            shutil.copyfile(src, tmp)
++        else:
++            import ssl, urllib.error, urllib.request
++            try:
++                urllib.request.urlretrieve(RUNTIME_URL + f, tmp)
++            except urllib.error.URLError as e:
++                if os.path.exists(tmp):
++                    os.remove(tmp)
++                hint = ("\nTLS certificate verification failed; it is not disabled. Download the files listed in "
++                        "data/raw/software_s2/ACQUISITION_LEDGER_S2.csv from " + RUNTIME_URL + " with a browser or "
++                        "Invoke-WebRequest into one directory and rerun with --runtime-dir DIR (hashes are still checked).") \
++                    if isinstance(getattr(e, "reason", None), ssl.SSLCertVerificationError) else ""
++                sys.exit(f"could not download {f}: {e}{hint}")
+         if sha(tmp) != led[f]:
+-            os.remove(tmp); sys.exit(f"downloaded {f} does not match the ledger SHA-256; not used")
+-        os.replace(tmp, p); print("fetched", f)
++            os.remove(tmp); sys.exit(f"{f} does not match the ledger SHA-256; not used")
++        os.replace(tmp, p); print("added", f, "(sha256 verified)")
+ 
+ 
+-def main(skip_wheel=False, fetch=False):
+-    ensure_runtime(fetch)
++def main(skip_wheel=False, fetch=False, runtime_dir=None):
++    ensure_runtime(fetch, runtime_dir)
+     info = stage()
+     sys.path.insert(0, os.path.join(STAGE, "src"))
+     from kotha import texts, __version__, SCHEMA_VERSION
+@@ -72,16 +108,16 @@ def main(skip_wheel=False, fetch=False):
+     shutil.rmtree(DIST, ignore_errors=True); os.makedirs(DIST)
+     for f in os.listdir(SRC):
+         shutil.copy(os.path.join(SRC, f), DIST)
+-    idx = open(os.path.join(DIST, "index.html")).read()
++    idx = read_text(os.path.join(DIST, "index.html"))
+     import base64, hashlib
+     from kotha.report import CSS
+     css_hash = "'sha256-" + base64.b64encode(hashlib.sha256(CSS.encode()).digest()).decode() + "'"
+     assert "style-src 'self';" in idx
+     idx = idx.replace("style-src 'self';", f"style-src 'self' {css_hash};")
+     idx = idx.replace("__LIMITATIONS__", "".join(f"<li>{html.escape(t)}</li>" for t in texts.LIMITATIONS)).replace("__KOTHA_VERSION__", html.escape(__version__))
+-    open(os.path.join(DIST, "index.html"), "w").write(idx)
+-    open(os.path.join(DIST, "report.css"), "w").write(CSS)
+-    led = {os.path.basename(r["path"]): r["sha256"] for r in csv.DictReader(open(LEDGER))}
++    write_text(os.path.join(DIST, "index.html"), idx)
++    write_text(os.path.join(DIST, "report.css"), CSS)
++    led = read_ledger()
+     os.makedirs(os.path.join(DIST, "pyodide"))
+     for f in PYODIDE_FILES:
+         p = os.path.join(VENDOR, f); assert sha(p) == led[f], f"vendor asset hash mismatch: {f}"
+@@ -95,13 +131,20 @@ def main(skip_wheel=False, fetch=False):
+     files = {}
+     for d, _, fs in os.walk(DIST):
+         for f in fs:
+-            p = os.path.join(d, f); files[os.path.relpath(p, DIST)] = {"bytes": os.path.getsize(p), "sha256": sha(p)}
++            p = os.path.join(d, f); files[relkey(p, DIST)] = {"bytes": os.path.getsize(p), "sha256": sha(p)}
+     man = {"kotha_version": __version__, "schema_version": SCHEMA_VERSION, "engine_sha256": FROZEN_ENGINE_SHA256,
+            "source_commit": info["source_commit"], "source_dirty": info["source_dirty"], "pyodide_version": "0.26.4",
+            "kotha_src_zip_sha256": files["py/kotha-src.zip"]["sha256"], "wheel": wheel, "files": dict(sorted(files.items()))}
+-    json.dump(man, open(os.path.join(DIST, "manifest.json"), "w"), indent=1)
++    write_text(os.path.join(DIST, "manifest.json"), json.dumps(man, indent=1))
+     print(json.dumps({k: v for k, v in man.items() if k != "files"}, indent=1), "\nfiles:", len(files), "bytes:", sum(v["bytes"] for v in files.values()))
+ 
+ 
+ if __name__ == "__main__":
+-    main("--skip-wheel" in sys.argv, "--fetch-runtime" in sys.argv)
++    import argparse
++    ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
++    ap.add_argument("--skip-wheel", action="store_true")
++    g = ap.add_mutually_exclusive_group()
++    g.add_argument("--fetch-runtime", action="store_true")
++    g.add_argument("--runtime-dir")
++    a = ap.parse_args()
++    main(a.skip_wheel, a.fetch_runtime, a.runtime_dir)
+diff --git a/rct-decomposition/R1/webapp/src/index.html b/rct-decomposition/R1/webapp/src/index.html
+index 9a9712360..058b6d16a 100644
+--- a/rct-decomposition/R1/webapp/src/index.html
++++ b/rct-decomposition/R1/webapp/src/index.html
+@@ -105,7 +105,7 @@
+ <pre class="cmd">python -m venv kotha-env
+ # Windows PowerShell:  kotha-env\Scripts\Activate.ps1
+ # macOS / Linux:       source kotha-env/bin/activate
+-pip install kotha-0.1.0-py3-none-any.whl
++pip install kotha-0.2.0rc1-py3-none-any.whl
+ kotha validate kotha_job.json
+ kotha run kotha_job.json --output kotha_result.json --report kotha_report.html</pre>
+ <p class="small">The wheel is not published on PyPI; it is distributed with this build (S2 internal testing).</p>
+diff --git a/rct-decomposition/R1/webapp/tests/test_build.py b/rct-decomposition/R1/webapp/tests/test_build.py
+new file mode 100644
+index 000000000..4a3290fa1
+--- /dev/null
++++ b/rct-decomposition/R1/webapp/tests/test_build.py
+@@ -0,0 +1,41 @@
++"""S4: build.py portability (manifest keys, runtime acquisition). Run: pytest webapp/tests/test_build.py"""
++import hashlib, importlib.util, ntpath, os, posixpath
++import pytest
++
++H = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
++spec = importlib.util.spec_from_file_location("kotha_build", os.path.join(H, "build.py"))
++build = importlib.util.module_from_spec(spec); spec.loader.exec_module(build)
++
++
++def test_manifest_keys_posix_on_windows_and_linux():
++    assert build.relkey(r"C:\x\KOTHA 検証\webapp\dist\py\kotha-src.zip", r"C:\x\KOTHA 検証\webapp\dist", ntpath) == "py/kotha-src.zip"
++    assert build.relkey("/x/webapp/dist/pyodide/pyodide.js", "/x/webapp/dist", posixpath) == "pyodide/pyodide.js"
++    assert build.relkey(r"C:\d\index.html", "C:\\d", ntpath) == "index.html"
++
++
++def _fake_runtime(tmp_path, monkeypatch, content):
++    src = tmp_path / "downloaded"; src.mkdir(); vendor = tmp_path / "vendor"
++    led = {}
++    for f in build.PYODIDE_FILES:
++        (src / f).write_bytes(content(f)); led[f] = hashlib.sha256(f.encode()).hexdigest()
++    monkeypatch.setattr(build, "VENDOR", str(vendor)); monkeypatch.setattr(build, "read_ledger", lambda: led)
++    return src, vendor
++
++
++def test_runtime_dir_accepts_only_ledger_hashes(tmp_path, monkeypatch):
++    src, vendor = _fake_runtime(tmp_path, monkeypatch, lambda f: f.encode())
++    build.ensure_runtime(False, str(src))
++    assert sorted(os.listdir(vendor)) == sorted(build.PYODIDE_FILES)
++
++
++def test_runtime_dir_rejects_tampered_file(tmp_path, monkeypatch):
++    src, vendor = _fake_runtime(tmp_path, monkeypatch, lambda f: b"tampered" if f == "pyodide.js" else f.encode())
++    with pytest.raises(SystemExit, match="does not match the ledger"):
++        build.ensure_runtime(False, str(src))
++    assert not (vendor / "pyodide.js").exists() and not (vendor / "pyodide.js.part").exists()
++
++
++def test_missing_runtime_without_option_explains(tmp_path, monkeypatch):
++    monkeypatch.setattr(build, "VENDOR", str(tmp_path / "empty"))
++    with pytest.raises(SystemExit, match="--runtime-dir"):
++        build.ensure_runtime(False, None)
+diff --git a/rct-decomposition/R1/webapp/third_party/NOTICES.md b/rct-decomposition/R1/webapp/third_party/NOTICES.md
+index 7acf09e82..35f80621d 100644
+--- a/rct-decomposition/R1/webapp/third_party/NOTICES.md
++++ b/rct-decomposition/R1/webapp/third_party/NOTICES.md
+@@ -1,4 +1,4 @@
+-# Third-party components shipped with the KOTHA web application (S2 build)
++# Third-party components shipped with the KOTHA web application (S4 release candidate 0.2.0rc1)
+ 
+ The KOTHA-original code is under a **proposed** MIT licence (pending author approval).
+ The static web build redistributes the following unmodified third-party runtime files
+@@ -6,7 +6,7 @@ The static web build redistributes the following unmodified third-party runtime
+ 
+ | Component | Version | Files in build | Licence (as recorded) | Licence file |
+ |---|---|---|---|---|
+-| Pyodide | 0.26.4 | pyodide/pyodide.js, pyodide.asm.js, pyodide.asm.wasm, pyodide-lock.json | MPL-2.0 (repository LICENSE). The npm `package.json` declares Apache-2.0; discrepancy open for licence review | pyodide_0.26.4_LICENSE |
++| Pyodide | 0.26.4 | pyodide/pyodide.js, pyodide.asm.js, pyodide.asm.wasm, pyodide-lock.json | MPL-2.0. The repository LICENSE at tag 0.26.4 is MPL-2.0; the 0.26.4 npm `package.json` field "Apache-2.0" was a metadata error that upstream corrected to "MPL-2.0" (commit 00c83747, PR pyodide/pyodide#5680, 2025-06-03: "We are MPL licensed not Apache licensed"). Evidence: `data/raw/software_s4/pyodide_licence_evidence/`. Files are redistributed unmodified; source: https://github.com/pyodide/pyodide/tree/0.26.4 | pyodide_0.26.4_LICENSE |
+ | CPython standard library | 3.12.1 | pyodide/python_stdlib.zip | PSF-2.0 | cpython_3.12.1_LICENSE |
+ | Emscripten runtime (compiled into pyodide.asm.*) | 3.1.58 | pyodide/pyodide.asm.js, .wasm | MIT / UIUC-NCSA | emscripten_3.1.58_LICENSE |
+ | NumPy (Pyodide build) | 1.26.4 | pyodide/numpy-1.26.4-...wasm32.whl | BSD-3-Clause + bundled notices | numpy_1.26.4_LICENSE.txt |
+@@ -14,7 +14,7 @@ The static web build redistributes the following unmodified third-party runtime
+ | OpenBLAS (Pyodide build) | 0.3.26 | pyodide/openblas-0.3.26.zip | BSD-3-Clause | openblas_0.3.26_LICENSE |
+ 
+ Components bundled inside NumPy/SciPy wheels carry their own notices inside the wheels.
+-A full per-file licence audit of the wheel contents was **not** performed in S2.
++S4 checked that the top-level `LICENSE.txt` inside the redistributed NumPy and SciPy wheels is byte-identical to the copies here and that the nested notices (NumPy random/ma; SciPy uarray, pocketfft, ARPACK, Qhull) remain inside the unmodified wheels. A per-library audit of everything compiled into `pyodide.asm.wasm` was not performed; that file is redistributed exactly as published by the Pyodide project.
+ 
+ Test-only tools (not redistributed): Playwright (Apache-2.0), axe-core 4.10.2 (MPL-2.0),
+ R bayesmeta 3.5 (GPL >= 2) and RBesT 1.12.0 (GPL-3) used only for numerical cross-checks.

@@ -1,0 +1,128 @@
+{
+ "kotha_version": "0.1.0",
+ "schema_version": "1.0",
+ "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+ "source_commit": "fc5753d4bcc02528e97f35ad75eed9f8bb9b7daf",
+ "source_dirty": false,
+ "pyodide_version": "0.26.4",
+ "kotha_src_zip_sha256": "8da1d694b8549ad1e6f9aee862891f7de879281eaef0b7f260fe41930ef80116",
+ "wheel": "kotha-0.1.0-py3-none-any.whl",
+ "files": {
+  "app.css": {
+   "bytes": 1512,
+   "sha256": "7cba6fa5bb3dcbaf8c40b2b97f4db5672cff1337b47355c83b551f960c94707e"
+  },
+  "app.js": {
+   "bytes": 18124,
+   "sha256": "1d674625d856f6f1f04a67b5f5efb2867188246ed5ef236de52e856e21350339"
+  },
+  "downloads/kotha-0.1.0-py3-none-any.whl": {
+   "bytes": 27231,
+   "sha256": "39a16468e7bebfe616d20d05f259f68349a7a72dec882cea77958d832bf26151"
+  },
+  "examples/magnesium_job.json": {
+   "bytes": 14781,
+   "sha256": "bb048fb7382224b87b35640ce0917647b9aebb9268c1c68cd6b7a56a7dae2178"
+  },
+  "examples/magnesium_result.json": {
+   "bytes": 24013,
+   "sha256": "754eae28ebf7370ab87c290836cff6d3c4d60b340f471648819c83487387d32e"
+  },
+  "examples/statins_job.json": {
+   "bytes": 5441,
+   "sha256": "0754b9f9377ac0143a797e745ff5555ff10b5853de74c347fb9bb0fa43cc5d66"
+  },
+  "examples/statins_result.json": {
+   "bytes": 15522,
+   "sha256": "194741d460ac7bea5c9b07f22d026cfe4707f88d1f8d47365b829381e93ea4ab"
+  },
+  "examples/synthetic_credible_job.json": {
+   "bytes": 3901,
+   "sha256": "f754eb5a71f8847da6ced16287630f13991e202f74392d73a3a9fcf17cb28bce"
+  },
+  "examples/synthetic_credible_result.json": {
+   "bytes": 13552,
+   "sha256": "c2725881d1692264605be6ce9c94012f73f9b321745e5a27eae1f69fc22c8162"
+  },
+  "examples/synthetic_not_credible_job.json": {
+   "bytes": 3913,
+   "sha256": "8b18beae7d4c4768220d56bdfd059b95fb6bf859f768f3f6eae003e52539d829"
+  },
+  "examples/synthetic_not_credible_result.json": {
+   "bytes": 13464,
+   "sha256": "b58fd0172628877e0418b30cab5283d6353fc26e7c5a9db3798ad12d8dee4ca4"
+  },
+  "index.html": {
+   "bytes": 7796,
+   "sha256": "cf0034681eb3322b2fcb80cd458d38c104b7dfbffdf87a1610bb162496ffbcab"
+  },
+  "py/kotha-src.zip": {
+   "bytes": 25686,
+   "sha256": "8da1d694b8549ad1e6f9aee862891f7de879281eaef0b7f260fe41930ef80116"
+  },
+  "pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl": {
+   "bytes": 11959269,
+   "sha256": "4a2f5303a88a0747c5e6c80701e0ff4ff5667e487c0c9f9c73875e4d88f4cf9a"
+  },
+  "pyodide/openblas-0.3.26.zip": {
+   "bytes": 6117592,
+   "sha256": "3c0afcaaabec774f5fa739b908ae08672eacf3c8fe265328da2d632a04ba3cd3"
+  },
+  "pyodide/pyodide-lock.json": {
+   "bytes": 106335,
+   "sha256": "cd50b49de944c579045e122fe8628b31f9ce446379f032f36c05e273d38766e0"
+  },
+  "pyodide/pyodide.asm.js": {
+   "bytes": 1229099,
+   "sha256": "919560652ed3dad3707cb3a394785da1e046fb13dc0defa162058ff230cb7eed"
+  },
+  "pyodide/pyodide.asm.wasm": {
+   "bytes": 10088051,
+   "sha256": "b7e66a19427a55010ac3367c1b6c64b893f9826f783412945fdf0c3337f3bc94"
+  },
+  "pyodide/pyodide.js": {
+   "bytes": 14761,
+   "sha256": "c0069107621d5b942a659e737a12e774cc0451feaa2256f475d72e071d844ec7"
+  },
+  "pyodide/python_stdlib.zip": {
+   "bytes": 2341872,
+   "sha256": "72894522b791858b9d613ac786b951d8b5094035dcf376313ea24a466810f336"
+  },
+  "pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl": {
+   "bytes": 47107789,
+   "sha256": "1a081410432367ee43f52a280961df4ba7e9bb65d8b9862b3cd2e3727e84d873"
+  },
+  "third_party/NOTICES.md": {
+   "bytes": 1660,
+   "sha256": "e52015d272fa7e4956e906f9174fc2cc13b47c5abd90398aacdf82e694282f4c"
+  },
+  "third_party/cpython_3.12.1_LICENSE": {
+   "bytes": 13936,
+   "sha256": "3b2f81fe21d181c499c59a256c8e1968455d6689d269aa85373bfb6af41da3bf"
+  },
+  "third_party/emscripten_3.1.58_LICENSE": {
+   "bytes": 5093,
+   "sha256": "620a78084fc7ca97c0b5dea9abf891f3ffcadfdbf305276f099c9c4e12fc1d86"
+  },
+  "third_party/numpy_1.26.4_LICENSE.txt": {
+   "bytes": 1543,
+   "sha256": "263223390c43a9d4a0841e0209265fd927a198f8e89c8eee809b7437d7e5e8c2"
+  },
+  "third_party/openblas_0.3.26_LICENSE": {
+   "bytes": 1548,
+   "sha256": "190b5a9c8d9723fe958ad33916bd7346d96fab3c5ea90832bb02d854f620fcff"
+  },
+  "third_party/pyodide_0.26.4_LICENSE": {
+   "bytes": 16725,
+   "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5"
+  },
+  "third_party/scipy_1.12.0_LICENSE.txt": {
+   "bytes": 1536,
+   "sha256": "c29fb8e5936f33237a8b15256b4c6e93037f05bbf58c3d7b5755aede4c200173"
+  },
+  "worker.js": {
+   "bytes": 2724,
+   "sha256": "306a8d8f76caf4db005fb80afb0357ebc0e45352f301690c1f7114dc9e6d0af0"
+  }
+ }
+}

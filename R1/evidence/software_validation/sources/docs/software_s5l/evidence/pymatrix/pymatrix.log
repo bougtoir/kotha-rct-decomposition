@@ -1,0 +1,8 @@
+py=3.10.12 kind=wheel pytest_rc=0 70 passed in 21.61s | kotha 0.2.0rc1 (source commit b1659165b6ba2ecb1dae0fe41c5ddca069724188) | engine_ok=True | run/verify_rc=0
+py=3.10.12 kind=sdist pytest_rc=0 70 passed in 23.88s | kotha 0.2.0rc1 (source commit b1659165b6ba2ecb1dae0fe41c5ddca069724188) | engine_ok=True | run/verify_rc=0
+py=3.11.18 kind=wheel pytest_rc=0 70 passed in 32.73s | kotha 0.2.0rc1 (source commit b1659165b6ba2ecb1dae0fe41c5ddca069724188) | engine_ok=True | run/verify_rc=0
+py=3.11.18 kind=sdist pytest_rc=0 70 passed in 25.89s | kotha 0.2.0rc1 (source commit b1659165b6ba2ecb1dae0fe41c5ddca069724188) | engine_ok=True | run/verify_rc=0
+py=3.12.16 kind=wheel pytest_rc=0 70 passed in 22.96s | kotha 0.2.0rc1 (source commit b1659165b6ba2ecb1dae0fe41c5ddca069724188) | engine_ok=True | run/verify_rc=0
+py=3.12.16 kind=sdist pytest_rc=0 70 passed in 22.65s | kotha 0.2.0rc1 (source commit b1659165b6ba2ecb1dae0fe41c5ddca069724188) | engine_ok=True | run/verify_rc=0
+py=3.13.18 kind=wheel pytest_rc=0 70 passed in 24.34s | kotha 0.2.0rc1 (source commit b1659165b6ba2ecb1dae0fe41c5ddca069724188) | engine_ok=True | run/verify_rc=0
+py=3.13.18 kind=sdist pytest_rc=0 70 passed in 24.04s | kotha 0.2.0rc1 (source commit b1659165b6ba2ecb1dae0fe41c5ddca069724188) | engine_ok=True | run/verify_rc=0

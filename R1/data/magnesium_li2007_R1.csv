@@ -1,0 +1,23 @@
+id,study,year,e_treat,n_treat,e_ctrl,n_ctrl,source,publication_note,large_trial
+1,Morton,1984,1,40,2,36,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+2,Rasmussen,1986,4,56,14,74,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+3,Smith,1986,2,92,7,93,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+4,Abraham,1987,1,48,1,46,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+5,Ceremuzynski,1989,1,25,3,23,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+6,Shechter,1990,1,50,9,53,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+7,Singh,1990,6,81,11,81,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+8,Feldstedt,1991,10,150,8,148,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+9,Shechter,1991,2,21,4,25,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+10,Woods,1992,90,1150,118,1150,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+11,Wu,1992,5,125,12,102,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+12,Thogersen,1995,4,130,8,122,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+13,Shechter,1995,4,96,17,98,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+14,ISIS-4,1995,2216,29011,2103,29039,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,True
+15,Bhargava,1995,3,40,3,38,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+16,Urek,1996,1,31,0,30,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+17,Raghu,1999,6,169,18,181,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+18,MAGIC,2000,475,3113,472,3100,Li 2007 Cochrane CD002755 via metadat::dat.li2007,Primary report Lancet 2002;360:1189-96 (PMID 12401244); dataset lists 2000,True
+19,Gyamlani,2000,2,50,10,50,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+20,Santoro,2000,0,75,1,75,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+21,Zhu,2002,101,1691,134,1488,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False
+22,Nakashima,2004,1,89,3,91,Li 2007 Cochrane CD002755 via metadat::dat.li2007,,False

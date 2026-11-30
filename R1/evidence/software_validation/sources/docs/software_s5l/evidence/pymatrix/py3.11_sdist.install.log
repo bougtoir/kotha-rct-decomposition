@@ -1,0 +1,49 @@
+INFO add_decision: Id::<PubGrubPackage>(0) @ 0a0.dev0 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(3) @ 0.2.0rc1 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(1) @ 9.2.0 without checking dependencies    
+INFO add_decision: Id::<PubGrubPackage>(2) @ 4.26.0 without checking dependencies    
+INFO Start conflict resolution because incompat satisfied:
+   Python >=3.12 is forbidden    
+INFO prior cause: numpy >2.5.4 is forbidden    
+INFO backtrack to DecisionLevel(2)    
+INFO Start conflict resolution because incompat satisfied:
+   Python >=3.12 is forbidden    
+INFO prior cause: numpy >2.5.3 is forbidden    
+INFO backtrack to DecisionLevel(2)    
+INFO Start conflict resolution because incompat satisfied:
+   Python >=3.12 is forbidden    
+INFO prior cause: numpy >2.5.2 is forbidden    
+INFO backtrack to DecisionLevel(2)    
+INFO Start conflict resolution because incompat satisfied:
+   Python >=3.12 is forbidden    
+INFO prior cause: numpy >2.5.1 is forbidden    
+INFO backtrack to DecisionLevel(2)    
+INFO Start conflict resolution because incompat satisfied:
+   Python >=3.12 is forbidden    
+INFO prior cause: numpy >2.5.0 is forbidden    
+INFO backtrack to DecisionLevel(2)    
+INFO Start conflict resolution because incompat satisfied:
+   Python >=3.12 is forbidden    
+INFO prior cause: numpy >2.5.0rc1 is forbidden    
+INFO backtrack to DecisionLevel(2)    
+INFO adding decision: Id::<PubGrubPackage>(4) @ 2.4.6    
+INFO Start conflict resolution because incompat satisfied:
+   Python >=3.12 is forbidden    
+INFO prior cause: scipy >1.18.0 is forbidden    
+INFO backtrack to DecisionLevel(2)    
+INFO Start conflict resolution because incompat satisfied:
+   Python >=3.12 is forbidden    
+INFO prior cause: scipy >1.18.0rc2 is forbidden    
+INFO backtrack to DecisionLevel(2)    
+INFO adding decision: Id::<PubGrubPackage>(5) @ 1.17.1    
+INFO adding decision: Id::<PubGrubPackage>(6) @ 2.3.1    
+INFO adding decision: Id::<PubGrubPackage>(7) @ 26.3    
+INFO adding decision: Id::<PubGrubPackage>(8) @ 1.7.0    
+INFO adding decision: Id::<PubGrubPackage>(9) @ 2.21.0    
+INFO adding decision: Id::<PubGrubPackage>(10) @ 26.1.0    
+INFO adding decision: Id::<PubGrubPackage>(11) @ 2025.9.1    
+INFO adding decision: Id::<PubGrubPackage>(12) @ 0.37.0    
+INFO adding decision: Id::<PubGrubPackage>(13) @ 2026.9.1    
+INFO adding decision: Id::<PubGrubPackage>(15) @ 4.16.0    
+INFO adding decision: Id::<PubGrubPackage>(16) @ 4.16.0    
+INFO adding decision: Id::<PubGrubPackage>(17) @ 4.16.0    

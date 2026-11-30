@@ -1,0 +1,11 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- <local>
+rootdir: <local>
+collecting ... collected 4 items
+
+tests/test_build.py::test_manifest_keys_posix_on_windows_and_linux PASSED [ 25%]
+tests/test_build.py::test_runtime_dir_accepts_only_ledger_hashes PASSED  [ 50%]
+tests/test_build.py::test_runtime_dir_rejects_tampered_file PASSED       [ 75%]
+tests/test_build.py::test_missing_runtime_without_option_explains PASSED [100%]
+
+============================== 4 passed in 0.03s ===============================

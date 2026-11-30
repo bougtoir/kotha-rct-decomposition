@@ -1,0 +1,33 @@
+new ['results/sim_summary_log_R1.txt', 'run_public_R1.sh'] removed []
+byte-identical 1192 differing 28
+figures/Fig2_R1_populations_event_rates.pdf | semantic-identical (PDF dates)
+figures/Fig3_R1_power_information.pdf | semantic-identical (PDF dates)
+figures/Fig4_R1_forest_borrowing.pdf | semantic-identical (PDF dates)
+figures/Fig5_R1_tipping_point.pdf | semantic-identical (PDF dates)
+figures/Fig6_R1_simulation_main.pdf | semantic-identical (PDF dates)
+figures/Fig7_R1_simulation_underserved.pdf | semantic-identical (PDF dates)
+manuscript/figures/Figure1.pdf | semantic-identical (PDF dates)
+manuscript/figures/Figure2.pdf | semantic-identical (PDF dates)
+manuscript/figures/Figure3.pdf | semantic-identical (PDF dates)
+manuscript/figures/Figure4.pdf | semantic-identical (PDF dates)
+manuscript/figures/Figure5.pdf | semantic-identical (PDF dates)
+manuscript/figures/Figure6.pdf | semantic-identical (PDF dates)
+manuscript/figures/FigureS1.pdf | semantic-identical (PDF dates)
+manuscript/figures/FigureS2.pdf | semantic-identical (PDF dates)
+manuscript/figures/FigureS3.pdf | semantic-identical (PDF dates)
+manuscript/figures/FigureS4.pdf | semantic-identical (PDF dates)
+manuscript/out/KOTHA_JBS_R1_COVER_LETTER.docx | semantic-identical
+manuscript/out/KOTHA_JBS_R1_MAIN_FIGURES.pptx | semantic-identical
+manuscript/out/KOTHA_JBS_R1_MAIN_TABLES.docx | semantic-identical
+manuscript/out/KOTHA_JBS_R1_MANUSCRIPT.docx | semantic-identical
+manuscript/out/KOTHA_JBS_R1_RESPONSE_TO_REVIEWERS.docx | semantic-identical
+manuscript/out/KOTHA_JBS_R1_SUPPLEMENTARY_MATERIAL.docx | semantic-identical
+manuscript/out/KOTHA_JBS_R1_TITLE_PAGE.docx | semantic-identical
+results/sim_posthoc_ce_log_R1.txt | DIFF
+results/simulation_log_R1.txt | DIFF
+results/simulation_posthoc_ce_raw_R1.csv.gz | DIFF
+results/simulation_raw_R1.csv.gz | DIFF
+results/stagec_raw_R1.csv.gz | DIFF
+results/numerical_ledger_R1.json 291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0
+results/software_evaluation_ledger_R1.json a716c07d3f9aae166d70e621bb371cd88f0df123f6abb88215bed6568177575c
+code/kotha_borrow.py 7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef

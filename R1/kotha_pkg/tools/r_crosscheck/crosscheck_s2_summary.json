@@ -1,0 +1,38 @@
+{
+ "runtime_r": "R version 4.6.2 (2026-10-29) bayesmeta 3.5 RBesT 1.12.0",
+ "rows": [
+  {
+   "case": "statins",
+   "bayesmeta_rct_only_max_abs": 0.00028374682104026494,
+   "bayesmeta_external_max_abs": 2.820622746004496e-05,
+   "rbest_robust_map_max_abs": 5.973947084375597e-06,
+   "pass_bayesmeta_1e-3": true,
+   "pass_rbest_1e-4": true
+  },
+  {
+   "case": "magnesium",
+   "bayesmeta_rct_only_max_abs": 0.00031300739641132447,
+   "bayesmeta_external_max_abs": 3.002367637472414e-05,
+   "rbest_robust_map_max_abs": 3.508573241937235e-05,
+   "pass_bayesmeta_1e-3": true,
+   "pass_rbest_1e-4": true
+  },
+  {
+   "case": "synthetic_credible",
+   "bayesmeta_rct_only_max_abs": 0.00034155929408535846,
+   "bayesmeta_external_max_abs": 3.818672518212003e-05,
+   "rbest_robust_map_max_abs": 4.002044949179273e-06,
+   "pass_bayesmeta_1e-3": true,
+   "pass_rbest_1e-4": true
+  },
+  {
+   "case": "synthetic_not_credible",
+   "bayesmeta_rct_only_max_abs": 0.00034155929408535846,
+   "bayesmeta_external_max_abs": 1.2606736850395012e-05,
+   "rbest_robust_map_max_abs": 8.076553646874096e-06,
+   "pass_bayesmeta_1e-3": true,
+   "pass_rbest_1e-4": true
+  }
+ ],
+ "all_pass": true
+}

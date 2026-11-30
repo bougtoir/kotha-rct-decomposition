@@ -1,0 +1,111 @@
+# KOTHA SOFTWARE GATE S3-W — WINDOWS 11 NATIVE VALIDATION
+# Devin実行指示 / 2026-11-22
+
+## 0. 最優先：費用上限・停止条件
+
+本作業はWindows 11ネイティブ検証に限定する。費用上限は **10 USD（厳格な上限）**。15 USDへの増額は許可しない。
+
+- 開始前に、Devin/Windows環境の課金方式、組織に適用されるACU単価、現在の残額・消費済みACU、Windows起動・操作の予想コストを確認する。
+- ACU単価を確認できた場合、使用可能ACU = floor((10 USD − このGateの既消費USD) / USD毎ACU) を計算し、余裕を残して作業する。金額とACUの対応を推測で補わない。
+- 単価や使用量が正確に把握できない場合、課金が発生する作業を開始しない。見積不能である旨を記録し、著者に確認を求めて停止する。
+- 次の操作で累計費用が10 USDを超える可能性がある時点で、操作を実行せず停止する。超過してから停止する運用は禁止。
+- 停止時には、消費額（確認可能な場合）、消費ACU、完了項目、未完了項目、実行ログ、再開コマンドを保存する。**週明けのクオータ回復まで自動再開しない**。再開は著者の明示指示後のみ。
+- 実行環境の利用可否や料金が不明なら `BUDGET/ACCESS BLOCKED` と判定する。WindowsをLinux上でエミュレートした結果をネイティブ検証と呼ばない。
+
+## 1. 基準と作業範囲
+
+対象：`bougtoir/wip`、PR #857、最終テスト済みコードcommit `2979b06268dfd0feef99032c6ece7228e61c7edf`。後続commitは証跡・報告書のみ。PR #857は #856、#855、#854 に積まれており、いずれも未merge。
+
+開始時に次の資料を実ファイルから読むこと：
+- `rct-decomposition/R1/docs/software_s3_repair/KOTHA_S3R_WINDOWS_RUNBOOK.md`
+- `rct-decomposition/R1/docs/software_s3_repair/KOTHA_S3R_FINAL_HANDOFF.txt`
+- `rct-decomposition/R1/docs/software_s3_repair/KOTHA_S3R_MASTER_REPORT.md`
+- `rct-decomposition/R1/docs/software_s3_repair/KOTHA_S3R_PLATFORM_MATRIX.csv`
+- `rct-decomposition/R1/docs/software_s3_repair/KOTHA_S3R_RESULT_VERIFICATION_THREAT_MODEL.md`
+- `rct-decomposition/R1/docs/software_s3_repair/KOTHA_S3R_JBS_CLAIM_ELIGIBILITY.md`
+
+このプロンプトと既存RUNBOOKが競合する場合、科学的検証の詳細はRUNBOOK、費用上限・公開禁止・判定の厳格さはこのプロンプトを優先する。実際のリポジトリ構造・CLI仕様を確認してからコマンドを実行し、存在しないパスやフラグを捏造しない。
+
+目的：Linuxで修正・検証済みのKOTHA Dual-Access実装について、Windows 11の実機または真正なWindows 11 VM上で、パッケージ配布、CLI、ブラウザ、Web→Local→Web、改ざん拒否、数値非退行を独立に確認する。
+
+禁止：科学的計算エンジンの変更、Stage Cルールの変更、869項目の数値台帳変更、解析結果の再解釈、JBS原稿改訂、merge、公開リポジトリ同期、Pagesデプロイ、PyPI/TestPyPIアップロード、投稿、外部への患者データ送信。原則コード修正なし。Windows固有の不具合が見つかった場合は再現・原因・最小修正案を記録し、科学的変更を要するなら停止して著者判断を仰ぐ。
+
+## 2. 検証順序（予算を浪費しない）
+
+### W0：事前確認（低コスト）
+- Windowsネイティブ環境、費用、残ACUを確認し、10 USD内に収まる検証計画を作成。
+- 検証対象のcommit、既存RUNBOOK、期待されるハッシュ、テストデータの所在を確認。
+- Windows環境が利用できない場合、Windows検証を捏造せず停止。代替Linuxテストを追加してPASS扱いにしない。
+
+### W1：Windows環境とクリーンチェックアウト
+- Windows 11 edition/build/architecture、PowerShellバージョン、実行ポリシー、Python 3.11/3.12、Git、Chrome/Edge、ロケール・コードページを記録。
+- 日本語と空白を含むパスで作業する（例：`KOTHA 検証 S3R`）。
+- 新規checkoutで対象commitを固定し、`git rev-parse HEAD` を保存。private branchにアクセスできなければ正規の権限で取得する。公開mainにあると仮定しない。
+- 凍結済みエンジンSHA-256 `7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef` と台帳SHA-256 `291aca4a0d47deeaa82304d80fa8e13103315097b8aac958cb1de12a50edcdf0` を照合。
+
+### W2：配布・CLI
+- Python 3.11および3.12で新規venvを作り、wheel/sdistをビルド。各成果物を別の新規venvにインストール。インストール手順と時間を記録。
+- `pytest`（S3-Rで57件）を実行。件数が異なれば理由を記録。
+- `kotha validate`、`run`、`report`、`verify` を正規のexample jobで実行。出力JSON/HTMLとexit codeを保存。
+- 日本語・空白を含むファイル名、CRLF、UTF-8 BOM、PowerShell 5.1/7の違い（利用可能な範囲）を確認。
+- 異常入力で利用者向けエラーとexit codeを確認し、予期しないtracebackをFAILとする。
+
+### W3：結果の改ざん検出
+- S3-RのF0〜F9の改ざんファイルをWindows CLIで検証し、拒否されることを確認。F10は、元ジョブなしの再計算一致と元ジョブ提示時の不一致という**既知の限界**を分けて検証する。
+- 期待するexit codeは必ず実際のCLI仕様・RUNBOOKに照合し、結果を改変して合格させない。
+- `RECOMPUTED MATCH` は計算結果の再現一致であり、署名・真正性・出所保証ではないことを報告する。
+
+### W4：Windows Chrome/Edge ネイティブ
+- 同梱の静的Web配布物をWindowsローカルHTTPサーバーで配信。
+- ChromeとEdgeで初回ロード、job取込、入力検証、RCT-onlyの先行表示、Stage C入力、計算、job/result/reportダウンロードを確認。
+- Windows CLIが生成したresult JSONをWebへインポートし、再計算検証で受理されることを確認。改ざん結果は拒否され、値が描画されないことを確認。
+- DevTools Network/Applicationで外部送信、POST、永続ストレージを確認。same-origin GET以外があれば詳細調査。ブラウザ拡張やOS通信とアプリ由来通信を混同しない。
+- Windows Defender Firewall/SmartScreen/ダウンロード警告、ブラウザバージョン、初回ロード時間を記録。
+
+### W5：クロスプラットフォーム数値比較
+- Windows CLI出力とWindowsブラウザ出力を、Linux基準およびR1の既存結果と比較。
+- 全数値leafについて事前規定の絶対差 `<= 1e-10` を用い、analysis_id、input_hash、engine SHA、非数値フィールドは規定どおり厳密照合。
+- `R1/kotha_pkg/tools/s3_independent/compare.py` の実際の使用方法を確認し、独立比較を実施。
+- 原著・統計エンジン・869項目の科学的結果は変更しない。bayesmeta 2件、RBesT 9件、N5手計算2件の既存FAILは消さず、τ上限2の制約を維持して記録。
+
+### W6：証跡・最終判定
+- 実行した各検証についてWindows build、Python/browser version、入力・出力、exit code、所要時間、PASS/FAIL/UNTESTED、ログとスクリーンショットを保存。
+- Windowsで本当に実行したことが分かる証跡を残す。Linux上のPlaywrightエミュレーションをWindows証跡に流用しない。
+- 予算不足・時間不足で未実施の項目はUNTESTED。Linuxの既存PASSをWindowsのPASSに転記しない。
+
+## 3. 不具合発見時の対応
+
+1. 再現可能な最小ケース、Windows環境情報、ログ、影響範囲を記録。
+2. Windows固有のパス・エンコーディング・ビルド・UI不具合なら、10 USD上限内で可能な最小修正を検討。
+3. 修正を実施した場合は、修正commitと元の検証対象commitを明示し、影響するWindowsテストとLinux非退行テストを再実行。Linux再検証を実施できない場合は `LINUX REGRESSION PENDING`。
+4. 統計的定義・数値に関わる変更が必要なら勝手に修正せずBLOCKEDで停止。
+5. 費用上限を超えそうなら不具合が未解決でも停止。週明けのクオータ回復後、著者の明示指示があるまで再開しない。
+
+## 4. 成果物
+
+`rct-decomposition/R1/docs/software_s3_windows/` に少なくとも以下を作成する：
+- `KOTHA_S3W_MASTER_REPORT.md`：総合判定、Windowsネイティブ証拠、制約、費用。
+- `KOTHA_S3W_PLATFORM_MATRIX.csv`：検証項目別結果とUNTESTED。
+- `KOTHA_S3W_NUMERICAL_COMPARISON.csv`：Linux/R1との比較。
+- `KOTHA_S3W_PRIVACY_AND_SECURITY_AUDIT.md`：通信・改ざん・真正性限界。
+- `KOTHA_S3W_INSTALL_AND_BURDEN_LOG.md`：Windows導入手順、必要操作、実測範囲と限界。
+- `KOTHA_S3W_BUDGET_LEDGER.md`：確認済み単価、ACU、費用、見積不能項目、停止判定。
+- `KOTHA_S3W_ADVERSARIAL_REVIEW.md`：Windows固有の欠陥、過剰主張、未検証項目。
+- `KOTHA_S3W_FINAL_HANDOFF.txt`：S4への引継ぎ、未解決事項、再開手順。
+- `evidence/`：コマンドログ、環境情報、テスト結果、スクリーンショット、ハッシュ。
+
+費用上限による途中停止でも、その時点までの成果物を作り、`BUDGET STOP — RESUME AFTER QUOTA RESET ONLY WITH AUTHOR APPROVAL` と明記する。PRへのpushも費用・権限・作業時間の制約内で可能な範囲に限り、pushできなければファイルの保存場所を示す。PR #857との関係と検証対象SHAを記録。
+
+## 5. 最終判定基準
+
+- `S3-W PASS WITH EXPLICIT LIMITATIONS`：Windows 11ネイティブの主要CLI・Web往復・改ざん拒否・数値非退行が実測PASS、未検証事項が明示され、10 USD以内。
+- `S3-W BLOCKED`：科学的非退行、主要セキュリティ、主要機能にFAIL、または真正なWindows環境が利用不能。
+- `S3-W PARTIAL / BUDGET STOP`：予算上限に達する前に停止し、残件がある。PASSを宣言しない。
+
+AE-1は未解決のまま維持：Stage Cのbeneficial borrowing保持率0.4895 < 0.5。Windows検証の成功を統計学的な優越性や利用者の認知負担低減の証明としない。導入負担はS3-Rの1課題・1検証者の工学的比較に限定する。
+
+## 6. 著者への最終報告
+
+日本語で、(a) Windows検証を実際に行ったか、(b) 総費用と根拠、(c) PASS/FAIL/UNTESTED、(d) 凍結エンジン・台帳ハッシュ、(e) S4へ進めるか、(f) 著者の追加判断が必要な事項、を簡潔かつ正確に報告する。
+
+**このGateではmerge・公開同期・GitHub Pages公開・PyPIアップロード・JBS投稿を一切行わない。**
