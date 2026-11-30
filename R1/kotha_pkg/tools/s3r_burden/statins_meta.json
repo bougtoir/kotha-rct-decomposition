@@ -1,0 +1,23 @@
+{
+ "target_estimand": {
+  "population": "adults with chronic heart failure",
+  "treatment_contrast": "statin vs placebo/no statin",
+  "outcome": "all-cause death",
+  "follow_up": "approximately 1-4 years",
+  "effect_measure": "HR",
+  "estimand_type": "ITT"
+ },
+ "stage_c": {
+  "judgement": "not_credible",
+  "reasons": {
+   "confounding": "nonrandomised statin use; healthy-user and indication bias plausible",
+   "treatment_definition": "time-varying, as-treated exposure (e.g. Mozaffarian 2004) vs randomised assignment",
+   "outcome": "all-cause death in all sources",
+   "population": "observational cohorts include patients unlike trial populations",
+   "negative_controls": "no negative-control outcomes available in the published aggregates"
+  },
+  "uncertainty": "high",
+  "assessor": "DEMONSTRATION ONLY (mirrors the R1 manuscript reasoning; not an independent expert judgement)",
+  "date": "2026-11-22"
+ }
+}

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using these metadata."
+title: "KOTHA: RCT-anchored conditional borrowing workflow"
+version: 0.2.0rc1
+doi: 10.5281/zenodo.24459449
+date-released: 2026-11-23
+authors:
+  - family-names: Onishi
+    given-names: Tatsuki
+license: MIT
+repository-code: "https://github.com/bougtoir/kotha"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24459449
+    description: "Zenodo archive of release v0.2.0rc1"
+  - type: doi
+    value: 10.5281/zenodo.24459448
+    description: "Zenodo concept DOI (all versions)"

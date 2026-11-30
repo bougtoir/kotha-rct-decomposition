@@ -1,0 +1,13 @@
+KOTHA SOFTWARE GATE S2 — DEVIN HANDOFF (do not start without author approval)
+
+Base: bougtoir/wip branch devin/1795326026-kotha-software-s1 (S1), parent 694855889 (Gate 3H).
+Authority: R1/docs/software_s1/*.md. Engine: R1/code/kotha_borrow.py (SHA-256 prefix 7b7d07f4bf6e2983) — do not modify.
+
+1. Create a new branch from the S1 branch. Put the app in R1/webapp/ (static: index.html, JS, no build step if possible). No deployment, no public repo, no release until the author authorizes.
+2. Self-host Pyodide 0.26.4 + numpy + scipy in the artifact; record licences and SHA-256 of each redistributed file. Load engine unchanged.
+3. Implement MVP spec steps 1–7 exactly (KOTHA_S1_WEBAPP_MVP_SPEC.md). Stage C decision is user-authored only.
+4. Implement validator and all negative tests (VALIDATION_PROTOCOL §3).
+5. Export JSON + HTML report with app version, commit SHA, Pyodide version, inputs, decisions, results, limitations.
+6. CI: pytest; Node/Pyodide oracle vs reference_cpython.json (abs ≤1e-10) and vs R1 results files (abs ≤1e-9); headless browser smoke test.
+7. No analytics, no external requests at run time except self-hosted assets, no patient-level upload.
+8. Stop at S2 completion; S3 validation is a separate gate. Do not edit manuscript/response/cover letter. Do not claim usability or decision benefit. AE-1 remains NOT SUPPORTED. Stage C guard failed (0.4895 < 0.5).

@@ -1,0 +1,2 @@
+file,source_url,retrieved_utc,bytes,sha256,licence_or_note
+crossref/weber2021.json,https://api.crossref.org/works/10.18637/jss.v100.i19,2026-11-22T05:15:07Z,2113,0aea95ebcb613c1d4cc3e317c060491c652e9a8c25b3c7790db80b3b753fbd14,"Crossref REST API work record (metadata, CC0); used for reference weber2021 (RBesT software) added in Gate 3H"

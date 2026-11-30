@@ -1,0 +1,8 @@
+label,role,effect_measure,estimate,ci_lower,ci_upper,ci_level,source_doi,source_locator,verification_level
+CORONA 2007,rct,HR,0.95,0.86,1.05,0.95,10.1056/NEJMoa0706201,"PMID 17984166; quoted: 0.95; 95% CI, 0.86 to 1.05",full_text
+GISSI-HF 2008,rct,HR,1.0,0.898,1.122,0.955,10.1016/S0140-6736(08)61240-4,PMID 18757089; quoted: 1.00 [95.5% CI 0.898-1.122],abstract
+Mozaffarian 2004,external,HR,0.52,0.3,0.89,0.95,10.1016/j.amjcard.2004.01.039,"PMID 15110204; quoted: 0.52, 95% confidence interval 0.30 to 0.89",full_text
+Go 2006,external,HR,0.76,0.72,0.8,0.95,10.1001/jama.296.17.2105,"PMID 17077375; quoted: 0.76 [95% confidence interval, 0.72-0.80]",abstract
+Foody 2006,external,HR,0.82,0.79,0.85,0.95,10.1161/CIRCULATIONAHA.105.591446,"PMID 16490817; quoted: 0.82; 95% CI, 0.79 to 0.85",abstract
+Anker 2006 (ELITE 2),external,HR,0.66,0.47,0.93,0.95,10.1016/j.ijcard.2006.03.057,"PMID 16846656; quoted: adjusted HR 0.66, 95% CI 0.47-0.93",abstract
+Anker 2006 (5 centres),external,HR,0.58,0.44,0.77,0.95,10.1016/j.ijcard.2006.03.057,"PMID 16846656; quoted: adjusted HR 0.58, 95% CI 0.44-0.77",abstract

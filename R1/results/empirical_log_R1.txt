@@ -1,0 +1,126 @@
+{
+ "statins": {
+  "case": "statins",
+  "rct_FE": {
+   "est": 0.9725152709957819,
+   "se": 0.037535754546503416,
+   "lo": 0.9035369910562278,
+   "hi": 1.0467595258212756,
+   "z": -0.7424787679403053,
+   "p": 0.45779731120743805
+  },
+  "rct_DL": {
+   "est": 0.9725152709957819,
+   "se": 0.037535754546503416,
+   "lo": 0.9035369910562278,
+   "hi": 1.0467595258212756,
+   "z": -0.7424787679403053,
+   "p": 0.45779731120743805,
+   "tau2": 0.0,
+   "Q": 0.46333608106100405,
+   "Q_p": 0.49606896459120986,
+   "I2": 0.0,
+   "k": 2
+  },
+  "obs_DL": {
+   "est": 0.7516895307648398,
+   "se": 0.04731095569441285,
+   "lo": 0.6851211003299699,
+   "hi": 0.8247259504769745,
+   "z": -6.033103625104395,
+   "p": 1.6084020083604e-09,
+   "tau2": 0.004925537569654494,
+   "Q": 13.91733698432449,
+   "Q_p": 0.007563609307055375,
+   "I2": 71.25886939070801,
+   "k": 5
+  },
+  "external_summary": {
+   "m_E": -0.33976045451709563,
+   "V_E": 0.014790568123966855,
+   "T2_E": 0.05113679326486325,
+   "k_E": 5
+  },
+  "compatibility": {
+   "z": 0.940179348213362,
+   "p": 0.3471255730950623
+  },
+  "rct_deaths": 2788,
+  "OIS_events_0.85": 1188.6657793682664,
+  "info_fraction_events_0.85": 2.3454868882333963,
+  "info_fraction_fisher_0.85": 2.3884157718578427,
+  "OIS_events_0.9": 2828.211546097487,
+  "info_fraction_events_0.9": 0.9857819878597933,
+  "info_fraction_fisher_0.9": 1.0038245190068262,
+  "crude_proportion_RCT": 0.2908711528429838,
+  "approx_rate_RCT": 8.840876899985203,
+  "approx_rate_OBS_available": 14.286162675252461,
+  "approx_rate_ratio_RCT_over_OBS": 0.6188419592407427,
+  "legacy_crude_ratio_submitted": 0.5145207320581375,
+  "tipping_alpha_975": 0.91,
+  "tipping_alpha_95": 0.7,
+  "kotha_decision": "B2: adequate information, inadequate relevance -> borrow (robust MAP)",
+  "kotha_borrows": true,
+  "compatibility_commoneffect": {
+   "z": 1.2019289149037784,
+   "p": 0.22939107050009422
+  },
+  "compatibility_meanbased_RE": {
+   "z": 1.279493786404788,
+   "p": 0.20072322631198958
+  },
+  "compatibility_meanbased_CE": {
+   "z": 2.4504890874153693,
+   "p": 0.01426622869169811
+  },
+  "kotha_decision_commoneffect": "B2: adequate information, inadequate relevance -> borrow (robust MAP)",
+  "kotha_decision_relevance_adequate": "B1: adequate information and relevance -> RCT-only"
+ },
+ "magnesium": {
+  "case": "magnesium",
+  "OIS_events_unadj_0.85": 1188.6657793682664,
+  "OIS_events_D2adj_0.85": 19788.901332334957,
+  "info_fraction_D2adj_0.85": 0.2978437206298682,
+  "OIS_events_unadj_0.9": 2828.211546097487,
+  "OIS_events_D2adj_0.9": 47084.05020496026,
+  "info_fraction_D2adj_0.9": 0.12518039493932645,
+  "D2": 0.9399327047315157,
+  "events": 5894,
+  "external_summary": {
+   "m_E": -0.6562760944229318,
+   "V_E": 0.029251241780061388,
+   "T2_E": 0.1080431851215406,
+   "k_E": 20
+  },
+  "compatibility": {
+   "z": 1.6170470460892101,
+   "p": 0.10586812603488117
+  },
+  "tipping_alpha_975": 0.77,
+  "tipping_alpha_95": 0.66,
+  "info_fraction_fisher_large_trials_0.85": 4.036268416008212,
+  "kotha_decision": "B1: adequate information and relevance -> RCT-only",
+  "kotha_borrows": false,
+  "compatibility_commoneffect": {
+   "z": 1.895983124839623,
+   "p": 0.05796227599345148
+  },
+  "compatibility_meanbased_RE": {
+   "z": 2.5259125352258445,
+   "p": 0.01153982072470146
+  },
+  "compatibility_meanbased_CE": {
+   "z": 4.062570099706494,
+   "p": 4.853536572607057e-05
+  },
+  "kotha_decision_commoneffect": "B1: adequate information and relevance -> RCT-only"
+ },
+ "settings": {
+  "MCID": 0.85,
+  "MCID_sens": 0.9,
+  "tau_prior": [
+   "halfnormal",
+   0.5
+  ]
+ }
+}

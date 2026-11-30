@@ -1,0 +1,80 @@
+{
+ "schema": "kotha-job",
+ "schema_version": "1.0",
+ "analysis_id": "s3-n4-conflict",
+ "title": "S3 N4: single RCT, strong external conflict",
+ "target_estimand": {
+  "population": "synthetic",
+  "treatment_contrast": "synthetic treatment vs control",
+  "outcome": "synthetic outcome",
+  "follow_up": "synthetic",
+  "effect_measure": "HR",
+  "estimand_type": "ITT"
+ },
+ "clinically_relevant_ratio": 0.85,
+ "estimates": [
+  {
+   "label": "RCT a",
+   "role": "rct",
+   "effect_measure": "HR",
+   "estimate": 1.0,
+   "ci_lower": null,
+   "ci_upper": null,
+   "ci_level": null,
+   "se_log": 0.08,
+   "population": "synthetic",
+   "treatment_contrast": "synthetic treatment vs control",
+   "outcome": "synthetic outcome",
+   "follow_up": "synthetic",
+   "estimand_type": "ITT",
+   "source_doi": "not applicable (synthetic)",
+   "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+   "verification_level": "synthetic"
+  },
+  {
+   "label": "Ext a",
+   "role": "external",
+   "effect_measure": "HR",
+   "estimate": 0.5,
+   "ci_lower": null,
+   "ci_upper": null,
+   "ci_level": null,
+   "se_log": 0.05,
+   "population": "synthetic",
+   "treatment_contrast": "synthetic treatment vs control",
+   "outcome": "synthetic outcome",
+   "follow_up": "synthetic",
+   "estimand_type": "ITT",
+   "source_doi": "not applicable (synthetic)",
+   "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+   "verification_level": "synthetic"
+  },
+  {
+   "label": "Ext b",
+   "role": "external",
+   "effect_measure": "HR",
+   "estimate": 0.55,
+   "ci_lower": null,
+   "ci_upper": null,
+   "ci_level": null,
+   "se_log": 0.06,
+   "population": "synthetic",
+   "treatment_contrast": "synthetic treatment vs control",
+   "outcome": "synthetic outcome",
+   "follow_up": "synthetic",
+   "estimand_type": "ITT",
+   "source_doi": "not applicable (synthetic)",
+   "source_locator": "R1/kotha_pkg/tools/s3_independent/make_cases.py",
+   "verification_level": "synthetic"
+  }
+ ],
+ "stage_c": {
+  "judgement": "not_credible",
+  "reasons": {
+   "confounding": "synthetic: external sources assumed confounded"
+  },
+  "uncertainty": "low",
+  "assessor": "S3 validator",
+  "date": "2026-11-22"
+ }
+}

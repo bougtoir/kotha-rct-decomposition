@@ -1,0 +1,22 @@
+KOTHA GATE 2B HANDOFF (manuscript reconstruction) -- DO NOT START WITHOUT AUTHOR AUTHORISATION
+=================================================================================================
+Prerequisites: author decisions A-1..A-4 (KOTHA_GATE2A_MASTER_REPORT.md sec.5).
+
+Inputs (all under rct-decomposition/R1/):
+  results/empirical_results_R1.json, results/*.csv     -> every number in text must be read from here (no hard-coding)
+  tables/TableR1_*.csv/md                               -> manuscript tables
+  figures/Fig1..7_R1_*.png                              -> figures (submit as separate files; editable PPTX also)
+  docs/*.md                                              -> scientific content and evidence map
+
+Tasks:
+ 1. Verify current JBS / Taylor & Francis instructions (abstract format/length, reference style, figure specs, data-availability statement) BEFORE writing.
+ 2. New manuscript file under R1/manuscript/ (never overwrite 05_paper_jbs.md or submitted docx).
+    Structure: Introduction (problem = under-represented populations; estimand) / Methods (stages A-F, estimators, OIS/TSA formulas, simulation ADEMP) /
+    Case studies (corrected data, MAGIC) / Simulation results / Prospective design illustration / Discussion (no superiority; failure modes; U-c non-identifiability) / Limitations.
+ 3. Replace neologisms ("structural information loss", "Hermeneutic", "KOTHA-enhanced certainty") with standard terms; Module H -> auxiliary indirectness/imprecision assessment mapped to GRADE, not a re-rating.
+ 4. Build docx with a fixed generator (Gate 1 run-order bug); no hard line wraps; cite every figure/table in text.
+ 5. Response-to-reviewers letter from KOTHA_REVIEWER_RESPONSE_EVIDENCE_MAP.md; explicit correction disclosure (statin deaths, Mg set, observational values, withdrawn 0.51 ratio).
+ 6. Cover letter; title change (A-2).
+ 7. Run critical reviewer-perspective review before final packaging; then package zip.
+ 8. Sync public deliverables (code/data/figures/results) to the public mirror (repo name without journal name).
+Known open limitations to state: abstract-level source verification; HR/OR scale mixing for statins; bias modelled as additive shift; conservative RE RCT-only comparator with few trials.

@@ -1,0 +1,180 @@
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=77
+  - wheel
+* Getting build dependencies for sdist...
+running egg_info
+creating src/kotha.egg-info
+writing src/kotha.egg-info/PKG-INFO
+writing dependency_links to src/kotha.egg-info/dependency_links.txt
+writing entry points to src/kotha.egg-info/entry_points.txt
+writing requirements to src/kotha.egg-info/requires.txt
+writing top-level names to src/kotha.egg-info/top_level.txt
+writing manifest file 'src/kotha.egg-info/SOURCES.txt'
+reading manifest file 'src/kotha.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'src/kotha.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+  - wheel==0.48.0
+* Building sdist...
+running sdist
+running egg_info
+writing src/kotha.egg-info/PKG-INFO
+writing dependency_links to src/kotha.egg-info/dependency_links.txt
+writing entry points to src/kotha.egg-info/entry_points.txt
+writing requirements to src/kotha.egg-info/requires.txt
+writing top-level names to src/kotha.egg-info/top_level.txt
+reading manifest file 'src/kotha.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'src/kotha.egg-info/SOURCES.txt'
+running check
+creating kotha-0.2.0rc1
+creating kotha-0.2.0rc1/src/kotha
+creating kotha-0.2.0rc1/src/kotha.egg-info
+creating kotha-0.2.0rc1/src/kotha/_engine
+creating kotha-0.2.0rc1/src/kotha/schemas
+creating kotha-0.2.0rc1/tests
+copying files to kotha-0.2.0rc1...
+copying LICENSE -> kotha-0.2.0rc1
+copying README.md -> kotha-0.2.0rc1
+copying pyproject.toml -> kotha-0.2.0rc1
+copying src/kotha/__init__.py -> kotha-0.2.0rc1/src/kotha
+copying src/kotha/__main__.py -> kotha-0.2.0rc1/src/kotha
+copying src/kotha/_build_info.json -> kotha-0.2.0rc1/src/kotha
+copying src/kotha/analysis.py -> kotha-0.2.0rc1/src/kotha
+copying src/kotha/cli.py -> kotha-0.2.0rc1/src/kotha
+copying src/kotha/contract.py -> kotha-0.2.0rc1/src/kotha
+copying src/kotha/csvio.py -> kotha-0.2.0rc1/src/kotha
+copying src/kotha/report.py -> kotha-0.2.0rc1/src/kotha
+copying src/kotha/texts.py -> kotha-0.2.0rc1/src/kotha
+copying src/kotha/validate.py -> kotha-0.2.0rc1/src/kotha
+copying src/kotha/verify.py -> kotha-0.2.0rc1/src/kotha
+copying src/kotha/webapi.py -> kotha-0.2.0rc1/src/kotha
+copying src/kotha.egg-info/PKG-INFO -> kotha-0.2.0rc1/src/kotha.egg-info
+copying src/kotha.egg-info/SOURCES.txt -> kotha-0.2.0rc1/src/kotha.egg-info
+copying src/kotha.egg-info/dependency_links.txt -> kotha-0.2.0rc1/src/kotha.egg-info
+copying src/kotha.egg-info/entry_points.txt -> kotha-0.2.0rc1/src/kotha.egg-info
+copying src/kotha.egg-info/requires.txt -> kotha-0.2.0rc1/src/kotha.egg-info
+copying src/kotha.egg-info/top_level.txt -> kotha-0.2.0rc1/src/kotha.egg-info
+copying src/kotha/_engine/__init__.py -> kotha-0.2.0rc1/src/kotha/_engine
+copying src/kotha/_engine/kotha_borrow.py -> kotha-0.2.0rc1/src/kotha/_engine
+copying src/kotha/schemas/kotha-job-1.0.json -> kotha-0.2.0rc1/src/kotha/schemas
+copying src/kotha/schemas/kotha-result-1.0.json -> kotha-0.2.0rc1/src/kotha/schemas
+copying tests/test_package.py -> kotha-0.2.0rc1/tests
+Writing kotha-0.2.0rc1/setup.cfg
+Creating tar archive
+removing 'kotha-0.2.0rc1' (and everything under it)
+* Building wheel from sdist
+* Creating isolated environment: venv+pip...
+* Installing packages in isolated environment:
+  - setuptools>=77
+  - wheel
+* Getting build dependencies for wheel...
+running egg_info
+writing src/kotha.egg-info/PKG-INFO
+writing dependency_links to src/kotha.egg-info/dependency_links.txt
+writing entry points to src/kotha.egg-info/entry_points.txt
+writing requirements to src/kotha.egg-info/requires.txt
+writing top-level names to src/kotha.egg-info/top_level.txt
+reading manifest file 'src/kotha.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'src/kotha.egg-info/SOURCES.txt'
+* Installed build dependency versions:
+  - setuptools==84.2.1
+  - wheel==0.48.0
+* Building wheel...
+running bdist_wheel
+running build
+running build_py
+creating build/lib/kotha
+copying src/kotha/texts.py -> build/lib/kotha
+copying src/kotha/report.py -> build/lib/kotha
+copying src/kotha/webapi.py -> build/lib/kotha
+copying src/kotha/cli.py -> build/lib/kotha
+copying src/kotha/contract.py -> build/lib/kotha
+copying src/kotha/analysis.py -> build/lib/kotha
+copying src/kotha/__main__.py -> build/lib/kotha
+copying src/kotha/__init__.py -> build/lib/kotha
+copying src/kotha/verify.py -> build/lib/kotha
+copying src/kotha/csvio.py -> build/lib/kotha
+copying src/kotha/validate.py -> build/lib/kotha
+creating build/lib/kotha/_engine
+copying src/kotha/_engine/kotha_borrow.py -> build/lib/kotha/_engine
+copying src/kotha/_engine/__init__.py -> build/lib/kotha/_engine
+running egg_info
+writing src/kotha.egg-info/PKG-INFO
+writing dependency_links to src/kotha.egg-info/dependency_links.txt
+writing entry points to src/kotha.egg-info/entry_points.txt
+writing requirements to src/kotha.egg-info/requires.txt
+writing top-level names to src/kotha.egg-info/top_level.txt
+reading manifest file 'src/kotha.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file 'src/kotha.egg-info/SOURCES.txt'
+copying src/kotha/_build_info.json -> build/lib/kotha
+creating build/lib/kotha/schemas
+copying src/kotha/schemas/kotha-job-1.0.json -> build/lib/kotha/schemas
+copying src/kotha/schemas/kotha-result-1.0.json -> build/lib/kotha/schemas
+installing to build/bdist.linux-x86_64/wheel
+running install
+running install_lib
+creating build/bdist.linux-x86_64/wheel
+creating build/bdist.linux-x86_64/wheel/kotha
+creating build/bdist.linux-x86_64/wheel/kotha/_engine
+copying build/lib/kotha/_engine/kotha_borrow.py -> build/bdist.linux-x86_64/wheel/./kotha/_engine
+copying build/lib/kotha/_engine/__init__.py -> build/bdist.linux-x86_64/wheel/./kotha/_engine
+copying build/lib/kotha/texts.py -> build/bdist.linux-x86_64/wheel/./kotha
+copying build/lib/kotha/report.py -> build/bdist.linux-x86_64/wheel/./kotha
+copying build/lib/kotha/webapi.py -> build/bdist.linux-x86_64/wheel/./kotha
+copying build/lib/kotha/cli.py -> build/bdist.linux-x86_64/wheel/./kotha
+copying build/lib/kotha/contract.py -> build/bdist.linux-x86_64/wheel/./kotha
+copying build/lib/kotha/analysis.py -> build/bdist.linux-x86_64/wheel/./kotha
+copying build/lib/kotha/_build_info.json -> build/bdist.linux-x86_64/wheel/./kotha
+copying build/lib/kotha/__main__.py -> build/bdist.linux-x86_64/wheel/./kotha
+copying build/lib/kotha/__init__.py -> build/bdist.linux-x86_64/wheel/./kotha
+creating build/bdist.linux-x86_64/wheel/kotha/schemas
+copying build/lib/kotha/schemas/kotha-job-1.0.json -> build/bdist.linux-x86_64/wheel/./kotha/schemas
+copying build/lib/kotha/schemas/kotha-result-1.0.json -> build/bdist.linux-x86_64/wheel/./kotha/schemas
+copying build/lib/kotha/verify.py -> build/bdist.linux-x86_64/wheel/./kotha
+copying build/lib/kotha/csvio.py -> build/bdist.linux-x86_64/wheel/./kotha
+copying build/lib/kotha/validate.py -> build/bdist.linux-x86_64/wheel/./kotha
+running install_egg_info
+Copying src/kotha.egg-info to build/bdist.linux-x86_64/wheel/./kotha-0.2.0rc1-py3.12.egg-info
+running install_scripts
+creating build/bdist.linux-x86_64/wheel/kotha-0.2.0rc1.dist-info/WHEEL
+creating '<local>' and adding 'build/bdist.linux-x86_64/wheel' to it
+adding 'kotha/__init__.py'
+adding 'kotha/__main__.py'
+adding 'kotha/_build_info.json'
+adding 'kotha/analysis.py'
+adding 'kotha/cli.py'
+adding 'kotha/contract.py'
+adding 'kotha/csvio.py'
+adding 'kotha/report.py'
+adding 'kotha/texts.py'
+adding 'kotha/validate.py'
+adding 'kotha/verify.py'
+adding 'kotha/webapi.py'
+adding 'kotha/_engine/__init__.py'
+adding 'kotha/_engine/kotha_borrow.py'
+adding 'kotha/schemas/kotha-job-1.0.json'
+adding 'kotha/schemas/kotha-result-1.0.json'
+adding 'kotha-0.2.0rc1.dist-info/licenses/LICENSE'
+adding 'kotha-0.2.0rc1.dist-info/METADATA'
+adding 'kotha-0.2.0rc1.dist-info/WHEEL'
+adding 'kotha-0.2.0rc1.dist-info/entry_points.txt'
+adding 'kotha-0.2.0rc1.dist-info/top_level.txt'
+adding 'kotha-0.2.0rc1.dist-info/RECORD'
+removing build/bdist.linux-x86_64/wheel
+Successfully built kotha-0.2.0rc1.tar.gz and kotha-0.2.0rc1-py3-none-any.whl
+{
+ "kotha_version": "0.2.0rc1",
+ "schema_version": "1.0",
+ "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+ "source_commit": "b1659165b6ba2ecb1dae0fe41c5ddca069724188",
+ "source_dirty": false,
+ "pyodide_version": "0.26.4",
+ "kotha_src_zip_sha256": "273f9d1927234356c8ad92cf610efd21d54c74883c664085869d10dee0a8e0b8",
+ "wheel": "kotha-0.2.0rc1-py3-none-any.whl"
+} 
+files: 45 bytes: 79382793

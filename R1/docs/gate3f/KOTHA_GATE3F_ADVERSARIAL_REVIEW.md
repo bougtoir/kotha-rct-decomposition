@@ -1,0 +1,12 @@
+# Gate 3F — Adversarial review (hostile referee)
+
+1. **"You chose 0.52 because it is the least extreme Mozaffarian estimate."** Partly fair: 0.52 was used from Gate 2A. Gate 3F writes the extraction rule down (abstract-reported estimate after the most extensive confounding control) and shows all alternatives. Every alternative gives robust MAP HR 0.95 (0.949–0.953 vs 0.945) and none gives P(benefit) > 0.975 at any weight; the conclusion does not depend on the choice. The rule is disclosed as a Gate 3F rule, not as part of the original protocol.
+2. **"A time-varying as-treated cohort inside an amlodipine trial cannot be pooled with ITT trials."** Agreed, and now stated in MS 2.4. The paper never uses the observational evidence for its primary statin inference; it is a sensitivity analysis, and the compatibility test is described as necessary but not sufficient.
+3. **"Most observational inputs are abstract-only."** True: 1 statin source full-text verified, CORONA arm sizes secondary-verified, 6 statin sources abstract-verified with deaths/follow-up unverified for Foody, Anker (×2) and Horwich. These missing items are not used in any estimate; they affect only descriptive event-rate rows. Remedy: supply full texts; no estimate would change unless an abstract HR differs from the full text.
+4. **"KOTHA adds nothing over robust MAP."** The manuscript says no net benefit was demonstrated (Abstract, 3.5, 4.1, cover letter). This remains the main weakness for AE-1, and Gate 3F does not change it.
+5. **"Stage C failed its own guard."** Retained as a failed criterion (0.4895 < 0.5); thresholds were not re-tuned.
+6. **"Approximate event rate for Mozaffarian (27.6) differs from the paper (29/100 py)."** Disclosed; approximation applied uniformly and used only in the illustrative design example.
+7. **"Public reproducibility is asserted but not shown."** A clean public-clone reproduction has not been run because public-mirror sync is not authorized. The data-availability statement should not be read as verified until that is done.
+8. **Formatting.** TNR 12 pt body, 10 pt captions, native OMML, no Markdown artefacts or manual character spacing (audit_docs_R1). JBS's current instructions remain unverified (HTTP 403); the abstract is 249 words against the archived 250-word limit.
+
+Residual risk: re-review may still reject on AE-1 grounds (contribution narrower than requested). The response states this openly rather than overstating.

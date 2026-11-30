@@ -1,0 +1,729 @@
+{
+ "base": "http://127.0.0.1:8790/",
+ "checks": {
+  "runtime_ready_and_selfcheck": {
+   "pass": true,
+   "detail": {
+    "ok": true,
+    "n_values": 134,
+    "max_abs_diff": 0,
+    "worst_path": "results.rct_only.ratio_median",
+    "tolerance": 1e-10,
+    "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+    "engine_matches_frozen_r1": true
+   }
+  },
+  "cold_load_under_60s": {
+   "pass": true,
+   "detail": 12.01
+  },
+  "web_vs_cpython_statins": {
+   "pass": true,
+   "detail": {
+    "max_abs_diff": 1.9984014443252818e-15,
+    "input_hash_equal": true,
+    "access_path": "web-pyodide"
+   }
+  },
+  "label_statins": {
+   "pass": true,
+   "detail": "exploratory"
+  },
+  "web_vs_cpython_magnesium": {
+   "pass": true,
+   "detail": {
+    "max_abs_diff": 0.0,
+    "input_hash_equal": true,
+    "access_path": "web-pyodide"
+   }
+  },
+  "label_magnesium": {
+   "pass": true,
+   "detail": "exploratory"
+  },
+  "web_vs_cpython_synthetic_credible": {
+   "pass": true,
+   "detail": {
+    "max_abs_diff": 0.0,
+    "input_hash_equal": true,
+    "access_path": "web-pyodide"
+   }
+  },
+  "label_synthetic_credible": {
+   "pass": true,
+   "detail": "supported_by_recorded_design_judgement"
+  },
+  "web_vs_cpython_synthetic_not_credible": {
+   "pass": true,
+   "detail": {
+    "max_abs_diff": 6.938893903907228e-17,
+    "input_hash_equal": true,
+    "access_path": "web-pyodide"
+   }
+  },
+  "label_synthetic_not_credible": {
+   "pass": true,
+   "detail": "exploratory"
+  },
+  "local_runner_ok": {
+   "pass": true,
+   "detail": [
+    0,
+    0
+   ]
+  },
+  "roundtrip_import_verified": {
+   "pass": true,
+   "detail": "Imported result: schema, version, analysis ID, input hash and result hash verified against the job in this form. This confirms identity of inputs, not correctness or causal validity. Computed by: pyth"
+  },
+  "roundtrip_local_vs_web_numeric": {
+   "pass": true,
+   "detail": null
+  },
+  "tampered_result_rejected": {
+   "pass": true,
+   "detail": "Result rejected; nothing is displayed.\n\nIntegrity errors (1)\n\nE_RESULT_HASH result_hash: result_hash does not match the result content (file altered or corrupted)"
+  },
+  "incompatible_schema_rejected": {
+   "pass": true,
+   "detail": "Result rejected; nothing is displayed.\n\nIntegrity errors (1)\n\nE_VERSION schema_version: unsupported schema_version '9.9'; this build reads 1.0"
+  },
+  "mismatched_analysis_id_rejected": {
+   "pass": true,
+   "detail": "Result rejected; nothing is displayed.\n\nIntegrity errors (2)\n\nE_ANALYSIS_ID analysis_id: result analysis_id does not match the job in this session\nE_INPUT_HASH input_hash: result was computed from dif"
+  },
+  "modified_job_vs_result_rejected": {
+   "pass": true,
+   "detail": null
+  },
+  "settingless_job_roundtrip_verified": {
+   "pass": true,
+   "detail": "Imported result: schema, version, analysis ID, input hash and result hash verified against the job in this form. This confirms identity of inputs, not correctness or causal validity. Computed by: pyth"
+  },
+  "ui_negative_E_MEASURE_MIXED": {
+   "pass": true,
+   "detail": "Errors (1)\n\nE_MEASURE_MIXED estimates: all estimates must use the target effect measure; found ['HR', 'OR']\n\nWarnings: none\n\nFlags (5)\n\nF_SYNTHETIC estimates[0]"
+  },
+  "ui_negative_E_SE_INVALID": {
+   "pass": true,
+   "detail": "Errors (1)\n\nE_SE_INVALID estimates[0].se_log: se_log must be > 0\n\nWarnings: none\n\nFlags (5)\n\nF_SYNTHETIC estimates[0]: synthetic illustrative value, not real da"
+  },
+  "ui_negative_E_ESTIMATE_NONNUMERIC": {
+   "pass": true,
+   "detail": "Errors (1)\n\nE_ESTIMATE_NONNUMERIC estimates[0].estimate: must be a finite number\n\nWarnings: none\n\nFlags (5)\n\nF_SYNTHETIC estimates[0]: synthetic illustrative va"
+  },
+  "ui_negative_E_ESTIMATE_MISSING": {
+   "pass": true,
+   "detail": "Errors (1)\n\nE_ESTIMATE_MISSING estimates[0].estimate: point estimate is required\n\nWarnings: none\n\nFlags (5)\n\nF_SYNTHETIC estimates[0]: synthetic illustrative va"
+  },
+  "ui_negative_E_CI_LEVEL_95": {
+   "pass": true,
+   "detail": "Errors (1)\n\nE_CI_LEVEL estimates[0].ci_level: ci_level must be a proportion in (0, 1) (did you mean 0.95?)\n\nWarnings: none\n\nFlags (5)\n\nF_SYNTHETIC estimates[0]: synthetic illustrative value, not real "
+  },
+  "ui_negative_E_CI_ORDER": {
+   "pass": true,
+   "detail": null
+  },
+  "ui_negative_credible_without_reason": {
+   "pass": true,
+   "detail": null
+  },
+  "missing_stage_c_exploratory": {
+   "pass": true,
+   "detail": null
+  },
+  "stage_c_draft_notes_kept": {
+   "pass": true,
+   "detail": {
+    "judgement": null,
+    "reasons": {},
+    "uncertainty": "draft note",
+    "assessor": null,
+    "date": "2026-11-22"
+   }
+  },
+  "missing_locator_flagged": {
+   "pass": true,
+   "detail": null
+  },
+  "one_external_warning": {
+   "pass": true,
+   "detail": null
+  },
+  "csv_E_CSV_BOM": {
+   "pass": true,
+   "detail": "CSV rejected: E_CSV_BOM: file starts with a UTF-8 byte-order mark; save as UTF-8 without BOM"
+  },
+  "csv_E_CSV_DELIMITER": {
+   "pass": true,
+   "detail": "CSV rejected (1)\n\nE_CSV_DELIMITER csv: columns must be separated by commas"
+  },
+  "csv_E_CSV_COLUMNS": {
+   "pass": true,
+   "detail": "CSV rejected (1)\n\nE_CSV_COLUMNS csv: columns must be exactly label, role, effect_measure, estimate, ci_lower, ci_upper, ci_level, se_log, population, "
+  },
+  "csv_E_CSV_EMPTY": {
+   "pass": true,
+   "detail": "CSV rejected (1)\n\nE_CSV_EMPTY csv: file is empty"
+  },
+  "csv_import_and_W_ROWS": {
+   "pass": true,
+   "detail": null
+  },
+  "unsafe_html_not_executed": {
+   "pass": true,
+   "detail": []
+  },
+  "form_cleared_after_reload": {
+   "pass": true,
+   "detail": null
+  },
+  "keyboard_skip_link_first": {
+   "pass": true,
+   "detail": [
+    "A|Skip to main content",
+    "btn-clear|Clear all inputs",
+    "SUMMARY|Runtime and self-check details"
+   ]
+  },
+  "keyboard_load_example": {
+   "pass": true,
+   "detail": null
+  },
+  "no_persistent_storage": {
+   "pass": true,
+   "detail": {
+    "ls": 0,
+    "ss": 0,
+    "idb": 0,
+    "caches": 0,
+    "cookies": 0
+   }
+  },
+  "clear_button": {
+   "pass": true,
+   "detail": null
+  },
+  "no_csp_violations": {
+   "pass": true,
+   "detail": []
+  },
+  "selfcheck_failure_blocks_results": {
+   "pass": true,
+   "detail": "Computation unavailable: numerical self-check failed (max |diff| 0.000001000000 > 1e-10). Results are not shown. Use the local Python runner."
+  },
+  "slow_load_fallback_shown_then_ready": {
+   "pass": true,
+   "detail": "Still loading after 1 s. You can keep waiting, retry, or run the same analysis with the local Python runner (see \u201cLocal runner\u201d below)."
+  },
+  "axe_wcag21aa_no_violations": {
+   "pass": true,
+   "detail": []
+  },
+  "network_same_origin_only": {
+   "pass": true,
+   "detail": []
+  },
+  "no_console_errors": {
+   "pass": true,
+   "detail": []
+  }
+ },
+ "requests": [
+  {
+   "url": "http://127.0.0.1:8790/index.html",
+   "type": "document",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/app.css",
+   "type": "stylesheet",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/app.js",
+   "type": "script",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/manifest.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/manifest.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/worker.js",
+   "type": "script",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide.js",
+   "type": "other",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/python_stdlib.zip",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide.asm.wasm",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide-lock.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide.asm.js",
+   "type": "other",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/openblas-0.3.26.zip",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/py/kotha-src.zip",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_result.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/statins_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/magnesium_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_not_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/statins_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/index.html",
+   "type": "document",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/app.css",
+   "type": "stylesheet",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/app.js",
+   "type": "script",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/manifest.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/manifest.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/worker.js",
+   "type": "script",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide.js",
+   "type": "other",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/python_stdlib.zip",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide.asm.wasm",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide-lock.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide.asm.js",
+   "type": "other",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/openblas-0.3.26.zip",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/py/kotha-src.zip",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_result.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/statins_job.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/index.html",
+   "type": "document",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/app.css",
+   "type": "stylesheet",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/app.js",
+   "type": "script",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/manifest.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/manifest.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/worker.js",
+   "type": "script",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide.js",
+   "type": "other",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/python_stdlib.zip",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide.asm.wasm",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide-lock.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide.asm.js",
+   "type": "other",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/openblas-0.3.26.zip",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/py/kotha-src.zip",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_result.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/index.html",
+   "type": "document",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/app.css",
+   "type": "stylesheet",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/app.js",
+   "type": "script",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/manifest.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/manifest.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/worker.js",
+   "type": "script",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide.js",
+   "type": "other",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/python_stdlib.zip",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide.asm.wasm",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide-lock.json",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/pyodide.asm.js",
+   "type": "other",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/pyodide/openblas-0.3.26.zip",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/py/kotha-src.zip",
+   "type": "fetch",
+   "method": "GET"
+  },
+  {
+   "url": "http://127.0.0.1:8790/examples/synthetic_credible_result.json",
+   "type": "fetch",
+   "method": "GET"
+  }
+ ],
+ "console_errors": [],
+ "browser": "Chrome 156.0.8078.47",
+ "cold_load": {
+  "wall_s": 12.006243228912354,
+  "times": {
+   "core_s": 3.9021000000014903,
+   "numpy_scipy_s": 2.544199999999255,
+   "selfcheck_s": 0.7681000000014901,
+   "total_s": 11.602900000002235
+  },
+  "selfcheck": {
+   "ok": true,
+   "n_values": 134,
+   "max_abs_diff": 0,
+   "worst_path": "results.rct_only.ratio_median",
+   "tolerance": 1e-10,
+   "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+   "engine_matches_frozen_r1": true
+  },
+  "main_target_encoded_bytes": 32807
+ },
+ "compute_s": {
+  "statins": 0.8082180023193359,
+  "magnesium": 0.7920920848846436,
+  "synthetic_credible": 0.9440274238586426,
+  "synthetic_not_credible": 0.7471859455108643
+ },
+ "main_thread_js_heap_used_bytes": 3474608,
+ "local_runner_stdout": [
+  "errors: 0\nwarnings: 0\nflags: 5\n  F_SYNTHETIC                estimates[0]: synthetic illustrative value, not real data\n  F_SYNTHETIC                estimates[1]: synthetic illustrative value, not real data\n  F_SYNTHETIC                estimates[2]: synthetic illustrative value, not real data\n  F_SYNTHETIC                estimates[3]: synthetic illustrative value, not real data\n  F_SYNTHETIC                estimates[4]: synthetic illustrative value, not real data\n",
+  "analysis synthetic-compatible sha256:a432cd308df81007b0e0f852884ac8b6424835d205d3bae84b1931d9985b2887\nRCT-only median ratio 0.973 (0.618-1.538); borrowing status: supported_by_recorded_design_judgement\nwrote /home/ubuntu/repos/wip/rct-decomposition/R1/webapp/qc/tmp/kotha_result.json\n"
+ ],
+ "warm_load": {
+  "wall_s": 11.148414611816406,
+  "times": {
+   "core_s": 3.140099999997765,
+   "numpy_scipy_s": 2.5935,
+   "selfcheck_s": 0.7426000000014901,
+   "total_s": 10.862699999999254
+  }
+ },
+ "tab_order_first12": [
+  "A|Skip to main content",
+  "btn-clear|Clear all inputs",
+  "SUMMARY|Runtime and self-check details",
+  "example|\u2014 choose \u2014Statins in heart fai",
+  "btn-example|Load",
+  "file-job|",
+  "analysis_id|",
+  "title|",
+  "clinically_relevant_ratio|",
+  "t_population|",
+  "t_treatment_contrast|",
+  "t_outcome|"
+ ],
+ "storage": {
+  "ls": 0,
+  "ss": 0,
+  "idb": 0,
+  "caches": 0,
+  "cookies": 0
+ },
+ "csp_violations": [],
+ "axe": {
+  "v": [],
+  "passes": 31,
+  "incomplete": [
+   "color-contrast"
+  ],
+  "version": "4.10.2"
+ },
+ "request_hosts": [
+  "127.0.0.1:8790"
+ ],
+ "n_requests": 84
+}

@@ -1,0 +1,592 @@
+build	Set up job	﻿2026-11-23T08:16:10.2193622Z Current runner version: '2.338.2'
+build	Set up job	2026-11-23T08:16:10.2211033Z ##[group]Runner Image Provisioner
+build	Set up job	2026-11-23T08:16:10.2211598Z Hosted Compute Agent
+build	Set up job	2026-11-23T08:16:10.2212013Z Version: 20261111.635
+build	Set up job	2026-11-23T08:16:10.2212384Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+build	Set up job	2026-11-23T08:16:10.2212791Z Build Date: 2026-11-11T01:49:01Z
+build	Set up job	2026-11-23T08:16:10.2213207Z Worker ID: {edd616df-0d66-4aa2-8d6f-a7383735ca87}
+build	Set up job	2026-11-23T08:16:10.2213605Z Region: centralus
+build	Set up job	2026-11-23T08:16:10.2214168Z Cloud: Azure
+build	Set up job	2026-11-23T08:16:10.2214523Z ##[endgroup]
+build	Set up job	2026-11-23T08:16:10.2215288Z ##[group]Operating System
+build	Set up job	2026-11-23T08:16:10.2215746Z Ubuntu
+build	Set up job	2026-11-23T08:16:10.2216048Z 26.04.1
+build	Set up job	2026-11-23T08:16:10.2216367Z LTS
+build	Set up job	2026-11-23T08:16:10.2216704Z ##[endgroup]
+build	Set up job	2026-11-23T08:16:10.2217037Z ##[group]Runner Image
+build	Set up job	2026-11-23T08:16:10.2217397Z Image: ubuntu-26.04
+build	Set up job	2026-11-23T08:16:10.2217732Z Version: 20261116.202.1
+build	Set up job	2026-11-23T08:16:10.2218341Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261116.202/images/ubuntu/Ubuntu2604-Readme.md
+build	Set up job	2026-11-23T08:16:10.2219346Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261116.202
+build	Set up job	2026-11-23T08:16:10.2219897Z ##[endgroup]
+build	Set up job	2026-11-23T08:16:10.2220564Z ##[group]GITHUB_TOKEN Permissions
+build	Set up job	2026-11-23T08:16:10.2221880Z Contents: read
+build	Set up job	2026-11-23T08:16:10.2222228Z Metadata: read
+build	Set up job	2026-11-23T08:16:10.2222546Z ##[endgroup]
+build	Set up job	2026-11-23T08:16:10.2224082Z Secret source: Actions
+build	Set up job	2026-11-23T08:16:10.2224628Z Cache mode: write
+build	Set up job	2026-11-23T08:16:10.2225312Z Prepare workflow directory
+build	Set up job	2026-11-23T08:16:10.2802848Z Prepare all required actions
+build	Set up job	2026-11-23T08:16:10.2844261Z Getting action download info
+build	Set up job	2026-11-23T08:16:10.5387282Z Download action repository 'actions/checkout@11d5960a326750d5838078e36cf38b85af677262' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+build	Set up job	2026-11-23T08:16:10.6068993Z Download action repository 'actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+build	Set up job	2026-11-23T08:16:10.6831354Z Download action repository 'actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa' (SHA:56afc609e74202658d3ffba0e8f6dda462b719fa)
+build	Set up job	2026-11-23T08:16:10.9194626Z Getting action download info
+build	Set up job	2026-11-23T08:16:11.0222681Z Download action repository 'actions/upload-artifact@v4' (SHA:ea165f8d65b6e75b540449e92b4886f43607fa02)
+build	Set up job	2026-11-23T08:16:11.1746213Z Complete job name: build
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-23T08:16:11.2979158Z ##[group]Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2979812Z with:
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2980065Z   repository: bougtoir/kotha
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2982279Z   token: ***
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2982520Z   ssh-strict: true
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2982766Z   ssh-user: git
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2983014Z   persist-credentials: true
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2983286Z   clean: true
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2983535Z   sparse-checkout-cone-mode: true
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2983953Z   fetch-depth: 1
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2984197Z   fetch-tags: false
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2984450Z   show-progress: true
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2984722Z   lfs: false
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2984955Z   submodules: false
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2985225Z   set-safe-directory: true
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2985514Z   allow-unsafe-pr-checkout: false
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.2985893Z ##[endgroup]
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5174475Z Syncing repository: bougtoir/kotha
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5175632Z ##[group]Getting Git version info
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5175975Z Working directory is '/home/runner/work/kotha/kotha'
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5176564Z [command]/usr/bin/git version
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5177378Z git version 2.56.1
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5188209Z ##[endgroup]
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5196390Z Temporarily overriding HOME='/home/runner/work/_temp/160be29a-f177-4dda-9522-9118404e6568' before making global git config changes
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5197200Z Adding repository directory to the temporary git global config as a safe directory
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5199294Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kotha/kotha
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5248783Z Deleting the contents of '/home/runner/work/kotha/kotha'
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5250616Z ##[group]Initializing the repository
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5253031Z [command]/usr/bin/git init /home/runner/work/kotha/kotha
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5339050Z hint: Using 'master' as the name for the initial branch. This default branch name
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5339639Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5340142Z hint: to use in all of your new repositories, which will suppress this warning,
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5340546Z hint: call:
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5340764Z hint:
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5341051Z hint: 	git config --global init.defaultBranch <name>
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5341378Z hint:
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5341683Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5342161Z hint: 'development'. The just-created branch can be renamed via this command:
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5342541Z hint:
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5342765Z hint: 	git branch -m <name>
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5343031Z hint:
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5343360Z hint: Disable this message with "git config set advice.defaultBranchName false"
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5350842Z Initialized empty Git repository in /home/runner/work/kotha/kotha/.git/
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5357233Z [command]/usr/bin/git remote add origin https://github.com/bougtoir/kotha
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5398542Z ##[endgroup]
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5399013Z ##[group]Disabling automatic garbage collection
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5400348Z [command]/usr/bin/git config --local gc.auto 0
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5423938Z ##[endgroup]
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5424357Z ##[group]Setting up auth
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5427491Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5449891Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5782140Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5805525Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.5999936Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.6024102Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.6217618Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.6246926Z ##[endgroup]
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.6247554Z ##[group]Fetching the repository
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.6254295Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +b1659165b6ba2ecb1dae0fe41c5ddca069724188:refs/remotes/origin/main
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9670163Z From https://github.com/bougtoir/kotha
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9672185Z  * [new ref]         b1659165b6ba2ecb1dae0fe41c5ddca069724188 -> origin/main
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9675407Z ##[endgroup]
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9676468Z ##[group]Determining the checkout info
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9677533Z ##[endgroup]
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9681558Z [command]/usr/bin/git sparse-checkout disable
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9726757Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9749876Z ##[group]Checking out the ref
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9752179Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9918071Z Switched to a new branch 'main'
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9922634Z branch 'main' set up to track 'origin/main'.
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9928089Z ##[endgroup]
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9959233Z [command]/usr/bin/git log -1 --format=%H
+build	Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:11.9977854Z b1659165b6ba2ecb1dae0fe41c5ddca069724188
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	﻿2026-11-23T08:16:12.0844414Z ##[group]Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.0845462Z with:
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.0845983Z   python-version: 3.12
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.0846571Z   check-latest: false
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.0851992Z   token: ***
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.0852543Z   update-environment: true
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.0853184Z   allow-prereleases: false
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.0853892Z   freethreaded: false
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.0854466Z ##[endgroup]
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.1678066Z ##[group]Installed versions
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.1763952Z (node:2196) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.1766455Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.1767878Z Successfully set up CPython (3.12.16)
+build	Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:12.1769527Z ##[endgroup]
+build	Run python -m pip install -r webapp/requirements-build.txt	﻿2026-11-23T08:16:12.2092725Z ##[group]Run python -m pip install -r webapp/requirements-build.txt
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:12.2094141Z [36;1mpython -m pip install -r webapp/requirements-build.txt[0m
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:12.2135780Z shell: /usr/bin/bash -e {0}
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:12.2136424Z env:
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:12.2137064Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:12.2138137Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:12.2139205Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:12.2140166Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:12.2141136Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:12.2142156Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:12.2142984Z ##[endgroup]
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.4395471Z Collecting numpy>=1.24 (from -r webapp/requirements-build.txt (line 2))
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.4949142Z   Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.5704980Z Collecting scipy>=1.10 (from -r webapp/requirements-build.txt (line 3))
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.5809679Z   Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.6204075Z Collecting build>=1 (from -r webapp/requirements-build.txt (line 4))
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.6308870Z   Downloading build-1.6.1-py3-none-any.whl.metadata (5.6 kB)
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.6545532Z Collecting packaging>=24.0 (from build>=1->-r webapp/requirements-build.txt (line 4))
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.6648971Z   Downloading packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.6840307Z Collecting pyproject_hooks (from build>=1->-r webapp/requirements-build.txt (line 4))
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.6942884Z   Downloading pyproject_hooks-1.3.3-py3-none-any.whl.metadata (1.3 kB)
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.7069034Z Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.8678559Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 105.8 MB/s  0:00:00
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:13.8789318Z Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:14.1487024Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 130.9 MB/s  0:00:00
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:14.1599886Z Downloading build-1.6.1-py3-none-any.whl (31 kB)
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:14.1719392Z Downloading packaging-26.3-py3-none-any.whl (129 kB)
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:14.1837896Z Downloading pyproject_hooks-1.3.3-py3-none-any.whl (10 kB)
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:14.2826167Z Installing collected packages: pyproject_hooks, packaging, numpy, scipy, build
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:18.2745750Z 
+build	Run python -m pip install -r webapp/requirements-build.txt	2026-11-23T08:16:18.2754408Z Successfully installed build-1.6.1 numpy-2.5.5 packaging-26.3 pyproject_hooks-1.3.3 scipy-1.18.1
+build	Run echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"	﻿2026-11-23T08:16:18.3319770Z ##[group]Run echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
+build	Run echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"	2026-11-23T08:16:18.3320134Z [36;1mecho "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"[0m
+build	Run echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"	2026-11-23T08:16:18.3347241Z shell: /usr/bin/bash -e {0}
+build	Run echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"	2026-11-23T08:16:18.3347541Z env:
+build	Run echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"	2026-11-23T08:16:18.3347691Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"	2026-11-23T08:16:18.3347923Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+build	Run echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"	2026-11-23T08:16:18.3348154Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"	2026-11-23T08:16:18.3348365Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"	2026-11-23T08:16:18.3348571Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"	2026-11-23T08:16:18.3348806Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+build	Run echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"	2026-11-23T08:16:18.3348984Z ##[endgroup]
+build	Run python webapp/build.py --fetch-runtime	﻿2026-11-23T08:16:18.3504563Z ##[group]Run python webapp/build.py --fetch-runtime
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:18.3504813Z [36;1mpython webapp/build.py --fetch-runtime[0m
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:18.3527264Z shell: /usr/bin/bash -e {0}
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:18.3527407Z env:
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:18.3527554Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:18.3527788Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:18.3528031Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:18.3528237Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:18.3528444Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:18.3528653Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:18.3528839Z   SOURCE_DATE_EPOCH: 1795397355
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:18.3528973Z ##[endgroup]
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:20.0320599Z * Creating isolated environment: venv+pip...
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:20.0553904Z * Installing packages in isolated environment:
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:20.0554302Z   - setuptools>=77
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:20.0554515Z   - wheel
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.2153826Z * Getting build dependencies for sdist...
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5258375Z running egg_info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5269405Z creating src/kotha.egg-info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5270472Z writing src/kotha.egg-info/PKG-INFO
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5276205Z writing dependency_links to src/kotha.egg-info/dependency_links.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5278426Z writing entry points to src/kotha.egg-info/entry_points.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5281420Z writing requirements to src/kotha.egg-info/requires.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5282051Z writing top-level names to src/kotha.egg-info/top_level.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5283028Z writing manifest file 'src/kotha.egg-info/SOURCES.txt'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5325927Z reading manifest file 'src/kotha.egg-info/SOURCES.txt'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5327203Z adding license file 'LICENSE'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5333916Z writing manifest file 'src/kotha.egg-info/SOURCES.txt'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5552032Z * Installed build dependency versions:
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5552670Z   - setuptools==84.2.1
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5552886Z   - wheel==0.48.0
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.5553071Z * Building sdist...
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6469865Z running sdist
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6470276Z running egg_info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6484236Z writing src/kotha.egg-info/PKG-INFO
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6488775Z writing dependency_links to src/kotha.egg-info/dependency_links.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6490765Z writing entry points to src/kotha.egg-info/entry_points.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6493025Z writing requirements to src/kotha.egg-info/requires.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6493857Z writing top-level names to src/kotha.egg-info/top_level.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6520271Z reading manifest file 'src/kotha.egg-info/SOURCES.txt'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6523260Z adding license file 'LICENSE'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6528343Z writing manifest file 'src/kotha.egg-info/SOURCES.txt'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6531276Z running check
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6549448Z creating kotha-0.2.0rc1
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6551045Z creating kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6552353Z creating kotha-0.2.0rc1/src/kotha.egg-info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6553006Z creating kotha-0.2.0rc1/src/kotha/_engine
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6553912Z creating kotha-0.2.0rc1/src/kotha/schemas
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6554724Z creating kotha-0.2.0rc1/tests
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6555318Z copying files to kotha-0.2.0rc1...
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6555768Z copying LICENSE -> kotha-0.2.0rc1
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6556934Z copying README.md -> kotha-0.2.0rc1
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6557819Z copying pyproject.toml -> kotha-0.2.0rc1
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6558581Z copying src/kotha/__init__.py -> kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6559447Z copying src/kotha/__main__.py -> kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6560229Z copying src/kotha/_build_info.json -> kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6560977Z copying src/kotha/analysis.py -> kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6561736Z copying src/kotha/cli.py -> kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6562546Z copying src/kotha/contract.py -> kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6563314Z copying src/kotha/csvio.py -> kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6564275Z copying src/kotha/report.py -> kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6565069Z copying src/kotha/texts.py -> kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6574442Z copying src/kotha/validate.py -> kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6574833Z copying src/kotha/verify.py -> kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6575131Z copying src/kotha/webapi.py -> kotha-0.2.0rc1/src/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6575536Z copying src/kotha.egg-info/PKG-INFO -> kotha-0.2.0rc1/src/kotha.egg-info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6575954Z copying src/kotha.egg-info/SOURCES.txt -> kotha-0.2.0rc1/src/kotha.egg-info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6576404Z copying src/kotha.egg-info/dependency_links.txt -> kotha-0.2.0rc1/src/kotha.egg-info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6576863Z copying src/kotha.egg-info/entry_points.txt -> kotha-0.2.0rc1/src/kotha.egg-info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6577155Z copying src/kotha.egg-info/requires.txt -> kotha-0.2.0rc1/src/kotha.egg-info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6577430Z copying src/kotha.egg-info/top_level.txt -> kotha-0.2.0rc1/src/kotha.egg-info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6577687Z copying src/kotha/_engine/__init__.py -> kotha-0.2.0rc1/src/kotha/_engine
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6577991Z copying src/kotha/_engine/kotha_borrow.py -> kotha-0.2.0rc1/src/kotha/_engine
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6578433Z copying src/kotha/schemas/kotha-job-1.0.json -> kotha-0.2.0rc1/src/kotha/schemas
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6578739Z copying src/kotha/schemas/kotha-result-1.0.json -> kotha-0.2.0rc1/src/kotha/schemas
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6579039Z copying tests/test_package.py -> kotha-0.2.0rc1/tests
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6579235Z Writing kotha-0.2.0rc1/setup.cfg
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6579375Z Creating tar archive
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.6648043Z removing 'kotha-0.2.0rc1' (and everything under it)
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.7002912Z * Building wheel from sdist
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.7118719Z * Creating isolated environment: venv+pip...
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.7130495Z * Installing packages in isolated environment:
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.7131003Z   - setuptools>=77
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:21.7131219Z   - wheel
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.6218534Z * Getting build dependencies for wheel...
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.8973845Z running egg_info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.8981109Z writing src/kotha.egg-info/PKG-INFO
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.8986210Z writing dependency_links to src/kotha.egg-info/dependency_links.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.8988221Z writing entry points to src/kotha.egg-info/entry_points.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.8990366Z writing requirements to src/kotha.egg-info/requires.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.8991018Z writing top-level names to src/kotha.egg-info/top_level.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.9018162Z reading manifest file 'src/kotha.egg-info/SOURCES.txt'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.9021608Z adding license file 'LICENSE'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.9028365Z writing manifest file 'src/kotha.egg-info/SOURCES.txt'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.9238186Z * Installed build dependency versions:
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.9238521Z   - setuptools==84.2.1
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.9238739Z   - wheel==0.48.0
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:22.9238918Z * Building wheel...
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0119646Z running bdist_wheel
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0148733Z running build
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0148956Z running build_py
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0157313Z creating build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0158907Z copying src/kotha/__init__.py -> build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0160253Z copying src/kotha/webapi.py -> build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0171576Z copying src/kotha/__main__.py -> build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0171933Z copying src/kotha/verify.py -> build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0172266Z copying src/kotha/cli.py -> build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0172566Z copying src/kotha/contract.py -> build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0172845Z copying src/kotha/csvio.py -> build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0187867Z copying src/kotha/texts.py -> build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0188181Z copying src/kotha/analysis.py -> build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0188568Z copying src/kotha/report.py -> build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0188777Z copying src/kotha/validate.py -> build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0189055Z creating build/lib/kotha/_engine
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0189340Z copying src/kotha/_engine/__init__.py -> build/lib/kotha/_engine
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0189723Z copying src/kotha/_engine/kotha_borrow.py -> build/lib/kotha/_engine
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0190039Z running egg_info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0190242Z writing src/kotha.egg-info/PKG-INFO
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0190558Z writing dependency_links to src/kotha.egg-info/dependency_links.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0191289Z writing entry points to src/kotha.egg-info/entry_points.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0195034Z writing requirements to src/kotha.egg-info/requires.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0196968Z writing top-level names to src/kotha.egg-info/top_level.txt
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0212178Z reading manifest file 'src/kotha.egg-info/SOURCES.txt'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0215396Z adding license file 'LICENSE'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0220414Z writing manifest file 'src/kotha.egg-info/SOURCES.txt'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0226323Z copying src/kotha/_build_info.json -> build/lib/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0227523Z creating build/lib/kotha/schemas
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0228346Z copying src/kotha/schemas/kotha-job-1.0.json -> build/lib/kotha/schemas
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0229726Z copying src/kotha/schemas/kotha-result-1.0.json -> build/lib/kotha/schemas
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0245370Z installing to build/bdist.linux-x86_64/wheel
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0245653Z running install
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0279977Z running install_lib
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0287026Z creating build/bdist.linux-x86_64/wheel
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0288582Z creating build/bdist.linux-x86_64/wheel/kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0289411Z copying build/lib/kotha/__init__.py -> build/bdist.linux-x86_64/wheel/./kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0290877Z creating build/bdist.linux-x86_64/wheel/kotha/_engine
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0291673Z copying build/lib/kotha/_engine/__init__.py -> build/bdist.linux-x86_64/wheel/./kotha/_engine
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0292596Z copying build/lib/kotha/_engine/kotha_borrow.py -> build/bdist.linux-x86_64/wheel/./kotha/_engine
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0293472Z copying build/lib/kotha/webapi.py -> build/bdist.linux-x86_64/wheel/./kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0294435Z copying build/lib/kotha/__main__.py -> build/bdist.linux-x86_64/wheel/./kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0295261Z copying build/lib/kotha/verify.py -> build/bdist.linux-x86_64/wheel/./kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0296071Z copying build/lib/kotha/cli.py -> build/bdist.linux-x86_64/wheel/./kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0296857Z copying build/lib/kotha/contract.py -> build/bdist.linux-x86_64/wheel/./kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0297642Z copying build/lib/kotha/csvio.py -> build/bdist.linux-x86_64/wheel/./kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0298289Z copying build/lib/kotha/texts.py -> build/bdist.linux-x86_64/wheel/./kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0299047Z copying build/lib/kotha/analysis.py -> build/bdist.linux-x86_64/wheel/./kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0299895Z copying build/lib/kotha/_build_info.json -> build/bdist.linux-x86_64/wheel/./kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0301032Z creating build/bdist.linux-x86_64/wheel/kotha/schemas
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0301758Z copying build/lib/kotha/schemas/kotha-job-1.0.json -> build/bdist.linux-x86_64/wheel/./kotha/schemas
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0302627Z copying build/lib/kotha/schemas/kotha-result-1.0.json -> build/bdist.linux-x86_64/wheel/./kotha/schemas
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0303318Z copying build/lib/kotha/report.py -> build/bdist.linux-x86_64/wheel/./kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0304276Z copying build/lib/kotha/validate.py -> build/bdist.linux-x86_64/wheel/./kotha
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0305012Z running install_egg_info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0311750Z Copying src/kotha.egg-info to build/bdist.linux-x86_64/wheel/./kotha-0.2.0rc1-py3.12.egg-info
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0316703Z running install_scripts
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0323039Z creating build/bdist.linux-x86_64/wheel/kotha-0.2.0rc1.dist-info/WHEEL
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0325821Z creating '/home/runner/work/kotha/kotha/kotha_pkg/dist/.tmp-ra6pzfky/kotha-0.2.0rc1-py3-none-any.whl' and adding 'build/bdist.linux-x86_64/wheel' to it
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0328164Z adding 'kotha/__init__.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0329549Z adding 'kotha/__main__.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0330467Z adding 'kotha/_build_info.json'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0332731Z adding 'kotha/analysis.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0334903Z adding 'kotha/cli.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0336481Z adding 'kotha/contract.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0337963Z adding 'kotha/csvio.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0339796Z adding 'kotha/report.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0340917Z adding 'kotha/texts.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0343576Z adding 'kotha/validate.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0345719Z adding 'kotha/verify.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0347471Z adding 'kotha/webapi.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0348645Z adding 'kotha/_engine/__init__.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0351199Z adding 'kotha/_engine/kotha_borrow.py'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0352995Z adding 'kotha/schemas/kotha-job-1.0.json'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0354416Z adding 'kotha/schemas/kotha-result-1.0.json'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0356292Z adding 'kotha-0.2.0rc1.dist-info/licenses/LICENSE'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0357908Z adding 'kotha-0.2.0rc1.dist-info/METADATA'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0358490Z adding 'kotha-0.2.0rc1.dist-info/WHEEL'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0359044Z adding 'kotha-0.2.0rc1.dist-info/entry_points.txt'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0359572Z adding 'kotha-0.2.0rc1.dist-info/top_level.txt'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0361175Z adding 'kotha-0.2.0rc1.dist-info/RECORD'
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0362528Z removing build/bdist.linux-x86_64/wheel
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.0634769Z Successfully built kotha-0.2.0rc1.tar.gz and kotha-0.2.0rc1-py3-none-any.whl
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2254436Z added pyodide.js (sha256 verified)
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2254836Z added pyodide.asm.js (sha256 verified)
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2255098Z added pyodide.asm.wasm (sha256 verified)
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2255353Z added python_stdlib.zip (sha256 verified)
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2255608Z added pyodide-lock.json (sha256 verified)
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2255969Z added numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl (sha256 verified)
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2256383Z added scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl (sha256 verified)
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2256721Z added openblas-0.3.26.zip (sha256 verified)
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2256951Z {
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2257130Z  "kotha_version": "0.2.0rc1",
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2257361Z  "schema_version": "1.0",
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2257698Z  "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2258115Z  "source_commit": "b1659165b6ba2ecb1dae0fe41c5ddca069724188",
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2258389Z  "source_dirty": false,
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2258590Z  "pyodide_version": "0.26.4",
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2258937Z  "kotha_src_zip_sha256": "273f9d1927234356c8ad92cf610efd21d54c74883c664085869d10dee0a8e0b8",
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2259335Z  "wheel": "kotha-0.2.0rc1-py3-none-any.whl"
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2259570Z } 
+build	Run python webapp/build.py --fetch-runtime	2026-11-23T08:16:23.2259743Z files: 45 bytes: 79382793
+build	Check every built file against webapp/dist/manifest.json	﻿2026-11-23T08:16:23.2851650Z ##[group]Run python - <<'PY'
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2851873Z [36;1mpython - <<'PY'[0m
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2852020Z [36;1mimport hashlib, json, pathlib[0m
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2852275Z [36;1md = pathlib.Path("webapp/dist"); m = json.loads((d / "manifest.json").read_text())[0m
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2852623Z [36;1mbad = [k for k, v in m["files"].items() if hashlib.sha256((d / k).read_bytes()).hexdigest() != v["sha256"]][0m
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2853029Z [36;1massert not bad, bad[0m
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2853257Z [36;1mprint(len(m["files"]), "files OK; engine", m["engine_sha256"], "commit", m["source_commit"])[0m
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2853490Z [36;1mPY[0m
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2880400Z shell: /usr/bin/bash -e {0}
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2880552Z env:
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2880704Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2880942Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2881176Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2881438Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2881647Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2881854Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2882039Z   SOURCE_DATE_EPOCH: 1795397355
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.2882179Z ##[endgroup]
+build	Check every built file against webapp/dist/manifest.json	2026-11-23T08:16:23.3743022Z 45 files OK; engine 7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef commit b1659165b6ba2ecb1dae0fe41c5ddca069724188
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	﻿2026-11-23T08:16:23.3915772Z ##[group]Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3916019Z with:
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3916135Z   path: webapp/dist
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3916257Z   name: github-pages
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3916378Z   retention-days: 1
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3916492Z env:
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3916636Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3916870Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3917099Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3917308Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3917522Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3917765Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3917958Z   SOURCE_DATE_EPOCH: 1795397355
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3918093Z ##[endgroup]
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.3971288Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run]
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4000974Z ##[group]Run echo ::group::Archive artifact
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4001167Z [36;1mecho ::group::Archive artifact[0m
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4001313Z [36;1mtar \[0m
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4001449Z [36;1m  --dereference --hard-dereference \[0m
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4001617Z [36;1m  --directory "$INPUT_PATH" \[0m
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4001781Z [36;1m  -cvf "$RUNNER_TEMP/artifact.tar" \[0m
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4001945Z [36;1m  --exclude=.git \[0m
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4002082Z [36;1m  --exclude=.github \[0m
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4002214Z [36;1m  .[0m
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4002332Z [36;1mecho ::endgroup::[0m
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4039624Z shell: /usr/bin/sh -e {0}
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4039764Z env:
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4039917Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4040150Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4040381Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4040597Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4040806Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4041011Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4041193Z   SOURCE_DATE_EPOCH: 1795397355
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4041332Z   INPUT_PATH: webapp/dist
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4041459Z ##[endgroup]
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4085763Z ##[group]Archive artifact
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4097627Z ./
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4097838Z ./py/
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4098024Z ./py/kotha-src.zip
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4098232Z ./third_party/
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4098462Z ./third_party/emscripten_3.1.58_libcxx_LICENSE.TXT
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4098776Z ./third_party/emscripten_3.1.58_musl_COPYRIGHT
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4099184Z ./third_party/openblas_0.3.26_LICENSE
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4099433Z ./third_party/bzip2_1.0.6_LICENSE
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4099707Z ./third_party/scipy_1.12.0_bundled_component_licences.txt
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4100006Z ./third_party/zlib_1.2.13_LICENSE
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4100275Z ./third_party/numpy_1.26.4_bundled_component_licences.txt
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4100589Z ./third_party/openblas_0.3.26_lapack-netlib_LICENSE
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4100889Z ./third_party/numpy_1.26.4_LICENSES_bundled.txt
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4101168Z ./third_party/cpython_3.12.1_Doc_license.rst
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4101455Z ./third_party/scipy_1.12.0_LICENSES_bundled.txt
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4101719Z ./third_party/emscripten_3.1.58_LICENSE
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4101990Z ./third_party/cpython_3.12.1_Modules_expat_COPYING
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4102263Z ./third_party/numpy_1.26.4_LICENSE.txt
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4102510Z ./third_party/libffi_f08493d2_LICENSE
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4102756Z ./third_party/libf2c_clapack-3.2.1_Notice
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4103010Z ./third_party/NOTICES.md
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4103237Z ./third_party/hacl-star_521af282_LICENSE
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4103486Z ./third_party/pyodide_0.26.4_LICENSE
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4104011Z ./third_party/scipy_1.12.0_LICENSE.txt
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4104247Z ./third_party/cpython_3.12.1_LICENSE
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4104464Z ./report.css
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4104633Z ./app.css
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4104794Z ./downloads/
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4104995Z ./downloads/kotha-0.2.0rc1-py3-none-any.whl
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4105233Z ./index.html
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4105400Z ./report_frame.html
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4105579Z ./worker.js
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4105741Z ./pyodide/
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4105916Z ./pyodide/pyodide.asm.js
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4112047Z ./pyodide/python_stdlib.zip
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4126893Z ./pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4199895Z ./pyodide/openblas-0.3.26.zip
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4237174Z ./pyodide/pyodide-lock.json
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4237915Z ./pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4525975Z ./pyodide/pyodide.asm.wasm
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4587565Z ./pyodide/pyodide.js
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4587780Z ./manifest.json
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4587961Z ./app.js
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4588129Z ./examples/
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4588322Z ./examples/synthetic_credible_job.json
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4588598Z ./examples/synthetic_not_credible_result.json
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4588865Z ./examples/magnesium_job.json
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4589109Z ./examples/magnesium_result.json
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4589345Z ./examples/statins_result.json
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4589583Z ./examples/synthetic_credible_result.json
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4589823Z ./examples/statins_job.json
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4590042Z ./examples/synthetic_not_credible_job.json
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4593422Z ##[endgroup]
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4606001Z ##[end-action id=__actions_upload-pages-artifact.__run;outcome=success;conclusion=success;duration_ms=63]
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4622706Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run_2]
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4632317Z ##[end-action id=__actions_upload-pages-artifact.__run_2;outcome=skipped;conclusion=skipped;duration_ms=0]
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4645296Z ##[start-action display=Archive artifact;id=__actions_upload-pages-artifact.__run_3]
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4653021Z ##[end-action id=__actions_upload-pages-artifact.__run_3;outcome=skipped;conclusion=skipped;duration_ms=0]
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4680252Z ##[start-action display=Upload artifact;id=__actions_upload-pages-artifact.upload-artifact]
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4758686Z ##[group]Run actions/upload-artifact@v4
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4758841Z with:
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4758954Z   name: github-pages
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4759092Z   path: /home/runner/work/_temp/artifact.tar
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4759244Z   retention-days: 1
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4759367Z   if-no-files-found: error
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4759498Z   compression-level: 6
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4759767Z   overwrite: false
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4759890Z   include-hidden-files: false
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4760025Z env:
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4760168Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4760406Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4760637Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4760846Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4761059Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4761273Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4761455Z   SOURCE_DATE_EPOCH: 1795397355
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.4761585Z ##[endgroup]
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.5810261Z (node:2302) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.5810683Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.5837914Z With the provided path, there will be 1 file uploaded
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.5840676Z Artifact name is valid!
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.5841019Z Root directory input is valid!
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:23.9020286Z Beginning upload of artifact content to blob storage
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:24.3705023Z (node:2302) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:24.8576942Z Uploaded bytes 8388608
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:25.0184184Z Uploaded bytes 16777216
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:25.4151135Z Uploaded bytes 23714433
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:25.4584268Z Finished uploading artifact content to blob storage!
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:25.4585039Z SHA256 digest of uploaded artifact zip is b52c737888fa78e99d4221d14a19525e196da38592f30de442e7df52b3862c0b
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:25.4586366Z Finalizing artifact upload
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:25.9074429Z Artifact github-pages.zip successfully finalized. Artifact ID 14800312171
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:25.9075169Z Artifact github-pages has been successfully uploaded! Final size is 23714433 bytes. Artifact ID is 14800312171
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:25.9075842Z Artifact download URL: https://github.com/bougtoir/kotha/actions/runs/45137167073/artifacts/14800312171
+build	Run actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa	2026-11-23T08:16:25.9196363Z ##[end-action id=__actions_upload-pages-artifact.upload-artifact;outcome=success;conclusion=success;duration_ms=2451]
+build	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	﻿2026-11-23T08:16:25.9395256Z Post job cleanup.
+build	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:26.0151086Z (node:2315) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+build	Post Run actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065	2026-11-23T08:16:26.0151752Z (Use `node --trace-deprecation ...` to show where the warning was created)
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	﻿2026-11-23T08:16:26.0428787Z Post job cleanup.
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.0966405Z [command]/usr/bin/git version
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.0997245Z git version 2.56.1
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.1018779Z Temporarily overriding HOME='/home/runner/work/_temp/2ba52fc3-a3bb-423d-b2fe-fee32e2ca3c0' before making global git config changes
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.1019468Z Adding repository directory to the temporary git global config as a safe directory
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.1021651Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/kotha/kotha
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.1052958Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.1081189Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.1302439Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.1321577Z http.https://github.com/.extraheader
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.1329122Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.1356606Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.1566202Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+build	Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262	2026-11-23T08:16:26.1589786Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+build	Complete job	﻿2026-11-23T08:16:26.1916357Z Cleaning up orphan processes
+build	Complete job	2026-11-23T08:16:26.2166166Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@11d5960a326750d5838078e36cf38b85af677262, actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065, actions/upload-artifact@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+deploy	Set up job	﻿2026-11-23T08:16:33.3435476Z Current runner version: '2.338.2'
+deploy	Set up job	2026-11-23T08:16:33.3460967Z ##[group]Runner Image Provisioner
+deploy	Set up job	2026-11-23T08:16:33.3461941Z Hosted Compute Agent
+deploy	Set up job	2026-11-23T08:16:33.3462560Z Version: 20261111.635
+deploy	Set up job	2026-11-23T08:16:33.3463196Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+deploy	Set up job	2026-11-23T08:16:33.3464006Z Build Date: 2026-11-11T01:49:01Z
+deploy	Set up job	2026-11-23T08:16:33.3464753Z Worker ID: {7f6378fa-94d3-47b2-9f8b-e9880233f836}
+deploy	Set up job	2026-11-23T08:16:33.3465521Z Region: westcentralus
+deploy	Set up job	2026-11-23T08:16:33.3466137Z Cloud: Azure
+deploy	Set up job	2026-11-23T08:16:33.3466988Z ##[endgroup]
+deploy	Set up job	2026-11-23T08:16:33.3468588Z ##[group]Operating System
+deploy	Set up job	2026-11-23T08:16:33.3469287Z Ubuntu
+deploy	Set up job	2026-11-23T08:16:33.3469883Z 26.04.1
+deploy	Set up job	2026-11-23T08:16:33.3470434Z LTS
+deploy	Set up job	2026-11-23T08:16:33.3470963Z ##[endgroup]
+deploy	Set up job	2026-11-23T08:16:33.3471577Z ##[group]Runner Image
+deploy	Set up job	2026-11-23T08:16:33.3472217Z Image: ubuntu-26.04
+deploy	Set up job	2026-11-23T08:16:33.3472792Z Version: 20261116.202.1
+deploy	Set up job	2026-11-23T08:16:33.3473972Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261116.202/images/ubuntu/Ubuntu2604-Readme.md
+deploy	Set up job	2026-11-23T08:16:33.3475826Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261116.202
+deploy	Set up job	2026-11-23T08:16:33.3477223Z ##[endgroup]
+deploy	Set up job	2026-11-23T08:16:33.3478430Z ##[group]GITHUB_TOKEN Permissions
+deploy	Set up job	2026-11-23T08:16:33.3480282Z Metadata: read
+deploy	Set up job	2026-11-23T08:16:33.3480909Z Pages: write
+deploy	Set up job	2026-11-23T08:16:33.3481652Z ##[endgroup]
+deploy	Set up job	2026-11-23T08:16:33.3483698Z Secret source: Actions
+deploy	Set up job	2026-11-23T08:16:33.3484742Z Cache mode: write
+deploy	Set up job	2026-11-23T08:16:33.3485482Z Prepare workflow directory
+deploy	Set up job	2026-11-23T08:16:33.4431066Z Prepare all required actions
+deploy	Set up job	2026-11-23T08:16:33.4479249Z Getting action download info
+deploy	Set up job	2026-11-23T08:16:33.7072591Z Download action repository 'actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e' (SHA:d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e)
+deploy	Set up job	2026-11-23T08:16:34.4423778Z Complete job name: deploy
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	﻿2026-11-23T08:16:34.6014242Z ##[group]Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:34.6015554Z with:
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:34.6020002Z   token: ***
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:34.6020521Z   timeout: 600000
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:34.6021021Z   error_count: 10
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:34.6021534Z   reporting_interval: 5000
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:34.6022113Z   artifact_name: github-pages
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:34.6022672Z   preview: false
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:34.6023441Z ##[endgroup]
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:34.9989192Z (node:2376) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:34.9991462Z (Use `node --trace-deprecation ...` to show where the warning was created)
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:35.2196291Z Fetching artifact metadata for "github-pages" in this workflow run
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:35.4087645Z Found 1 artifact(s)
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:35.4158821Z Creating Pages deployment with payload:
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:35.4160962Z {
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:35.4162512Z 	"artifact_id": 14800312171,
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:35.4165218Z 	"pages_build_version": "b1659165b6ba2ecb1dae0fe41c5ddca069724188",
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:35.4401545Z 	"oidc_token": "***"
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:35.4403387Z }
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:36.7448725Z Created deployment for b1659165b6ba2ecb1dae0fe41c5ddca069724188, ID: b1659165b6ba2ecb1dae0fe41c5ddca069724188
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:41.7470277Z Getting Pages deployment status...
+deploy	Run actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e	2026-11-23T08:16:41.9799957Z Reported success!
+deploy	Complete job	﻿2026-11-23T08:16:42.0151645Z Evaluate and set environment url
+deploy	Complete job	2026-11-23T08:16:42.0256786Z Evaluated environment url: https://bougtoir.github.io/kotha/
+deploy	Complete job	2026-11-23T08:16:42.0258146Z Cleaning up orphan processes
+deploy	Complete job	2026-11-23T08:16:42.0615619Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

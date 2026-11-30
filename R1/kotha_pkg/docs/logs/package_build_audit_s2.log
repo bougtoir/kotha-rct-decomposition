@@ -1,0 +1,101 @@
+== audit 2026-11-22T06:51:03Z
+== artefacts
+39a16468e7bebfe616d20d05f259f68349a7a72dec882cea77958d832bf26151  dist/kotha-0.1.0-py3-none-any.whl
+888e5cada15eb88c009eab911d5e65c5fc10d0961bf225efbeb92772fa6a5c91  dist/kotha-0.1.0.tar.gz
+total 56
+-rw-r--r-- 1 ubuntu ubuntu 27231 Nov 22 06:50 kotha-0.1.0-py3-none-any.whl
+-rw-r--r-- 1 ubuntu ubuntu 26891 Nov 22 06:50 kotha-0.1.0.tar.gz
+== wheel contents
+Archive:  dist/kotha-0.1.0-py3-none-any.whl
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+      839  2026-11-22 06:03   kotha/__init__.py
+       50  2026-11-22 06:03   kotha/__main__.py
+      105  2026-11-22 06:50   kotha/_build_info.json
+     6685  2026-11-22 06:05   kotha/analysis.py
+     3119  2026-11-22 06:03   kotha/cli.py
+     4209  2026-11-22 06:02   kotha/contract.py
+     2682  2026-11-22 06:03   kotha/csvio.py
+     6237  2026-11-22 06:48   kotha/report.py
+     1066  2026-11-22 06:02   kotha/texts.py
+    11183  2026-11-22 06:02   kotha/validate.py
+     3930  2026-11-22 06:08   kotha/webapi.py
+       89  2026-11-22 06:02   kotha/_engine/__init__.py
+     9952  2026-11-22 06:02   kotha/_engine/kotha_borrow.py
+     5585  2026-11-22 06:31   kotha/schemas/kotha-job-1.0.json
+     1853  2026-11-22 06:31   kotha/schemas/kotha-result-1.0.json
+     1175  2026-11-22 06:50   kotha-0.1.0.dist-info/licenses/LICENSE
+     3692  2026-11-22 06:50   kotha-0.1.0.dist-info/METADATA
+       91  2026-11-22 06:50   kotha-0.1.0.dist-info/WHEEL
+       41  2026-11-22 06:50   kotha-0.1.0.dist-info/entry_points.txt
+        6  2026-11-22 06:50   kotha-0.1.0.dist-info/top_level.txt
+     1625  2026-11-22 06:50   kotha-0.1.0.dist-info/RECORD
+---------                     -------
+    64214                     21 files
+== sdist contents
+kotha-0.1.0/
+kotha-0.1.0/LICENSE
+kotha-0.1.0/PKG-INFO
+kotha-0.1.0/README.md
+kotha-0.1.0/pyproject.toml
+kotha-0.1.0/setup.cfg
+kotha-0.1.0/src/
+kotha-0.1.0/src/kotha/
+kotha-0.1.0/src/kotha/__init__.py
+kotha-0.1.0/src/kotha/__main__.py
+kotha-0.1.0/src/kotha/_build_info.json
+kotha-0.1.0/src/kotha/_engine/
+kotha-0.1.0/src/kotha/_engine/__init__.py
+kotha-0.1.0/src/kotha/_engine/kotha_borrow.py
+kotha-0.1.0/src/kotha/analysis.py
+kotha-0.1.0/src/kotha/cli.py
+kotha-0.1.0/src/kotha/contract.py
+kotha-0.1.0/src/kotha/csvio.py
+kotha-0.1.0/src/kotha/report.py
+kotha-0.1.0/src/kotha/schemas/
+kotha-0.1.0/src/kotha/schemas/kotha-job-1.0.json
+kotha-0.1.0/src/kotha/schemas/kotha-result-1.0.json
+kotha-0.1.0/src/kotha/texts.py
+kotha-0.1.0/src/kotha/validate.py
+kotha-0.1.0/src/kotha/webapi.py
+kotha-0.1.0/src/kotha.egg-info/
+kotha-0.1.0/src/kotha.egg-info/PKG-INFO
+kotha-0.1.0/src/kotha.egg-info/SOURCES.txt
+kotha-0.1.0/src/kotha.egg-info/dependency_links.txt
+kotha-0.1.0/src/kotha.egg-info/entry_points.txt
+kotha-0.1.0/src/kotha.egg-info/requires.txt
+kotha-0.1.0/src/kotha.egg-info/top_level.txt
+kotha-0.1.0/tests/
+kotha-0.1.0/tests/test_package.py
+== METADATA
+Metadata-Version: 2.4
+Name: kotha
+Version: 0.1.0
+Summary: RCT-anchored conditional borrowing of external aggregate evidence with recorded design judgement (research use only)
+Author: Tatsuki Onishi
+License-Expression: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: Intended Audience :: Science/Research
+Classifier: Topic :: Scientific/Engineering :: Medical Science Apps.
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy>=1.24
+Requires-Dist: scipy>=1.10
+Provides-Extra: test
+Requires-Dist: pytest>=7; extra == "test"
+Dynamic: license-file
+
+# kotha (0.1.0, unreleased development version)
+
+== build_info
+{"source_commit": "fc5753d4bcc02528e97f35ad75eed9f8bb9b7daf", "source_dirty": false, "built_at": "unset"}
+== engine sha in wheel
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  -
+== engine sha in sdist
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  -
+== frozen R1 engine
+7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef  ../code/kotha_borrow.py
+== twine check
+Checking dist/kotha-0.1.0-py3-none-any.whl: [32mPASSED[0m
+Checking dist/kotha-0.1.0.tar.gz: [32mPASSED[0m

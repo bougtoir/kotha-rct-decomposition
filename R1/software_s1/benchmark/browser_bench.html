@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><title>KOTHA S1 Pyodide browser benchmark (not production)</title>
+<pre id="o">running...</pre>
+<script src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js"></script>
+<script>
+(async () => {
+  const o = document.getElementById('o'); const t0 = performance.now();
+  const py = await loadPyodide(); const t1 = performance.now();
+  await py.loadPackage(['numpy', 'scipy']); const t2 = performance.now();
+  for (const f of ['kotha_borrow.py', 'engine_cases.py']) py.FS.writeFile('/home/pyodide/' + f, await (await fetch(f)).text());
+  py.globals.set('cases_json', await (await fetch('inputs_s1.json')).text());
+  const t3 = performance.now();
+  const r = py.runPython(`import sys,json,numpy,scipy; sys.path.insert(0,'/home/pyodide'); import engine_cases
+json.dumps({'runtime': f'Pyodide {sys.version.split()[0]} numpy {numpy.__version__} scipy {scipy.__version__}', 'results': engine_cases.run(json.loads(cases_json))})`);
+  const t4 = performance.now(); const out = JSON.parse(r);
+  out.timing_ms = {pyodide_core_load: t1 - t0, numpy_scipy_load: t2 - t1, cases_run: t4 - t3, total: t4 - t0};
+  out.user_agent = navigator.userAgent;
+  const tr = performance.getEntriesByType('resource').map(e => ({name: e.name.split('/').pop(), transfer: e.transferSize, decoded: e.decodedBodySize}));
+  out.resources = tr; out.transfer_bytes_total = tr.reduce((a, b) => a + (b.transfer || 0), 0); out.decoded_bytes_total = tr.reduce((a, b) => a + (b.decodedBodySize || b.decoded || 0), 0);
+  window.__RESULT__ = out; o.textContent = JSON.stringify(out.timing_ms) + '\n' + out.user_agent;
+})();
+</script>

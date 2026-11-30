@@ -1,0 +1,26 @@
+KOTHA R1 — Gate 3G final handoff
+Decision: READY WITH EXPLICIT LIMITATIONS
+PR: https://github.com/bougtoir/wip/pull/854 (open, not merged)
+Branch: devin/1795301541-kotha-jbs-r1-gate2a
+Gate 3G implementation commit: d7e1b94112c5f8ba2305fb5a9830b1adaa1f6957 (handoff committed on top)
+
+CHANGELOG (Gate 3G)
+- CORONA verified against author-supplied NEJM full text (sha256 08a86961...); all KOTHA inputs match; no numeric correction; no analysis rerun.
+- CORONA status -> FULL-TEXT VERIFIED; estimate_type label -> modified ITT (patients receiving study drug), unadjusted Cox.
+- MS 2.4: death from any cause is a CORONA secondary outcome; pooled CORONA/GISSI-HF HR described as a random-effects average of non-identical trial-level estimands.
+- Supplement S2 and Tables S1/S3 provenance updated; CORONA values in S2 come from the numerical ledger (8 new cor_* entries).
+- Numerical ledger 861 -> 869 entries (hash prefix 291aca4a0d47deea); only changed entry: ledger_pubmed 8 -> 7 (source-status count).
+- Rebuild also corrected a stale locator in the Gate 3F response DOCX (Comment 1: "Section 2.3" -> "Section 2.4", matching the source).
+- Private full-text manifest added (data/raw/FULLTEXT_PRIVATE_MANIFEST.csv); PDFs remain git-ignored.
+- Figures unchanged.
+
+UNCHANGED SCIENCE
+RCT-only primary / robust MAP sensitivity; AE-1 NOT SUPPORTED as resolved; Stage C guard failed (0.4895 < 0.5); no net benefit of KOTHA over robust MAP with or without the same screen.
+
+CHECKS
+pytest 6 passed; citations 50/50 with DOI; labels 49, 0 missing, ordered; residual we/our/us 0; ledger regeneration byte-identical.
+Devin Review: failed, no logs -> NOT PASSED. Public clean-clone reproduction: not run (sync not authorized). JBS instructions: UNKNOWN (403).
+
+AUTHOR DECISIONS
+1 approve manuscript/response/cover letter; 2 affiliation and postal address; 3 portal route, article type, tracked changes; 4 public mirror sync; 5 optional full texts (GISSI-HF, Anker, Go, Foody, Horwich).
+No submission, merge or public sync performed.

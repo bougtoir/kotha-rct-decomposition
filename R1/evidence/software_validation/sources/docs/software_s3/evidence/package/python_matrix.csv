@@ -1,0 +1,9 @@
+python,artifact,install_rc,install_s,numpy,scipy,version_rc,version_out,pytest_summary,cli_run_rc,cli_verify_rc,result_numeric_match_vs_example
+python3.10,wheel,0,9.832111347,2.2.6,1.15.3,0,"kotha 0.1.0","39 passed, 1 skipped in 6.12s",0,0,maxabs=0
+python3.10,sdist,0,10.218879284,2.2.6,1.15.3,0,"kotha 0.1.0","39 passed, 1 skipped in 6.25s",0,0,maxabs=0
+python3.11,wheel,0,6.330437283,2.4.6,1.17.1,0,"kotha 0.1.0","39 passed, 1 skipped in 7.79s",0,0,maxabs=2.22e-15
+python3.11,sdist,0,17.458539483,2.4.6,1.17.1,0,"kotha 0.1.0","39 passed, 1 skipped in 10.63s",0,0,maxabs=2.22e-15
+python3.12,wheel,0,9.059338421,2.5.5,1.18.1,0,"kotha 0.1.0","39 passed, 1 skipped in 8.13s",0,0,maxabs=2.22e-15
+python3.12,sdist,0,11.218594707,2.5.5,1.18.1,0,"kotha 0.1.0","39 passed, 1 skipped in 7.89s",0,0,maxabs=2.22e-15
+python3.13,wheel,0,7.356772914,2.5.5,1.18.1,0,"kotha 0.1.0","39 passed, 1 skipped in 9.11s",0,0,maxabs=2.22e-15
+python3.13,sdist,0,10.254004303,2.5.5,1.18.1,0,"kotha 0.1.0","39 passed, 1 skipped in 13.12s",0,0,maxabs=2.22e-15

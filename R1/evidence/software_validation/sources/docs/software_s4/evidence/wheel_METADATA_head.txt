@@ -1,0 +1,25 @@
+Metadata-Version: 2.4
+Name: kotha
+Version: 0.2.0rc1
+Summary: RCT-anchored conditional borrowing of external aggregate evidence with recorded design judgement (research use only)
+Author: Tatsuki Onishi
+License-Expression: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: Intended Audience :: Science/Research
+Classifier: Topic :: Scientific/Engineering :: Medical Science Apps.
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: numpy>=1.24
+Requires-Dist: scipy>=1.10
+Provides-Extra: test
+Requires-Dist: pytest>=7; extra == "test"
+Requires-Dist: jsonschema>=4; extra == "test"
+Dynamic: license-file
+
+# kotha (0.2.0rc1, release candidate — not published)
+
+**Research use only. Not validated for individual treatment decisions.**
+
+`kotha` is a decision/reporting workflow for RCT-anchored, conditional borrowing of
+external *aggregate* evidence (HR, OR or RR on the log scale). It is **not** a novel

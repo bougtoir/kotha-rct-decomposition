@@ -1,0 +1,5 @@
+rev=a6c159acb9fd33a965a18b705bc2ade74450523b autocrlf=true engine_code=OK engine_pkg=OK ledger=OK cmp_ledger=identical crlf_tool_or_test_files=0
+  raw-ledger sha256: match=155 mismatch=0 not_in_checkout=10 []
+rev=a6c159acb9fd33a965a18b705bc2ade74450523b autocrlf=false engine_code=OK engine_pkg=OK ledger=OK cmp_ledger=identical crlf_tool_or_test_files=0
+  raw-ledger sha256: match=155 mismatch=0 not_in_checkout=10 []
+package_audit rc=1

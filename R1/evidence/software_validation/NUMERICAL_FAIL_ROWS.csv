@@ -1,0 +1,14 @@
+case,comparison,quantity,reference,value,abs_diff,tolerance,verdict
+N2_rr_kE1,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.5).w_informative,0.72420659479475,0.7244067993839437,2.002e-04,0.0001,FAIL
+N2_rr_kE1,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.396308654655497,0.3965485484133144,2.399e-04,0.0001,FAIL
+N4_kR1_conflict,pkg_vs_REF-BM,rct_only.ratio_hi,2.98959782414233,2.984688577139679,4.909e-03,0.001,FAIL
+N4_kR1_conflict,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.5).w_informative,0.587375647636413,0.5872406129133179,1.350e-04,0.0001,FAIL
+N4_kR1_conflict,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.26247049437201,0.26236266031507394,1.078e-04,0.0001,FAIL
+N5_extreme,pkg_vs_REF-Hquad,rct_only.ratio_hi,2.4085530005765685,2.4066729592018676,1.880e-03,0.001,FAIL
+N5_extreme,pkg_vs_REF-Hquad,Fixed-alpha power prior (alpha=0.1).ratio_hi,2.0447549047372107,2.043664225274302,1.091e-03,0.001,FAIL
+N5_extreme,pkg_vs_REF-BM,rct_only.ratio_hi,2.41024729525965,2.4066729592018676,3.574e-03,0.001,FAIL
+N6_mixed_levels,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.569370163870231,0.5695027000719629,1.325e-04,0.0001,FAIL
+N7_null_no_tip,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.587084531351218,0.5872259840481757,1.415e-04,0.0001,FAIL
+magnesium,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.5).w_informative,0.487035060171872,0.4869315553336109,1.035e-04,0.0001,FAIL
+synthetic_credible,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.8).w_informative,0.7316187488722,0.7315129484223898,1.058e-04,0.0001,FAIL
+synthetic_not_credible,engine_tau0_vs_REF-RB,Robust MAP (w_vague=0.2).w_informative,0.430205858306796,0.43006346065562157,1.424e-04,0.0001,FAIL

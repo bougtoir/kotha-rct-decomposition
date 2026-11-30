@@ -1,0 +1,226 @@
+{
+ "browser_id": "mobile_webkit_iphone13",
+ "requests": [
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/index.html",
+   "post_bytes": 0,
+   "resource": "document",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/app.css",
+   "post_bytes": 0,
+   "resource": "stylesheet",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/app.js",
+   "post_bytes": 0,
+   "resource": "script",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/manifest.json",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/manifest.json",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/worker.js",
+   "post_bytes": 0,
+   "resource": "xhr",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/pyodide.js",
+   "post_bytes": 0,
+   "resource": "xhr",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/python_stdlib.zip",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/pyodide.asm.wasm",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/pyodide-lock.json",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/pyodide.asm.js",
+   "post_bytes": 0,
+   "resource": "xhr",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/numpy-1.26.4-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/scipy-1.12.0-cp312-cp312-pyodide_2024_0_wasm32.whl",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/pyodide/openblas-0.3.26.zip",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/py/kotha-src.zip",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  },
+  {
+   "method": "GET",
+   "url": "http://127.0.0.1:8791/examples/synthetic_credible_result.json",
+   "post_bytes": 0,
+   "resource": "fetch",
+   "worker": false
+  }
+ ],
+ "console_errors": [
+  "Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+  "Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy.",
+  "Refused to apply a stylesheet because its hash, its nonce, or 'unsafe-inline' does not appear in the style-src directive of the Content Security Policy."
+ ],
+ "cases": {
+  "N1_or": {
+   "ok": true,
+   "run_s": 1.19
+  },
+  "N2_rr_kE1": {
+   "ok": true,
+   "run_s": 1.47
+  },
+  "N3_wide": {
+   "ok": true,
+   "run_s": 1.64
+  },
+  "N4_kR1_conflict": {
+   "ok": true,
+   "run_s": 1.44
+  },
+  "N5_extreme": {
+   "ok": true,
+   "run_s": 1.42
+  },
+  "N6_mixed_levels": {
+   "ok": true,
+   "run_s": 1.37
+  },
+  "N7_null_no_tip": {
+   "ok": true,
+   "run_s": 1.36
+  },
+  "magnesium": {
+   "ok": true,
+   "run_s": 1.21
+  },
+  "statins": {
+   "ok": true,
+   "run_s": 1.63
+  },
+  "synthetic_credible": {
+   "ok": true,
+   "run_s": 1.39
+  },
+  "synthetic_not_credible": {
+   "ok": true,
+   "run_s": 1.3
+  }
+ },
+ "browser_version": "27.2",
+ "startup_s": 14.9,
+ "ready_state": {
+  "ready": true,
+  "selfcheck": {
+   "ok": true,
+   "n_values": 134,
+   "max_abs_diff": 0,
+   "worst_path": "results.rct_only.ratio_median",
+   "tolerance": 1e-10,
+   "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+   "engine_matches_frozen_r1": true
+  },
+  "times": {
+   "core_s": 5.315,
+   "numpy_scipy_s": 3.112,
+   "selfcheck_s": 1.192,
+   "total_s": 14.472
+  },
+  "info": {
+   "kotha_version": "0.1.0",
+   "engine_sha256": "7b7d07f4bf6e29833ea869e82db5141258a8408682aa2f3ddd1e6059a8a2e7ef",
+   "engine_matches_frozen_r1": true,
+   "build": {
+    "source_commit": "fc5753d4bcc02528e97f35ad75eed9f8bb9b7daf",
+    "source_dirty": false,
+    "built_at": "unset"
+   },
+   "runtime": {
+    "access_path": "web-pyodide",
+    "python": "3.12.1",
+    "numpy": "1.26.4",
+    "scipy": "1.12.0",
+    "platform": "emscripten",
+    "pyodide": "0.26.4"
+   }
+  }
+ },
+ "js_heap_bytes": null,
+ "storage": {
+  "ls": 0,
+  "ss": 0,
+  "cookies": 0,
+  "caches": 0
+ },
+ "summary": {
+  "n_requests": 16,
+  "hosts": [
+   "127.0.0.1:8791"
+  ],
+  "methods": [
+   "GET"
+  ],
+  "total_post_bytes": 0,
+  "query_strings": [],
+  "cases_ok": 11,
+  "cases_total": 11
+ }
+}
